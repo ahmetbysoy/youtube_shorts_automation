@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pexels:10549374",
-      "source_url": "https://www.pexels.com/search/videos/sunny%20paris%20skyline/",
-      "sha256": "dfaea5e4e760a642f63521f40ed7cf10e511c9a726061b32be77cd8bce253288",
-      "selected_at": "2026-11-19T20:29:23.801945+00:00",
-      "generation_id": "29005706-9bd9-499f-b22e-8bb3b8e57089"
-    },
-    {
-      "key": "pexels:3185449",
-      "source_url": "https://www.pexels.com/search/videos/iron%20structure%20architecture/",
-      "sha256": "4ac9d69caf2fbee2eb9845617c4d70ec2b9fdd3400a85cda1fc16ad0eddbbf6c",
-      "selected_at": "2026-11-19T20:29:53.700453+00:00",
-      "generation_id": "29005706-9bd9-499f-b22e-8bb3b8e57089"
-    },
-    {
-      "key": "wikimedia:148026910",
-      "source_url": "https://commons.wikimedia.org/wiki/File:A_is_for_Atom_-_title_page.png",
-      "sha256": "4013faae00fa35db5cd1965d413b0b450a25b6fd3e38978fd9a4255169629de5",
-      "selected_at": "2026-11-19T20:30:14.790457+00:00",
-      "generation_id": "29005706-9bd9-499f-b22e-8bb3b8e57089"
-    },
-    {
-      "key": "wikimedia:30184966",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Louis-Emile_Durandelle,_The_Eiffel_Tower_-_State_of_the_Construction,_1888.jpg",
-      "sha256": "9c67de360bab67bc5de849d7846bf1f2972ca0722b6152c48ef753fa309bc784",
-      "selected_at": "2026-11-19T20:30:34.202596+00:00",
-      "generation_id": "29005706-9bd9-499f-b22e-8bb3b8e57089"
-    },
-    {
       "key": "wikimedia:193592937",
       "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniye_Mosque,_Istanbul,_20260606_0805_1307.jpg",
       "sha256": "26df64530dc61e759160a1c798bdb74747632849c84f6261a4cd911d101bc2c6",
@@ -1400,6 +1372,34 @@
       "sha256": "dbf20f653a17945f152fc6b11217f8c215c02ea0dc85cef50215d5f757528fb6",
       "selected_at": "2026-11-28T07:45:33.754119+00:00",
       "generation_id": "03089918-5b3d-49f3-b5f9-bdd0d60e453a"
+    },
+    {
+      "key": "pixabay:199127",
+      "source_url": "https://pixabay.com/videos/search/ancient%20greek%20harbor/",
+      "sha256": "82ed5b8ade76dae03ba132009458738fa50e9dcbac80b3b6c9a9ece106adcc9d",
+      "selected_at": "2026-11-28T13:15:17.993237+00:00",
+      "generation_id": "14458074-5431-4b85-81e3-dc2f27048188"
+    },
+    {
+      "key": "wikimedia:91966776",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Die_ersten_Zahlungsmittel_(CC_BY_4.0).webm",
+      "sha256": "568a151b0a3e719f537cdac674fa87f4addbdfd514d4740e5fc34231cc6e4400",
+      "selected_at": "2026-11-28T13:16:04.202923+00:00",
+      "generation_id": "14458074-5431-4b85-81e3-dc2f27048188"
+    },
+    {
+      "key": "pixabay:120177",
+      "source_url": "https://pixabay.com/videos/search/history%20hundred/",
+      "sha256": "9a4c916017d641a60790a984dc31cd2bb3efaef9aaa6c9848d01701188fa6f15",
+      "selected_at": "2026-11-28T13:17:06.563634+00:00",
+      "generation_id": "14458074-5431-4b85-81e3-dc2f27048188"
+    },
+    {
+      "key": "pexels:17674905",
+      "source_url": "https://www.pexels.com/search/videos/ancient%20columns%20ruins/",
+      "sha256": "2571fad76cea1e5ec5a629636aab9a7a907428da666421ac979f0b3c1ef66811",
+      "selected_at": "2026-11-28T13:18:06.078162+00:00",
+      "generation_id": "14458074-5431-4b85-81e3-dc2f27048188"
     }
   ]
 }
