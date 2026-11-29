@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:141555190",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Don_Walsh_and_James_Cameron_in_front_of_the_Bathyscaph_Trieste.jpg",
-      "sha256": "6027bf879dd5ce7a179a770fae4d02bae337f71ac1cac2752b3abba01c28c9a3",
-      "selected_at": "2026-11-20T04:37:37.518503+00:00",
-      "generation_id": "b6131a5c-5b07-4161-9c44-4ee0f878bf92"
-    },
-    {
-      "key": "wikimedia:96466482",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Inside_KSC!_for_Nov._4,_2016_r_5lZ2S0zTg.webm",
-      "sha256": "a7c1a4e07f5a44316c654ff97bb7b93c8779936e859940f463e8817e1d7c64db",
-      "selected_at": "2026-11-20T04:38:01.491640+00:00",
-      "generation_id": "b6131a5c-5b07-4161-9c44-4ee0f878bf92"
-    },
-    {
-      "key": "pexels:8381461",
-      "source_url": "https://www.pexels.com/search/videos/science%20person/",
-      "sha256": "70a27765984e24a12d4c7fda7d85f67b099d52aef2d1e88046e70ce0de86cc2f",
-      "selected_at": "2026-11-20T04:38:21.178138+00:00",
-      "generation_id": "b6131a5c-5b07-4161-9c44-4ee0f878bf92"
-    },
-    {
-      "key": "wikimedia:84244221",
-      "source_url": "https://commons.wikimedia.org/wiki/File:A_Flight_Through_the_CANDELS_Ultra_Deep_Survey_Field.webm",
-      "sha256": "b872ad48d2969dfce16a9955d08ee655b691528dbd8417411b04e38c7a7e81cc",
-      "selected_at": "2026-11-20T04:38:47.893898+00:00",
-      "generation_id": "b6131a5c-5b07-4161-9c44-4ee0f878bf92"
-    },
-    {
       "key": "pexels:10480415",
       "source_url": "https://www.pexels.com/search/videos/history%20first/",
       "sha256": "d9ef78732dd984c1a60508271b66c38b70526f91c39cef34d57b01644f5d2247",
@@ -1400,6 +1372,34 @@
       "sha256": "d2175ef7e2d87dc91c8310a351719256e3d1a1f178ecab89722d8d589ebf454c",
       "selected_at": "2026-11-29T13:23:44.793384+00:00",
       "generation_id": "b2028118-01d1-4d21-811c-479df07c3c15"
+    },
+    {
+      "key": "pexels:10001215",
+      "source_url": "https://www.pexels.com/search/videos/milky%20way%20stars%20galaxy/",
+      "sha256": "414a2c7f979b62dcb3ff8fee8f0df595813786c005461d01f2e90fd4cbabb220",
+      "selected_at": "2026-11-29T16:59:26.115274+00:00",
+      "generation_id": "06c644f7-0419-4080-8dc4-9ce304ba8d6f"
+    },
+    {
+      "key": "pexels:4275306",
+      "source_url": "https://www.pexels.com/search/videos/history%20hundred/",
+      "sha256": "c782377f67c5ae3f3acb8c436f77947e1254fac7dfe16ab877dcafba52359a25",
+      "selected_at": "2026-11-29T17:00:58.510598+00:00",
+      "generation_id": "06c644f7-0419-4080-8dc4-9ce304ba8d6f"
+    },
+    {
+      "key": "wikimedia:166203178",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Multiwavelength_Vertical_Video_(SVS14798_-_reel_crab_v4).webm",
+      "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
+      "selected_at": "2026-11-29T17:06:32.806642+00:00",
+      "generation_id": "06c644f7-0419-4080-8dc4-9ce304ba8d6f"
+    },
+    {
+      "key": "wikimedia:199584773",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Collage_of_cutouts_of_star-forming_region_IC_348_(Webb_NIRCam_image)_(weic2619b).webm",
+      "sha256": "21940e8c3e543f5f35b36ce042472d3aedeff99b796d523900c8766c6f16dd53",
+      "selected_at": "2026-11-29T17:09:37.900859+00:00",
+      "generation_id": "06c644f7-0419-4080-8dc4-9ce304ba8d6f"
     }
   ]
 }
