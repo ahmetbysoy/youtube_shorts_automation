@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pexels:2402375",
-      "source_url": "https://www.pexels.com/search/videos/documentary%20animal/",
-      "sha256": "83c7289f32e263bb15c537590a4b6c9fef02e2ad87443c76792abaed796c7293",
-      "selected_at": "2026-11-20T03:53:48.227492+00:00",
-      "generation_id": "55b3b460-019e-4d94-a22f-1e4599bc117a"
-    },
-    {
-      "key": "pexels:10953795",
-      "source_url": "https://www.pexels.com/search/videos/documentary%20snow/",
-      "sha256": "9adb0878c4663d372e601aa8a9f082960cd089a272cf97f7ec14cfae83c938cd",
-      "selected_at": "2026-11-20T03:54:25.289738+00:00",
-      "generation_id": "55b3b460-019e-4d94-a22f-1e4599bc117a"
-    },
-    {
-      "key": "pexels:10949965",
-      "source_url": "https://www.pexels.com/search/videos/documentary%20country/",
-      "sha256": "340480d194d7cd16475d59fa7a287a122a46acf4d69bce757adcb565226ec1d6",
-      "selected_at": "2026-11-20T03:54:42.643689+00:00",
-      "generation_id": "55b3b460-019e-4d94-a22f-1e4599bc117a"
-    },
-    {
-      "key": "pexels:17670032",
-      "source_url": "https://www.pexels.com/search/videos/documentary%20however/",
-      "sha256": "38cf66c1b121376d53b87a17862728074d509582b6cb0c2edf04595bf6b15ae2",
-      "selected_at": "2026-11-20T03:55:03.864132+00:00",
-      "generation_id": "55b3b460-019e-4d94-a22f-1e4599bc117a"
-    },
-    {
       "key": "wikimedia:141555190",
       "source_url": "https://commons.wikimedia.org/wiki/File:Don_Walsh_and_James_Cameron_in_front_of_the_Bathyscaph_Trieste.jpg",
       "sha256": "6027bf879dd5ce7a179a770fae4d02bae337f71ac1cac2752b3abba01c28c9a3",
@@ -1400,6 +1372,34 @@
       "sha256": "281df4ee2e59fb1c61752d3bc76000bacaa8a240635a8b087dd4593be9f0ecc2",
       "selected_at": "2026-11-29T10:43:40.956393+00:00",
       "generation_id": "d34c7deb-0212-4c3d-be36-7c870c0f51dc"
+    },
+    {
+      "key": "pexels:3196465",
+      "source_url": "https://www.pexels.com/search/videos/science%20named/",
+      "sha256": "318d84ea0c2213c50737954fb70db37c166ae71ea6a3b8ec10fd2d3758114c12",
+      "selected_at": "2026-11-29T13:21:04.282588+00:00",
+      "generation_id": "b2028118-01d1-4d21-811c-479df07c3c15"
+    },
+    {
+      "key": "pexels:10882975",
+      "source_url": "https://www.pexels.com/search/videos/neutron%20star%20cosmos/",
+      "sha256": "e5acc1349c6c83edcaf3b4c9aea84f792c937ead950d41dc0ede52e806f01dc0",
+      "selected_at": "2026-11-29T13:21:59.087719+00:00",
+      "generation_id": "b2028118-01d1-4d21-811c-479df07c3c15"
+    },
+    {
+      "key": "wikimedia:177174256",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Birmingham_proton_synchrotron_01.jpg",
+      "sha256": "62c6d7a7a452b6ccae175c9887da4e73f6cb13e07583a885fea6c17b697a950d",
+      "selected_at": "2026-11-29T13:22:29.942246+00:00",
+      "generation_id": "b2028118-01d1-4d21-811c-479df07c3c15"
+    },
+    {
+      "key": "pexels:12275352",
+      "source_url": "https://www.pexels.com/search/videos/supernova%20explosion%20space/",
+      "sha256": "d2175ef7e2d87dc91c8310a351719256e3d1a1f178ecab89722d8d589ebf454c",
+      "selected_at": "2026-11-29T13:23:44.793384+00:00",
+      "generation_id": "b2028118-01d1-4d21-811c-479df07c3c15"
     }
   ]
 }
