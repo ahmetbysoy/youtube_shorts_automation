@@ -2128,5 +2128,70 @@
       "created_at": "2026-11-24T20:41:31.128914+00:00"
     }
   ],
-  "pending": []
+  "pending": [
+    {
+      "title": "Dünyanın En Derin Noktasında Plastik Torba Bulundu! #Shorts",
+      "topic": "Bilim",
+      "topic_subject": "Dünyanın En Derin Noktasında Plastik Torba Bulundu! #Shorts",
+      "topic_key": "",
+      "category": "bilim",
+      "entities": [
+        "bilim",
+        "bulundu",
+        "derin",
+        "dunyanin",
+        "noktasinda",
+        "plastik",
+        "torba"
+      ],
+      "claims": [],
+      "scenario_tokens": [
+        "ambalaj",
+        "arastirmaci",
+        "ayric",
+        "besinc",
+        "bile",
+        "bilim",
+        "buld",
+        "buyuk",
+        "canlilard",
+        "challenger",
+        "cukur",
+        "dalis",
+        "depth",
+        "discover",
+        "earth",
+        "ekspedisyon",
+        "erisilmez",
+        "etki",
+        "etti",
+        "hic",
+        "insanligin",
+        "isig",
+        "kanitlad",
+        "kesif",
+        "kilometr",
+        "kullanimlik",
+        "marian",
+        "nokta",
+        "noktas",
+        "nun",
+        "okyanusun",
+        "parcacik",
+        "plastik",
+        "seker",
+        "sun",
+        "te",
+        "tek",
+        "tespit",
+        "torb",
+        "ulasamadig",
+        "ulastigin",
+        "yasayan"
+      ],
+      "created_at": "2026-11-29T10:38:12.347874+00:00",
+      "reservation_id": "9740d47e-37cc-40cd-96b4-0d4f5f6cab9d",
+      "run_id": "46252953023:1"
+    }
+  ]
 }
