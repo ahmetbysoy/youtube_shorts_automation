@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-11-20T21:43:07.088444+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "R_EfF7h8JIM",
-    "url": "https://youtube.com/shorts/R_EfF7h8JIM",
-    "title": "Fatih Sultan Mehmet Gemileri Karadan Nasıl Yürüttü? #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-11-21T01:34:57.457701+00:00",
     "status": "published",
     "channel_id": "1",
@@ -352,6 +343,12 @@
   },
   {
     "timestamp": "2026-11-30T03:34:13.946411+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "upload"
+  },
+  {
+    "timestamp": "2026-11-30T08:20:36.314376+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "upload"
