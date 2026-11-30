@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:107955449",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Battle_of_Focchies,_1649_RCIN_723088.jpg",
-      "sha256": "66d5b5f46c32bf5fb2dddef2d0fcc87e1ecb2f52b72cb1d1f0f25c1912e3c83f",
-      "selected_at": "2026-11-20T21:37:12.859312+00:00",
-      "generation_id": "476c528d-f88d-4d46-a920-faf92138b477"
-    },
-    {
-      "key": "wikimedia:91966776",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Die_ersten_Zahlungsmittel_(CC_BY_4.0).webm",
-      "sha256": "568a151b0a3e719f537cdac674fa87f4addbdfd514d4740e5fc34231cc6e4400",
-      "selected_at": "2026-11-20T21:38:32.691372+00:00",
-      "generation_id": "476c528d-f88d-4d46-a920-faf92138b477"
-    },
-    {
-      "key": "pexels:11436307",
-      "source_url": "https://www.pexels.com/search/videos/wooden%20ship%20ropes/",
-      "sha256": "6dc50cdf8e9c9a56504037576961996392f61108504ed3367999a9f944c8aaba",
-      "selected_at": "2026-11-20T21:39:42.483831+00:00",
-      "generation_id": "476c528d-f88d-4d46-a920-faf92138b477"
-    },
-    {
-      "key": "wikimedia:165938133",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Explore_Oregon_Recreation-_Alvord_Desert_(26094770103).webm",
-      "sha256": "ca8dfe261067bf9850eca71f9b14e9e24d9cb798bb902bf144776fc5f1b0e8cb",
-      "selected_at": "2026-11-20T21:40:45.854771+00:00",
-      "generation_id": "476c528d-f88d-4d46-a920-faf92138b477"
-    },
-    {
       "key": "wikimedia:178341780",
       "source_url": "https://commons.wikimedia.org/wiki/File:20251019_Replica_DNA_double_helix_model_Berlin_03.jpg",
       "sha256": "cc982773c7bd6e99c283ac531b62ab992b5ea105fbab925c48ef872cadbf85e1",
@@ -1400,6 +1372,34 @@
       "sha256": "b74b8ac9f9d732008ae3e00020e9616006dfa17c968cdb1a17044deb449cd489",
       "selected_at": "2026-11-30T08:16:43.535608+00:00",
       "generation_id": "5b2e2f1f-31d4-4ee6-9564-8346fb7f0482"
+    },
+    {
+      "key": "wikimedia:179476944",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Tower_at_Pena_Palace,_Sintra,_Portugal_(54876827882).jpg",
+      "sha256": "13c5d7ab80c0f6c44a155aad7dd2776ebf65a92fac97430fd5788f16d9ed0e3b",
+      "selected_at": "2026-11-30T11:55:40.450884+00:00",
+      "generation_id": "29643225-e8d2-47fa-92c1-315c724f3e5c"
+    },
+    {
+      "key": "pixabay:144042",
+      "source_url": "https://pixabay.com/videos/search/history%20special/",
+      "sha256": "b77636ce961d1ed7ad0fe90ab963a0b64b4dda9dc03e6582e08a3facc6fe923c",
+      "selected_at": "2026-11-30T11:56:34.193144+00:00",
+      "generation_id": "29643225-e8d2-47fa-92c1-315c724f3e5c"
+    },
+    {
+      "key": "wikimedia:18723643",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_view_near_Naze_(JW_Edy,_plate_01).jpg",
+      "sha256": "ba2c6ff2c75a2474c2bf48b18bbb8e13eea3976ed76b544b3fff0f61a52a7495",
+      "selected_at": "2026-11-30T11:59:16.661283+00:00",
+      "generation_id": "29643225-e8d2-47fa-92c1-315c724f3e5c"
+    },
+    {
+      "key": "wikimedia:165929380",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Warner_Wetlands_(33212280042).webm",
+      "sha256": "5e7ffa71cbcc52bfa9a10a5f7f71ba75833481f501deb71ef85ab95efa400ba1",
+      "selected_at": "2026-11-30T11:59:46.982544+00:00",
+      "generation_id": "29643225-e8d2-47fa-92c1-315c724f3e5c"
     }
   ]
 }
