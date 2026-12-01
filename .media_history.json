@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:24062880",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Immunology_laboratory_at_the_central_cancer_research_labs.jpg",
-      "sha256": "97d721bebb0fce37992a4f6cc70ead8f48dd37483ffe90fdaa9dc9be117d8889",
-      "selected_at": "2026-11-21T12:57:02.005457+00:00",
-      "generation_id": "63511d5b-82a4-40c0-b42a-476b9015417e"
-    },
-    {
-      "key": "pixabay:144043",
-      "source_url": "https://pixabay.com/videos/search/history%20first/",
-      "sha256": "98a1cf0030631c1395e2ca0a603307aad86f90b5bf151d97abd5477e7441a40b",
-      "selected_at": "2026-11-21T12:58:28.417735+00:00",
-      "generation_id": "63511d5b-82a4-40c0-b42a-476b9015417e"
-    },
-    {
-      "key": "pixabay:29823",
-      "source_url": "https://pixabay.com/videos/search/ada%20lovelace%20portrait%20vintage/",
-      "sha256": "3e0840ebbbe997875b65113f9725c0cb2317a4b0ec95736716f9d661683da234",
-      "selected_at": "2026-11-21T12:59:44.790588+00:00",
-      "generation_id": "63511d5b-82a4-40c0-b42a-476b9015417e"
-    },
-    {
-      "key": "wikimedia:22629582",
-      "source_url": "https://commons.wikimedia.org/wiki/File:British_-_Sir_William_Lovelace_Kt._of_Bethersden_-_Google_Art_Project.jpg",
-      "sha256": "999ae8b64584c6765c9e174dbdd11a603400297a899d38c3f0c028db387cc74b",
-      "selected_at": "2026-11-21T13:00:08.139898+00:00",
-      "generation_id": "63511d5b-82a4-40c0-b42a-476b9015417e"
-    },
-    {
       "key": "wikimedia:199774167",
       "source_url": "https://commons.wikimedia.org/wiki/File:A_Legacy_of_Discovery,_Built_for_the_Future_(A_History_of_NASA_Science_Video_MAIN).webm",
       "sha256": "8f19bc7210a263850975f7fff789dd84d37d914581823f08d1eed4a17137a8a1",
@@ -1400,6 +1372,34 @@
       "sha256": "e1ab32c1b6457f690c7022aea97d5ff9ced46fd2f7cb76efde81ea65b7f7ff9f",
       "selected_at": "2026-11-30T21:32:22.045126+00:00",
       "generation_id": "38c42fcb-5c46-4470-8f72-ac4325ec197b"
+    },
+    {
+      "key": "wikimedia:64482053",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_equipment,_Chemical_Faculty,_Gdansk_University_of_Technology.jpg",
+      "sha256": "0df84132299b5da4cfde26d8be4629760b32409a9fa44e8388c5902fe00facdd",
+      "selected_at": "2026-12-01T02:35:12.480329+00:00",
+      "generation_id": "ab94ef9f-728e-47e9-8507-a7565f6f79b7"
+    },
+    {
+      "key": "pixabay:143453",
+      "source_url": "https://pixabay.com/videos/search/speed%20of%20light%20beam%20cosmos/",
+      "sha256": "514fae559f48a41b9e603c2b515c48cf6f1dc37eea09005483375bf3fe5921d1",
+      "selected_at": "2026-12-01T02:35:44.775187+00:00",
+      "generation_id": "ab94ef9f-728e-47e9-8507-a7565f6f79b7"
+    },
+    {
+      "key": "pixabay:136959",
+      "source_url": "https://pixabay.com/videos/search/photon%20travel%20space%20stars/",
+      "sha256": "51eee42a5083dfc3c6fcc157b4db1d7355230e00b3a1eb452d7e1457ccf1ea46",
+      "selected_at": "2026-12-01T02:36:17.958691+00:00",
+      "generation_id": "ab94ef9f-728e-47e9-8507-a7565f6f79b7"
+    },
+    {
+      "key": "pixabay:159050",
+      "source_url": "https://pixabay.com/videos/search/einstein%20theory%20physics/",
+      "sha256": "4a7cec1090b7cf516bcd298dfab5c151bb3a7e2036c53acb6246d15327d6fa5a",
+      "selected_at": "2026-12-01T02:36:52.164393+00:00",
+      "generation_id": "ab94ef9f-728e-47e9-8507-a7565f6f79b7"
     }
   ]
 }
