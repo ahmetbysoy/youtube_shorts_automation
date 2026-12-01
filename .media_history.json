@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:199774167",
-      "source_url": "https://commons.wikimedia.org/wiki/File:A_Legacy_of_Discovery,_Built_for_the_Future_(A_History_of_NASA_Science_Video_MAIN).webm",
-      "sha256": "8f19bc7210a263850975f7fff789dd84d37d914581823f08d1eed4a17137a8a1",
-      "selected_at": "2026-11-21T14:26:07.920940+00:00",
-      "generation_id": "3977f66e-033a-4cd6-b631-0eaad39c5395"
-    },
-    {
-      "key": "pixabay:121650",
-      "source_url": "https://pixabay.com/videos/search/science%20sun/",
-      "sha256": "dbeca3436ea747e32cc0e969acd59e4c7412e9799b30c85a2a211f6899a1568d",
-      "selected_at": "2026-11-21T14:27:43.581745+00:00",
-      "generation_id": "3977f66e-033a-4cd6-b631-0eaad39c5395"
-    },
-    {
-      "key": "wikimedia:150967229",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Atmospheric_Carbon_Dioxide_Tagged_by_Source_for_Science-on-a-Sphere_(SVS5273_-_SOS_TaggedCO2_4-1-2024a_co2_BB_quality_ScienceOnASphere_2048p30).webm",
-      "sha256": "ba85ccf7739781291122fb19637f517fac4a16cfad2d661ef0d4133181a2811c",
-      "selected_at": "2026-11-21T14:28:54.486090+00:00",
-      "generation_id": "3977f66e-033a-4cd6-b631-0eaad39c5395"
-    },
-    {
-      "key": "pixabay:2",
-      "source_url": "https://pixabay.com/videos/search/science%20but/",
-      "sha256": "7a6dda2c773ef782170f3333adf8bafa40cc9059170ed3a4e9a23cbadab170e4",
-      "selected_at": "2026-11-21T14:30:15.989025+00:00",
-      "generation_id": "3977f66e-033a-4cd6-b631-0eaad39c5395"
-    },
-    {
       "key": "pixabay:290679",
       "source_url": "https://pixabay.com/videos/search/ancient%20mesopotamia%20temple/",
       "sha256": "6c0b5d8409ea30242cfdd85abc2aa541b6b8aa61b768d49e55d9ec66c2d68004",
@@ -1400,6 +1372,34 @@
       "sha256": "4a7cec1090b7cf516bcd298dfab5c151bb3a7e2036c53acb6246d15327d6fa5a",
       "selected_at": "2026-12-01T02:36:52.164393+00:00",
       "generation_id": "ab94ef9f-728e-47e9-8507-a7565f6f79b7"
+    },
+    {
+      "key": "pixabay:350334",
+      "source_url": "https://pixabay.com/videos/search/kitalar%20tirnaklarimizin%20uzama%20hiziyla/",
+      "sha256": "aac8ec8cd32891acbacf97389bdabdaf010ae834805a7da82eade88ab9e26815",
+      "selected_at": "2026-12-01T06:54:03.775484+00:00",
+      "generation_id": "dc3ede4e-44e5-44ca-9bb7-957d80a37ab9"
+    },
+    {
+      "key": "wikimedia:151205140",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Year_in_Climate_(SVS14364).webm",
+      "sha256": "44c64976b2422087de41397607a1c98358c33422dcc7d01a5a28400c45bb8fc4",
+      "selected_at": "2026-12-01T06:55:04.489441+00:00",
+      "generation_id": "dc3ede4e-44e5-44ca-9bb7-957d80a37ab9"
+    },
+    {
+      "key": "pixabay:186389",
+      "source_url": "https://pixabay.com/videos/search/himalaya%20mountains%20peak/",
+      "sha256": "18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf",
+      "selected_at": "2026-12-01T06:55:39.854417+00:00",
+      "generation_id": "dc3ede4e-44e5-44ca-9bb7-957d80a37ab9"
+    },
+    {
+      "key": "wikimedia:157399783",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Bahamas_(MODIS_2025-01-01).jpg",
+      "sha256": "b77f189598ff5eeb3583793b9ede472fdb5dc1566e58c0156e4ce6828cf90e58",
+      "selected_at": "2026-12-01T06:58:31.584024+00:00",
+      "generation_id": "dc3ede4e-44e5-44ca-9bb7-957d80a37ab9"
     }
   ]
 }
