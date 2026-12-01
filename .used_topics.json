@@ -2128,5 +2128,69 @@
       "created_at": "2026-11-24T20:41:31.128914+00:00"
     }
   ],
-  "pending": []
+  "pending": [
+    {
+      "title": "Nötron Yıldızlarının Çekirdeğinde 'Nükleer Makarna' Var! #Shorts",
+      "topic": "Bilim",
+      "topic_subject": "Nötron Yıldızlarının Çekirdeğinde 'Nükleer Makarna' Var! #Shorts",
+      "topic_key": "",
+      "category": "bilim",
+      "entities": [
+        "bilim",
+        "cekirdeginde",
+        "makarna",
+        "notron",
+        "nukleer",
+        "var",
+        "yildizlarinin"
+      ],
+      "claims": [],
+      "scenario_tokens": [
+        "adi",
+        "altind",
+        "astrofizikci",
+        "basinci",
+        "benzer",
+        "bilgisayar",
+        "bilim",
+        "cekirdeg",
+        "celig",
+        "cokmus",
+        "complete",
+        "dev",
+        "evren",
+        "fazl",
+        "gerekir",
+        "gore",
+        "gucl",
+        "kabug",
+        "kat",
+        "katman",
+        "kirmak",
+        "konuld",
+        "korkunc",
+        "kuvvet",
+        "lazany",
+        "madde",
+        "makarn",
+        "mass",
+        "notron",
+        "nukleer",
+        "omrun",
+        "proton",
+        "resmen",
+        "sekillerd",
+        "sikisir",
+        "simulasyon",
+        "spagett",
+        "super",
+        "var",
+        "yapisin",
+        "yildiz"
+      ],
+      "created_at": "2026-12-01T21:26:16.175180+00:00",
+      "reservation_id": "a1545b26-21dd-4b4a-9323-7c423665772e",
+      "run_id": "46748023555:1"
+    }
+  ]
 }
