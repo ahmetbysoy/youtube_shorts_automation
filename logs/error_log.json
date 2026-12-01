@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-11-21T22:29:18.772816+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "O3HXd5PubPQ",
-    "url": "https://youtube.com/shorts/O3HXd5PubPQ",
-    "title": "1349'da Altın Değerinde Tutulan Baharat: Karabiber! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-11-22T00:02:06.290200+00:00",
     "status": "error",
     "channel_id": "1",
@@ -337,6 +328,12 @@
   },
   {
     "timestamp": "2026-12-01T07:02:31.283083+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "upload"
+  },
+  {
+    "timestamp": "2026-12-01T11:01:51.095750+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "upload"
