@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-11-21T17:43:04.236459+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "YmLYCJoqQ2w",
-    "url": "https://youtube.com/shorts/YmLYCJoqQ2w",
-    "title": "Babil'in Asma Bahçeleri Gerçekte Ninova'da mıydı? #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-11-21T22:29:18.772816+00:00",
     "status": "published",
     "channel_id": "1",
@@ -340,6 +331,12 @@
   },
   {
     "timestamp": "2026-12-01T02:40:47.622087+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "upload"
+  },
+  {
+    "timestamp": "2026-12-01T07:02:31.283083+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "upload"
