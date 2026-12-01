@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:11718",
-      "source_url": "https://pixabay.com/videos/search/black%20pepper%20spices/",
-      "sha256": "5dce73fcc2167f9c5375500c02b696e7a903ea80581b0cdee905e50b4b693d4e",
-      "selected_at": "2026-11-21T22:15:06.590391+00:00",
-      "generation_id": "0b121a9e-4fd0-4987-bfe4-7420dd3bf255"
-    },
-    {
-      "key": "wikimedia:179476944",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Tower_at_Pena_Palace,_Sintra,_Portugal_(54876827882).jpg",
-      "sha256": "13c5d7ab80c0f6c44a155aad7dd2776ebf65a92fac97430fd5788f16d9ed0e3b",
-      "selected_at": "2026-11-21T22:19:35.111420+00:00",
-      "generation_id": "0b121a9e-4fd0-4987-bfe4-7420dd3bf255"
-    },
-    {
-      "key": "pixabay:144654",
-      "source_url": "https://pixabay.com/videos/search/history%20even/",
-      "sha256": "ce041cc89d526cad4f768bddc0901f0d375b10296a9780b90efeedcb61d5d4c2",
-      "selected_at": "2026-11-21T22:20:52.483514+00:00",
-      "generation_id": "0b121a9e-4fd0-4987-bfe4-7420dd3bf255"
-    },
-    {
-      "key": "wikimedia:30862034",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Deck_of_sailing_ship_at_Port_Los_Angeles,_ca.1905_(CHS-1491).jpg",
-      "sha256": "c08582c5008c92ac348ef5833a6cf13a04dfff025d7ab5f39e424a19b52a39f6",
-      "selected_at": "2026-11-21T22:23:07.861413+00:00",
-      "generation_id": "0b121a9e-4fd0-4987-bfe4-7420dd3bf255"
-    },
-    {
       "key": "pixabay:100549",
       "source_url": "https://pixabay.com/videos/search/science%20color/",
       "sha256": "0ab3455fbc006c52d462f83597841f4594944e1b105b8a49330dcf6a49f443be",
@@ -1400,6 +1372,34 @@
       "sha256": "108897ec2bedc04ffb4b9a7c24c647bbef8e0d960c2e896b0bf6f6a705bfd7b5",
       "selected_at": "2026-12-01T10:57:48.235385+00:00",
       "generation_id": "1a99d991-219d-44ec-9451-fce00f92287e"
+    },
+    {
+      "key": "wikimedia:150274341",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Continued_Strong_Solar_Flare_Activity-_May_10-14,_2024_(SVS14589_-_X1pt7_Flare_May_14_2024_171-131_crop).webm",
+      "sha256": "cea3e318fccf026b5f619bf5786f7867ff0dabc15a2599d44840f83d3b9dc1f9",
+      "selected_at": "2026-12-01T21:27:18.244851+00:00",
+      "generation_id": "6e4f0cee-9c5f-46f7-b2bc-5d60f1434d57"
+    },
+    {
+      "key": "wikimedia:20226482",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fermi_Gamma-ray_Space_Telescope_epicycles_or_the_Vela_Pulsar_path.jpg",
+      "sha256": "e74f4428689020cdd142d56f057a17a38ef9d20653ea80af32f52a6dad435f1e",
+      "selected_at": "2026-12-01T21:28:15.576555+00:00",
+      "generation_id": "6e4f0cee-9c5f-46f7-b2bc-5d60f1434d57"
+    },
+    {
+      "key": "wikimedia:177174258",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Birmingham_proton_synchrotron_02.jpg",
+      "sha256": "140863cbd340a66c01ae54fcd395ca5633c9bd04cdf2fe7c3f76ed538c3ce054",
+      "selected_at": "2026-12-01T21:28:50.464587+00:00",
+      "generation_id": "6e4f0cee-9c5f-46f7-b2bc-5d60f1434d57"
+    },
+    {
+      "key": "wikimedia:166203178",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Multiwavelength_Vertical_Video_(SVS14798_-_reel_crab_v4).webm",
+      "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
+      "selected_at": "2026-12-01T21:32:22.368631+00:00",
+      "generation_id": "6e4f0cee-9c5f-46f7-b2bc-5d60f1434d57"
     }
   ]
 }
