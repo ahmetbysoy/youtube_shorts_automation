@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:290679",
-      "source_url": "https://pixabay.com/videos/search/ancient%20mesopotamia%20temple/",
-      "sha256": "6c0b5d8409ea30242cfdd85abc2aa541b6b8aa61b768d49e55d9ec66c2d68004",
-      "selected_at": "2026-11-21T17:28:46.953054+00:00",
-      "generation_id": "07fc9fc9-a0a3-4832-974d-3c6bbe984bb0"
-    },
-    {
-      "key": "wikimedia:61648622",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Lisa-_Start_the_Conversation_About_Family_History_of_Breast_Cancer.webm",
-      "sha256": "01e93a40fa60b4cb6b8282ef313227312ac394a9ec22f23b321edacfc1cadeba",
-      "selected_at": "2026-11-21T17:30:35.966033+00:00",
-      "generation_id": "07fc9fc9-a0a3-4832-974d-3c6bbe984bb0"
-    },
-    {
-      "key": "wikimedia:166203178",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Multiwavelength_Vertical_Video_(SVS14798_-_reel_crab_v4).webm",
-      "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
-      "selected_at": "2026-11-21T17:35:19.959534+00:00",
-      "generation_id": "07fc9fc9-a0a3-4832-974d-3c6bbe984bb0"
-    },
-    {
-      "key": "pixabay:128150",
-      "source_url": "https://pixabay.com/videos/search/history%20along/",
-      "sha256": "7a600e8d60f0ae333e076ffe92d8299849b2b7aec0d5d37c5ae7a9fe6613e388",
-      "selected_at": "2026-11-21T17:36:45.196501+00:00",
-      "generation_id": "07fc9fc9-a0a3-4832-974d-3c6bbe984bb0"
-    },
-    {
       "key": "pixabay:11718",
       "source_url": "https://pixabay.com/videos/search/black%20pepper%20spices/",
       "sha256": "5dce73fcc2167f9c5375500c02b696e7a903ea80581b0cdee905e50b4b693d4e",
@@ -1400,6 +1372,34 @@
       "sha256": "b77f189598ff5eeb3583793b9ede472fdb5dc1566e58c0156e4ce6828cf90e58",
       "selected_at": "2026-12-01T06:58:31.584024+00:00",
       "generation_id": "dc3ede4e-44e5-44ca-9bb7-957d80a37ab9"
+    },
+    {
+      "key": "wikimedia:64482054",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_glass_Gdansk_University_of_Technology.jpg",
+      "sha256": "0230b4412d802390640aac4acd9ea7a20e2545ef637d1cbf83ed1a9126581ece",
+      "selected_at": "2026-12-01T10:54:29.768663+00:00",
+      "generation_id": "1a99d991-219d-44ec-9451-fce00f92287e"
+    },
+    {
+      "key": "wikimedia:122549055",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2012_Sombke_et_al_f01.png",
+      "sha256": "69823aa907bafa9e2c17008f298b5d57d9a6204f739ee402f3e23324f6c2d2e9",
+      "selected_at": "2026-12-01T10:54:47.017248+00:00",
+      "generation_id": "1a99d991-219d-44ec-9451-fce00f92287e"
+    },
+    {
+      "key": "pixabay:119967",
+      "source_url": "https://pixabay.com/videos/search/brain%20anatomy%20visualization/",
+      "sha256": "ab2bc458a007d4a0971442b55ea7479ec7230415e3146eeaeb2344d2f19170e5",
+      "selected_at": "2026-12-01T10:55:16.352455+00:00",
+      "generation_id": "1a99d991-219d-44ec-9451-fce00f92287e"
+    },
+    {
+      "key": "wikimedia:64482056",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_glass_Gdansk_University_of_Technology1.jpg",
+      "sha256": "108897ec2bedc04ffb4b9a7c24c647bbef8e0d960c2e896b0bf6f6a705bfd7b5",
+      "selected_at": "2026-12-01T10:57:48.235385+00:00",
+      "generation_id": "1a99d991-219d-44ec-9451-fce00f92287e"
     }
   ]
 }
