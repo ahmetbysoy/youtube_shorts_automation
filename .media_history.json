@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:45235280",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Freezing_workers%27_cottages_at_northern_end_of_Tokomaru_Bay,_East_Coast_(21636279796).jpg",
-      "sha256": "a19c9db6332e4820892cfb20b4bc6eada8611bcadba4fd49c2997b72e31c1b8b",
-      "selected_at": "2026-11-22T00:11:28.837167+00:00",
-      "generation_id": "5b18f5d8-d8c6-450a-8c53-5e9d9ca9a413"
-    },
-    {
-      "key": "wikimedia:195286151",
-      "source_url": "https://commons.wikimedia.org/wiki/File:D-Day_82-_Airborne_Jump_Reel_(1011548).webm",
-      "sha256": "4be5ccdc9f8ad627f706ccab782cdd3df214935f365609159a6320028678243d",
-      "selected_at": "2026-11-22T00:12:19.604322+00:00",
-      "generation_id": "5b18f5d8-d8c6-450a-8c53-5e9d9ca9a413"
-    },
-    {
-      "key": "pixabay:115067",
-      "source_url": "https://pixabay.com/videos/search/history%20soldier/",
-      "sha256": "9bdbd16f04dde35450a5693624a4686cc81766f46378035be3b304f0615ba8e9",
-      "selected_at": "2026-11-22T00:13:10.669130+00:00",
-      "generation_id": "5b18f5d8-d8c6-450a-8c53-5e9d9ca9a413"
-    },
-    {
-      "key": "wikimedia:91966776",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Die_ersten_Zahlungsmittel_(CC_BY_4.0).webm",
-      "sha256": "568a151b0a3e719f537cdac674fa87f4addbdfd514d4740e5fc34231cc6e4400",
-      "selected_at": "2026-11-22T00:13:43.943539+00:00",
-      "generation_id": "5b18f5d8-d8c6-450a-8c53-5e9d9ca9a413"
-    },
-    {
       "key": "pixabay:2800",
       "source_url": "https://pixabay.com/videos/search/blue%20eye%20iris%20macro%20closeup/",
       "sha256": "750b475b10e44bd2d790a07bbc964e964091bb6e3add505b528165bc835c3ed7",
@@ -1400,6 +1372,34 @@
       "sha256": "910d33179b62820fe60ee84510604bd6f00d860d16f8aeca8b4297c72d7cbe4a",
       "selected_at": "2026-12-02T04:29:21.143945+00:00",
       "generation_id": "5273ef23-34b2-4404-a3a8-df8e4c21e10f"
+    },
+    {
+      "key": "wikimedia:84518925",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_electrotechnical_laboratory_at_Gda%C5%84sk_University_of_Technology.jpg",
+      "sha256": "eddd754c1bc8e2eeeb0ebfcfdbbfeb53c2b8e9aafbdecd14d7a8a09d66d06e21",
+      "selected_at": "2026-12-02T10:51:27.914864+00:00",
+      "generation_id": "12b07c67-1ae1-4298-8495-602677100a52"
+    },
+    {
+      "key": "wikimedia:122549232",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2012_Sombke_et_al_f04.png",
+      "sha256": "a10961f1933f7e88708b0dff19b843d4b8d3703be2544dfed3e32be47543c7ec",
+      "selected_at": "2026-12-02T10:51:43.385508+00:00",
+      "generation_id": "12b07c67-1ae1-4298-8495-602677100a52"
+    },
+    {
+      "key": "pixabay:15522",
+      "source_url": "https://pixabay.com/videos/search/brain%20anatomy%20visualization/",
+      "sha256": "ab2bc458a007d4a0971442b55ea7479ec7230415e3146eeaeb2344d2f19170e5",
+      "selected_at": "2026-12-02T10:52:12.927037+00:00",
+      "generation_id": "12b07c67-1ae1-4298-8495-602677100a52"
+    },
+    {
+      "key": "wikimedia:84518926",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_electrotechnical_laboratory_at_Chemical_Faculty_of_Gda%C5%84sk_University_of_Technology.jpg",
+      "sha256": "2e57609449f08201dc330db0716841d68c20ade86050df6c5cc386af9cec66bf",
+      "selected_at": "2026-12-02T10:54:52.076195+00:00",
+      "generation_id": "12b07c67-1ae1-4298-8495-602677100a52"
     }
   ]
 }
