@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:2800",
-      "source_url": "https://pixabay.com/videos/search/blue%20eye%20iris%20macro%20closeup/",
-      "sha256": "750b475b10e44bd2d790a07bbc964e964091bb6e3add505b528165bc835c3ed7",
-      "selected_at": "2026-11-22T06:40:54.942212+00:00",
-      "generation_id": "87a7360c-f00e-4835-ae00-2405ace1e851"
-    },
-    {
-      "key": "pixabay:169951",
-      "source_url": "https://pixabay.com/videos/search/eye%20color%20photography/",
-      "sha256": "50e8c2f19f12f15ee245b298a5906cfad3f3f597d7ab25235937ef3ec01ef290",
-      "selected_at": "2026-11-22T06:42:04.119606+00:00",
-      "generation_id": "87a7360c-f00e-4835-ae00-2405ace1e851"
-    },
-    {
-      "key": "pixabay:121756",
-      "source_url": "https://pixabay.com/videos/search/light%20scattering%20optics/",
-      "sha256": "da119ced57510f25da6bebd0d787366ae750385914c8df9552ae4a3380bb2b95",
-      "selected_at": "2026-11-22T06:43:08.661725+00:00",
-      "generation_id": "87a7360c-f00e-4835-ae00-2405ace1e851"
-    },
-    {
-      "key": "wikimedia:43704458",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Biophysical_science_(1962)_(20383247785).jpg",
-      "sha256": "f8130f19f00c42cd6e81e1fc99fc61fd72cefbf53424224f0abc62fa57789293",
-      "selected_at": "2026-11-22T06:44:15.873325+00:00",
-      "generation_id": "87a7360c-f00e-4835-ae00-2405ace1e851"
-    },
-    {
       "key": "wikimedia:200114463",
       "source_url": "https://commons.wikimedia.org/wiki/File:10th_Mountain_Division%E2%80%99s_Run_of_Heritage-_Reel_(960744).webm",
       "sha256": "ea0281e3817c6d7ecc591dee46107d0d61277ffc44b9b9edbe704948ba1697d5",
@@ -1400,6 +1372,34 @@
       "sha256": "2e57609449f08201dc330db0716841d68c20ade86050df6c5cc386af9cec66bf",
       "selected_at": "2026-12-02T10:54:52.076195+00:00",
       "generation_id": "12b07c67-1ae1-4298-8495-602677100a52"
+    },
+    {
+      "key": "wikimedia:151993747",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Discovering_Earth%E2%80%99s_Third_Global_Energy_Field_(SVS14628_-_Endurance_SEQ3C_4K).webm",
+      "sha256": "f3622c00b61135aff2095c8635d3d3da4eeb72ffc1b77fffbf344fcbd5c8266e",
+      "selected_at": "2026-12-02T17:36:08.662646+00:00",
+      "generation_id": "404e411a-9a65-48a7-9464-b51724cdd59b"
+    },
+    {
+      "key": "pexels:10296171",
+      "source_url": "https://www.pexels.com/search/videos/cosmic%20dust%20particle%20microscope/",
+      "sha256": "57a99806506a60448726de5e7579f9a350764da610a8034fda3faa34aa160cdc",
+      "selected_at": "2026-12-02T17:37:23.541875+00:00",
+      "generation_id": "404e411a-9a65-48a7-9464-b51724cdd59b"
+    },
+    {
+      "key": "wikimedia:74372374",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Even_with_Diana_Lu%E2%80%99s_heavy_science_background,_PHAP_was_the_right_next_step.webm",
+      "sha256": "eeea89e630b055bf1aa1220378dea9b1506fa4cebe46c218c976ae3a26393b02",
+      "selected_at": "2026-12-02T17:38:16.704459+00:00",
+      "generation_id": "404e411a-9a65-48a7-9464-b51724cdd59b"
+    },
+    {
+      "key": "wikimedia:105132412",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ever_wonder_what_the_Earth%E2%80%99s_mantle_looks_like%3F_(51150649117).jpg",
+      "sha256": "3923d2dde140d37f9aa29a56e161c241a46a17bdd9e27b2d3f0c030f8fcb4ff0",
+      "selected_at": "2026-12-02T17:38:46.850259+00:00",
+      "generation_id": "404e411a-9a65-48a7-9464-b51724cdd59b"
     }
   ]
 }
