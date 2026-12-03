@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:186363",
-      "source_url": "https://pixabay.com/videos/search/science%20located/",
-      "sha256": "7a6dda2c773ef782170f3333adf8bafa40cc9059170ed3a4e9a23cbadab170e4",
-      "selected_at": "2026-11-22T16:16:46.064255+00:00",
-      "generation_id": "e77117e1-2ab7-49dc-901a-d39d9107f61f"
-    },
-    {
-      "key": "wikimedia:64482053",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_equipment,_Chemical_Faculty,_Gdansk_University_of_Technology.jpg",
-      "sha256": "0df84132299b5da4cfde26d8be4629760b32409a9fa44e8388c5902fe00facdd",
-      "selected_at": "2026-11-22T16:21:58.809658+00:00",
-      "generation_id": "e77117e1-2ab7-49dc-901a-d39d9107f61f"
-    },
-    {
-      "key": "wikimedia:64482054",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_glass_Gdansk_University_of_Technology.jpg",
-      "sha256": "0230b4412d802390640aac4acd9ea7a20e2545ef637d1cbf83ed1a9126581ece",
-      "selected_at": "2026-11-22T16:25:09.606179+00:00",
-      "generation_id": "e77117e1-2ab7-49dc-901a-d39d9107f61f"
-    },
-    {
-      "key": "wikimedia:64482056",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_glass_Gdansk_University_of_Technology1.jpg",
-      "sha256": "108897ec2bedc04ffb4b9a7c24c647bbef8e0d960c2e896b0bf6f6a705bfd7b5",
-      "selected_at": "2026-11-22T16:27:45.716863+00:00",
-      "generation_id": "e77117e1-2ab7-49dc-901a-d39d9107f61f"
-    },
-    {
       "key": "pixabay:121737",
       "source_url": "https://pixabay.com/videos/search/cosmos%20galaxy%20stars/",
       "sha256": "f4935d31b9494832d987bf6964cfa226dae06493823317d923c4c2ea32ffd4c0",
@@ -1400,6 +1372,34 @@
       "sha256": "24df7374a24fce00ee56cafc543d6c3f4407940f4976e8486673898e39e60cc3",
       "selected_at": "2026-12-03T13:55:15.879717+00:00",
       "generation_id": "3c04e651-67ee-4b3e-bc40-5d1c2d968adb"
+    },
+    {
+      "key": "wikimedia:23469266",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_-_Xian_21_-_Terracotta_warriors_(135952563).jpg",
+      "sha256": "57f4329f313f8cd6cc69a8a90f288433f7f6e577113e97c8cd90fd7079823636",
+      "selected_at": "2026-12-03T19:40:51.436836+00:00",
+      "generation_id": "7c18ca99-e8c2-40f3-b0a9-efb3ff7cbb30"
+    },
+    {
+      "key": "wikimedia:179476944",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Tower_at_Pena_Palace,_Sintra,_Portugal_(54876827882).jpg",
+      "sha256": "13c5d7ab80c0f6c44a155aad7dd2776ebf65a92fac97430fd5788f16d9ed0e3b",
+      "selected_at": "2026-12-03T19:46:00.786888+00:00",
+      "generation_id": "7c18ca99-e8c2-40f3-b0a9-efb3ff7cbb30"
+    },
+    {
+      "key": "pixabay:157741",
+      "source_url": "https://pixabay.com/videos/search/history%20until/",
+      "sha256": "7a600e8d60f0ae333e076ffe92d8299849b2b7aec0d5d37c5ae7a9fe6613e388",
+      "selected_at": "2026-12-03T19:47:11.705326+00:00",
+      "generation_id": "7c18ca99-e8c2-40f3-b0a9-efb3ff7cbb30"
+    },
+    {
+      "key": "wikimedia:97207097",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Northern_Song_Imperial_Family_Tomb_-_3.jpg",
+      "sha256": "cbc73708eeeecf7bcbea4628c8aa8081db4a92b93c6c0b74c7040aae51bd514f",
+      "selected_at": "2026-12-03T19:47:53.906296+00:00",
+      "generation_id": "7c18ca99-e8c2-40f3-b0a9-efb3ff7cbb30"
     }
   ]
 }
