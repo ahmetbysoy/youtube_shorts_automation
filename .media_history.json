@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:204410",
-      "source_url": "https://pixabay.com/videos/search/pig%20close%20up%20nature/",
-      "sha256": "bcf491c81e8c46b71380a23a99b671d1644e0e29dba8872131f500af651a0f60",
-      "selected_at": "2026-11-22T14:11:06.365458+00:00",
-      "generation_id": "a7d9be96-5323-463d-a6c1-e84630a6836f"
-    },
-    {
-      "key": "pixabay:10685",
-      "source_url": "https://pixabay.com/videos/search/pig%20farm%20intelligent%20animal/",
-      "sha256": "9ecc809dbc6a6f127cf5f01f4b2d3d74f0d1c1cbd8d7fdf19cf8f3513519c8a8",
-      "selected_at": "2026-11-22T14:11:56.247579+00:00",
-      "generation_id": "a7d9be96-5323-463d-a6c1-e84630a6836f"
-    },
-    {
-      "key": "pixabay:116452",
-      "source_url": "https://pixabay.com/videos/search/animal%20cognition%20test/",
-      "sha256": "fe04a24a59f5ee5d79d77be179249405377191ff1c882e7c0c80ad1665aa2005",
-      "selected_at": "2026-11-22T14:12:46.309184+00:00",
-      "generation_id": "a7d9be96-5323-463d-a6c1-e84630a6836f"
-    },
-    {
-      "key": "wikimedia:169782642",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Atmospheric_Methane_Tagged_by_Source_for_Science_on_a_Sphere_(SVS5554_-_five_6-30-2025a_2048p30).webm",
-      "sha256": "6e628aeb7e4072cbfdbc7d3636e46660518f37268eda85a5577ee8737fee72a9",
-      "selected_at": "2026-11-22T14:13:58.189370+00:00",
-      "generation_id": "a7d9be96-5323-463d-a6c1-e84630a6836f"
-    },
-    {
       "key": "pixabay:186363",
       "source_url": "https://pixabay.com/videos/search/science%20located/",
       "sha256": "7a6dda2c773ef782170f3333adf8bafa40cc9059170ed3a4e9a23cbadab170e4",
@@ -1400,6 +1372,34 @@
       "sha256": "9e1ff02bbabac0bd4e1fb2cb567a3b9e914e89d4dc22fbdfa9e400c94d0e7a5f",
       "selected_at": "2026-12-03T04:58:38.149627+00:00",
       "generation_id": "7d91306d-bd32-4989-b55f-4c0df70e25a3"
+    },
+    {
+      "key": "wikimedia:151568999",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_16_Lands_in_the_Lunar_Highlands_(SVS4989_-_apollo16_youtubehd).webm",
+      "sha256": "8bc501b19ecc4998eb851626168a1d17b4e47618ade2b9c6f1a0e14e165d7f90",
+      "selected_at": "2026-12-03T13:52:59.878136+00:00",
+      "generation_id": "3c04e651-67ee-4b3e-bc40-5d1c2d968adb"
+    },
+    {
+      "key": "wikimedia:151331093",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mons_Mouton,_a_Newly_Named_Lunar_Mountain_(SVS5074_-_mouton_earthrise_2160p30).webm",
+      "sha256": "34ad31b50c5abdbcc8ff81eca3d49644ad3a7ba8258d519675cccda97928d479",
+      "selected_at": "2026-12-03T13:53:49.643292+00:00",
+      "generation_id": "3c04e651-67ee-4b3e-bc40-5d1c2d968adb"
+    },
+    {
+      "key": "pixabay:222271",
+      "source_url": "https://pixabay.com/videos/search/science%20meteorite/",
+      "sha256": "dca0d99bf46ee23ce115d3a5a22dd5e4e897323cf20217ed89d5b6030231e9f4",
+      "selected_at": "2026-12-03T13:54:40.916762+00:00",
+      "generation_id": "3c04e651-67ee-4b3e-bc40-5d1c2d968adb"
+    },
+    {
+      "key": "wikimedia:3847764",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg",
+      "sha256": "24df7374a24fce00ee56cafc543d6c3f4407940f4976e8486673898e39e60cc3",
+      "selected_at": "2026-12-03T13:55:15.879717+00:00",
+      "generation_id": "3c04e651-67ee-4b3e-bc40-5d1c2d968adb"
     }
   ]
 }
