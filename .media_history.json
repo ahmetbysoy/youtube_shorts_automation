@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:200114463",
-      "source_url": "https://commons.wikimedia.org/wiki/File:10th_Mountain_Division%E2%80%99s_Run_of_Heritage-_Reel_(960744).webm",
-      "sha256": "ea0281e3817c6d7ecc591dee46107d0d61277ffc44b9b9edbe704948ba1697d5",
-      "selected_at": "2026-11-22T10:02:40.103879+00:00",
-      "generation_id": "5d92e7b5-f4ec-4bff-a3b3-7b9a84ebf06e"
-    },
-    {
-      "key": "pixabay:119856",
-      "source_url": "https://pixabay.com/videos/search/medieval%20soldiers%20battle/",
-      "sha256": "51e5310ba2073cc89ce5c9d70dc9c7062af4c94fb494407f192444642ecb7215",
-      "selected_at": "2026-11-22T10:03:25.791601+00:00",
-      "generation_id": "5d92e7b5-f4ec-4bff-a3b3-7b9a84ebf06e"
-    },
-    {
-      "key": "pixabay:110731",
-      "source_url": "https://pixabay.com/videos/search/historic%20bologna%20street/",
-      "sha256": "a66987cb573d0383919ce23350a74dc0089a13e8770cb3a736361f0652f06513",
-      "selected_at": "2026-11-22T10:04:16.877401+00:00",
-      "generation_id": "5d92e7b5-f4ec-4bff-a3b3-7b9a84ebf06e"
-    },
-    {
-      "key": "wikimedia:195316574",
-      "source_url": "https://commons.wikimedia.org/wiki/File:America%27s_Army-_The_Mexican-American_War_(950520).webm",
-      "sha256": "a976c880d944e07527d22082401380c2a8b732c3d9ce90426dd80d93b30eaa36",
-      "selected_at": "2026-11-22T10:05:17.237234+00:00",
-      "generation_id": "5d92e7b5-f4ec-4bff-a3b3-7b9a84ebf06e"
-    },
-    {
       "key": "pixabay:204410",
       "source_url": "https://pixabay.com/videos/search/pig%20close%20up%20nature/",
       "sha256": "bcf491c81e8c46b71380a23a99b671d1644e0e29dba8872131f500af651a0f60",
@@ -1400,6 +1372,34 @@
       "sha256": "3923d2dde140d37f9aa29a56e161c241a46a17bdd9e27b2d3f0c030f8fcb4ff0",
       "selected_at": "2026-12-02T17:38:46.850259+00:00",
       "generation_id": "404e411a-9a65-48a7-9464-b51724cdd59b"
+    },
+    {
+      "key": "pixabay:213096",
+      "source_url": "https://pixabay.com/videos/search/amsterdam%20canal%20houses/",
+      "sha256": "cb9e1e1c8e5fa943d960dcdb5fbe73b4c5fdf5761b49fb39274d956e19e9d0ea",
+      "selected_at": "2026-12-03T04:56:15.911060+00:00",
+      "generation_id": "7d91306d-bd32-4989-b55f-4c0df70e25a3"
+    },
+    {
+      "key": "pixabay:148397",
+      "source_url": "https://pixabay.com/videos/search/history%20virus/",
+      "sha256": "5b8da0479f56699bb5aa3d79630dc0c2293e0bdacdae59096579741ee3ad4867",
+      "selected_at": "2026-12-03T04:57:08.850706+00:00",
+      "generation_id": "7d91306d-bd32-4989-b55f-4c0df70e25a3"
+    },
+    {
+      "key": "pixabay:144043",
+      "source_url": "https://pixabay.com/videos/search/history%20first/",
+      "sha256": "98a1cf0030631c1395e2ca0a603307aad86f90b5bf151d97abd5477e7441a40b",
+      "selected_at": "2026-12-03T04:58:02.211454+00:00",
+      "generation_id": "7d91306d-bd32-4989-b55f-4c0df70e25a3"
+    },
+    {
+      "key": "pixabay:114984",
+      "source_url": "https://pixabay.com/videos/search/history%20amsterdam/",
+      "sha256": "9e1ff02bbabac0bd4e1fb2cb567a3b9e914e89d4dc22fbdfa9e400c94d0e7a5f",
+      "selected_at": "2026-12-03T04:58:38.149627+00:00",
+      "generation_id": "7d91306d-bd32-4989-b55f-4c0df70e25a3"
     }
   ]
 }
