@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-11-23T11:16:28.996362+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "lNXM6m7j3cg",
-    "url": "https://youtube.com/shorts/lNXM6m7j3cg",
-    "title": "Çatalhöyük'te Sokak ve Kapı Yoktu, Evlere Çatıdan Girilirdi! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-11-23T19:11:20.181596+00:00",
     "status": "published",
     "channel_id": "1",
@@ -316,6 +307,12 @@
   },
   {
     "timestamp": "2026-12-04T18:38:19.138209+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "upload"
+  },
+  {
+    "timestamp": "2026-12-04T22:39:23.980598+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "upload"
