@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:151205825",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Daily_Polar_Sea_Ice,_Two_Year_History_(SVS5099_-_polar_sea_ice_sxs_w_date_2048p30_h265).webm",
-      "sha256": "aac0229c214aa302ae6de197590aadfa4d7d400f5be37c0117a597b5fb1d24ff",
-      "selected_at": "2026-11-23T10:53:37.674395+00:00",
-      "generation_id": "1267725c-7f6d-48b8-a2d1-b631a21d6913"
-    },
-    {
-      "key": "pixabay:144042",
-      "source_url": "https://pixabay.com/videos/search/history%20never/",
-      "sha256": "7129747c4899fe510abd85239e9893b2ffc39de05c2988ba13143df06ebadb8b",
-      "selected_at": "2026-11-23T10:54:51.959195+00:00",
-      "generation_id": "1267725c-7f6d-48b8-a2d1-b631a21d6913"
-    },
-    {
-      "key": "wikimedia:195837036",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Army_engineer_history_in_concrete_(956607).webm",
-      "sha256": "c46115c91526511c2649e8d8cefb6084a176b8bc6cea21f999da2f7bac22878d",
-      "selected_at": "2026-11-23T10:55:51.449201+00:00",
-      "generation_id": "1267725c-7f6d-48b8-a2d1-b631a21d6913"
-    },
-    {
-      "key": "wikimedia:195794962",
-      "source_url": "https://commons.wikimedia.org/wiki/File:19ESC_Lunar_New_Year_2026_Highlight_Reel_(996985).webm",
-      "sha256": "afc429a9cd818f603e09a5379d33dddca070a23c7f25a3e57e6281302dd6b7aa",
-      "selected_at": "2026-11-23T10:57:07.939836+00:00",
-      "generation_id": "1267725c-7f6d-48b8-a2d1-b631a21d6913"
-    },
-    {
       "key": "wikimedia:165177401",
       "source_url": "https://commons.wikimedia.org/wiki/File:Your_Earth_Is_Blue-_Happy_Halloween!.webm",
       "sha256": "e1e5666ed42d2f22df2c517cc9dc6adc3a50bbf701e987b47a53e5772efae6b0",
@@ -1400,6 +1372,34 @@
       "sha256": "014e7919f559ae07dc4f8743a8ba2d8949baae0676956a28b1edecc9365e85fe",
       "selected_at": "2026-12-04T18:34:21.790828+00:00",
       "generation_id": "adde083a-e8e4-4702-b895-5b53987802d5"
+    },
+    {
+      "key": "wikimedia:179332129",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ARCSIX_Analyzes_Arctic_Sea_Ice_Loss_(153113).webm",
+      "sha256": "868f0ad5a1fd62fb61f18e86842141880b0b0c717a43e48531654d2650be1a40",
+      "selected_at": "2026-12-04T22:32:51.965151+00:00",
+      "generation_id": "1c3f798d-93f7-4e5d-9abd-27166316a4dd"
+    },
+    {
+      "key": "wikimedia:156668586",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cryogenics-_pushing_the_limits_(8077058).jpg",
+      "sha256": "f437cd824417ede8fa72a164902b01b93874da53e6fa9b0ac0cef7f6a5c62922",
+      "selected_at": "2026-12-04T22:33:37.514316+00:00",
+      "generation_id": "1c3f798d-93f7-4e5d-9abd-27166316a4dd"
+    },
+    {
+      "key": "pexels:3735783",
+      "source_url": "https://www.pexels.com/search/videos/science%20into/",
+      "sha256": "b773512577fb401ae5d8bd7a7f67e1c99601ff3c58d6e632210b09704f2f19e3",
+      "selected_at": "2026-12-04T22:34:53.317623+00:00",
+      "generation_id": "1c3f798d-93f7-4e5d-9abd-27166316a4dd"
+    },
+    {
+      "key": "wikimedia:196373580",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Astronaut_Jessica_Meir_Assists_With_Hardware_Updates_for_NASA%E2%80%99s_Cold_Atom_Lab_(PIA26725).jpg",
+      "sha256": "37a9f7f0da71939027c161b28409a0005c0fb8ed6cb959da17ca4f0ca2f6b403",
+      "selected_at": "2026-12-04T22:35:32.579743+00:00",
+      "generation_id": "1c3f798d-93f7-4e5d-9abd-27166316a4dd"
     }
   ]
 }
