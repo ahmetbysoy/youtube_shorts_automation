@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:24062910",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Metabolism_branch_at_the_central_cancer_research_labs.jpg",
-      "sha256": "a8fdaa677a16af25480ab1a95ef348a2b164000830e4e193502f92d2789502ee",
-      "selected_at": "2026-11-23T02:41:38.518021+00:00",
-      "generation_id": "7114a3c0-85f4-4323-9204-9369820609dc"
-    },
-    {
-      "key": "wikimedia:149206437",
-      "source_url": "https://commons.wikimedia.org/wiki/File:MIT_unveils_IBM_704_computer_at_ribbon_cutting_-_the_first_on_campus_computer_ever!.webm",
-      "sha256": "7a7d26e2b5d874e94eec8aae204f1b6d0a9ff4df9f748a8b3783f73625859266",
-      "selected_at": "2026-11-23T02:42:47.383606+00:00",
-      "generation_id": "7114a3c0-85f4-4323-9204-9369820609dc"
-    },
-    {
-      "key": "pixabay:29826",
-      "source_url": "https://pixabay.com/videos/search/ada%20lovelace%20portrait%20vintage/",
-      "sha256": "3e0840ebbbe997875b65113f9725c0cb2317a4b0ec95736716f9d661683da234",
-      "selected_at": "2026-11-23T02:44:04.096244+00:00",
-      "generation_id": "7114a3c0-85f4-4323-9204-9369820609dc"
-    },
-    {
-      "key": "wikimedia:22629969",
-      "source_url": "https://commons.wikimedia.org/wiki/File:British_-_Serjeant_William_Lovelace_-_Google_Art_Project.jpg",
-      "sha256": "0d7febb9ea7a9b71d28d6d8aefcb0576f534c27f79d754bda1db6ea5e96ed40c",
-      "selected_at": "2026-11-23T02:44:47.569758+00:00",
-      "generation_id": "7114a3c0-85f4-4323-9204-9369820609dc"
-    },
-    {
       "key": "wikimedia:151205825",
       "source_url": "https://commons.wikimedia.org/wiki/File:Daily_Polar_Sea_Ice,_Two_Year_History_(SVS5099_-_polar_sea_ice_sxs_w_date_2048p30_h265).webm",
       "sha256": "aac0229c214aa302ae6de197590aadfa4d7d400f5be37c0117a597b5fb1d24ff",
@@ -1400,6 +1372,34 @@
       "sha256": "aac8ec8cd32891acbacf97389bdabdaf010ae834805a7da82eade88ab9e26815",
       "selected_at": "2026-12-04T14:57:54.169937+00:00",
       "generation_id": "c3f3f7c3-fd8f-410f-a456-ecd8d65274d4"
+    },
+    {
+      "key": "wikimedia:64482052",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_equipment,_Chemical_Faculty,_Gdansk_University_of_Technology2.jpg",
+      "sha256": "1aecfa6c4e08e0860025d6ee0ede08459fd5ca41c565c9355aadb633d5d1c0a9",
+      "selected_at": "2026-12-04T18:31:59.933091+00:00",
+      "generation_id": "adde083a-e8e4-4702-b895-5b53987802d5"
+    },
+    {
+      "key": "pexels:12172471",
+      "source_url": "https://www.pexels.com/search/videos/speed%20of%20light%20beam%20cosmos/",
+      "sha256": "f03a16d65810a4fab4f481dc1a5116d9857296d8a191678f0b53236414987c1e",
+      "selected_at": "2026-12-04T18:32:56.099319+00:00",
+      "generation_id": "adde083a-e8e4-4702-b895-5b53987802d5"
+    },
+    {
+      "key": "pexels:12751030",
+      "source_url": "https://www.pexels.com/search/videos/photon%20travel%20space%20stars/",
+      "sha256": "e5acc1349c6c83edcaf3b4c9aea84f792c937ead950d41dc0ede52e806f01dc0",
+      "selected_at": "2026-12-04T18:33:48.061975+00:00",
+      "generation_id": "adde083a-e8e4-4702-b895-5b53987802d5"
+    },
+    {
+      "key": "pexels:5676145",
+      "source_url": "https://www.pexels.com/search/videos/einstein%20theory%20physics/",
+      "sha256": "014e7919f559ae07dc4f8743a8ba2d8949baae0676956a28b1edecc9365e85fe",
+      "selected_at": "2026-12-04T18:34:21.790828+00:00",
+      "generation_id": "adde083a-e8e4-4702-b895-5b53987802d5"
     }
   ]
 }
