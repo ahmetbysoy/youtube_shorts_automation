@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:154726",
-      "source_url": "https://pixabay.com/videos/search/chocolate%20melting%20closeup/",
-      "sha256": "03dd97491fe55ab6a1c8c4db2928a47bce2379f9b5bbf36a63fd3f8623ba135f",
-      "selected_at": "2026-11-22T21:24:56.156787+00:00",
-      "generation_id": "6afc944c-033b-4916-b02f-21cd5287906a"
-    },
-    {
-      "key": "wikimedia:169585200",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Hiller_Model_1031-A-1_Flying_Platform_-_DPLA_-_a7a01ea9dc9a1653831585b75592f414_(page_1).jpg",
-      "sha256": "1df04927f645d6cbb65c065a1a69b4bdcbadd9ed5823ef796326a81197260f5d",
-      "selected_at": "2026-11-22T21:25:48.833870+00:00",
-      "generation_id": "6afc944c-033b-4916-b02f-21cd5287906a"
-    },
-    {
-      "key": "wikimedia:142989554",
-      "source_url": "https://commons.wikimedia.org/wiki/File:How_to_Prepare_(Thanksgiving)_Food_in_Space.webm",
-      "sha256": "ff0b653ec3fcb4d0d655a4b12c3ceedf7d5da66f55240a85152e11dbcb22fc98",
-      "selected_at": "2026-11-22T21:26:55.369518+00:00",
-      "generation_id": "6afc944c-033b-4916-b02f-21cd5287906a"
-    },
-    {
-      "key": "wikimedia:166203178",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Multiwavelength_Vertical_Video_(SVS14798_-_reel_crab_v4).webm",
-      "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
-      "selected_at": "2026-11-22T21:30:08.223781+00:00",
-      "generation_id": "6afc944c-033b-4916-b02f-21cd5287906a"
-    },
-    {
       "key": "wikimedia:24062910",
       "source_url": "https://commons.wikimedia.org/wiki/File:Metabolism_branch_at_the_central_cancer_research_labs.jpg",
       "sha256": "a8fdaa677a16af25480ab1a95ef348a2b164000830e4e193502f92d2789502ee",
@@ -1400,6 +1372,34 @@
       "sha256": "3923d2dde140d37f9aa29a56e161c241a46a17bdd9e27b2d3f0c030f8fcb4ff0",
       "selected_at": "2026-12-04T09:01:59.774098+00:00",
       "generation_id": "87a91676-bca6-4c8b-8060-8f7e9e913386"
+    },
+    {
+      "key": "pexels:7192583",
+      "source_url": "https://www.pexels.com/search/videos/kitalar%20tirnaklarimizin%20uzama%20hiziyla/",
+      "sha256": "811425366a0fd4b22dd6e82a493b4b1a7e3d403fbeeb9ebd5e03eb4e9cab36c9",
+      "selected_at": "2026-12-04T14:52:29.759472+00:00",
+      "generation_id": "c3f3f7c3-fd8f-410f-a456-ecd8d65274d4"
+    },
+    {
+      "key": "pexels:14569526",
+      "source_url": "https://www.pexels.com/search/videos/science%20europe/",
+      "sha256": "bf0ca94d63154256acd09a0fb4e7006c7daa3111a5c0f9fc6a09a0183ee1a203",
+      "selected_at": "2026-12-04T14:53:37.204681+00:00",
+      "generation_id": "c3f3f7c3-fd8f-410f-a456-ecd8d65274d4"
+    },
+    {
+      "key": "pexels:1439950",
+      "source_url": "https://www.pexels.com/search/videos/himalaya%20mountains%20peak/",
+      "sha256": "f29e6fd4db86bb44d22e540472f96545a4b133587cfa304774e839221a9cc539",
+      "selected_at": "2026-12-04T14:54:29.290614+00:00",
+      "generation_id": "c3f3f7c3-fd8f-410f-a456-ecd8d65274d4"
+    },
+    {
+      "key": "pixabay:350334",
+      "source_url": "https://pixabay.com/videos/search/kitalar%20tirnaklarimizin%20uzama%20hiziyla/",
+      "sha256": "aac8ec8cd32891acbacf97389bdabdaf010ae834805a7da82eade88ab9e26815",
+      "selected_at": "2026-12-04T14:57:54.169937+00:00",
+      "generation_id": "c3f3f7c3-fd8f-410f-a456-ecd8d65274d4"
     }
   ]
 }
