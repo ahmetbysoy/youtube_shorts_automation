@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:121737",
-      "source_url": "https://pixabay.com/videos/search/cosmos%20galaxy%20stars/",
-      "sha256": "f4935d31b9494832d987bf6964cfa226dae06493823317d923c4c2ea32ffd4c0",
-      "selected_at": "2026-11-22T16:47:48.190420+00:00",
-      "generation_id": "292bc5fa-4b2f-40a3-ad2c-0a2f6fc0eae7"
-    },
-    {
-      "key": "pixabay:191325",
-      "source_url": "https://pixabay.com/videos/search/supernova%20explosion%20nebula/",
-      "sha256": "e1ab32c1b6457f690c7022aea97d5ff9ced46fd2f7cb76efde81ea65b7f7ff9f",
-      "selected_at": "2026-11-22T16:48:54.378640+00:00",
-      "generation_id": "292bc5fa-4b2f-40a3-ad2c-0a2f6fc0eae7"
-    },
-    {
-      "key": "pixabay:12500",
-      "source_url": "https://pixabay.com/videos/search/science%20neutron/",
-      "sha256": "9144c3fada30116b9b0d0e388b2ff76e6381d5cef941daab0766e8523b02f7b4",
-      "selected_at": "2026-11-22T16:49:55.757565+00:00",
-      "generation_id": "292bc5fa-4b2f-40a3-ad2c-0a2f6fc0eae7"
-    },
-    {
-      "key": "wikimedia:96292067",
-      "source_url": "https://commons.wikimedia.org/wiki/File:NASA%27s_Fermi_Finds_Vast_%27Halo%27_Around_Nearby_Pulsar_BInimiulZQk.webm",
-      "sha256": "92fc70f2b39bfe8f9bdda165656acd3bf48ce7c14d6bb351b367a4806dab20d9",
-      "selected_at": "2026-11-22T16:50:52.806732+00:00",
-      "generation_id": "292bc5fa-4b2f-40a3-ad2c-0a2f6fc0eae7"
-    },
-    {
       "key": "wikimedia:64249230",
       "source_url": "https://commons.wikimedia.org/wiki/File:Animation_of_%CA%BBOumuamua_passing_through_the_Solar_System.webm",
       "sha256": "a8b78aead64f39963954a1dae8523f09524a351cb1b70f6825de174491c7be08",
@@ -1400,6 +1372,34 @@
       "sha256": "cbc73708eeeecf7bcbea4628c8aa8081db4a92b93c6c0b74c7040aae51bd514f",
       "selected_at": "2026-12-03T19:47:53.906296+00:00",
       "generation_id": "7c18ca99-e8c2-40f3-b0a9-efb3ff7cbb30"
+    },
+    {
+      "key": "wikimedia:151569878",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_16_Lands_in_the_Lunar_Highlands_(SVS4989_-_apollo16_1080p30).webm",
+      "sha256": "d7702d1ee1d719547293de3090b9da606288a3e597a97af7350c1b17d1b534e3",
+      "selected_at": "2026-12-04T05:58:36.931501+00:00",
+      "generation_id": "3469c339-f6ad-46c4-bbc0-aedbbf1f45ed"
+    },
+    {
+      "key": "wikimedia:180545422",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_Science-_Visualizing_NASA%E2%80%99s_Next_Lunar_Flyby_(SVS14938_-_Apollo_11_CSM_Earthrise_V8_4K).webm",
+      "sha256": "64a5704fa3fa50197690d959ad99bcbd3b31f62847035523fce869ad9a94543c",
+      "selected_at": "2026-12-04T05:59:11.345036+00:00",
+      "generation_id": "3469c339-f6ad-46c4-bbc0-aedbbf1f45ed"
+    },
+    {
+      "key": "wikimedia:83468271",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HPV_Vaccine-_A_Pediatrician%27s_Recommendation.webm",
+      "sha256": "652e40328971fae3dbc945ffaf6437fd25568d52f7c37e2594112cc7f79d57dd",
+      "selected_at": "2026-12-04T05:59:44.451218+00:00",
+      "generation_id": "3469c339-f6ad-46c4-bbc0-aedbbf1f45ed"
+    },
+    {
+      "key": "wikimedia:9971864",
+      "source_url": "https://commons.wikimedia.org/wiki/File:APOLLO_13_LITHIUM_HYDROXIDE_CANISTER.jpg",
+      "sha256": "10de5e691754518f3ecc26c9e499197658015ca79fa3e08f2b43530596016d52",
+      "selected_at": "2026-12-04T06:00:08.737722+00:00",
+      "generation_id": "3469c339-f6ad-46c4-bbc0-aedbbf1f45ed"
     }
   ]
 }
