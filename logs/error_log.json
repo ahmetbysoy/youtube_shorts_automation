@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24T15:44:28.883054+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "hRHO-ff8fiQ",
-    "url": "https://youtube.com/shorts/hRHO-ff8fiQ",
-    "title": "1919'da Boston Sokaklarını Basan Dev Melas Dalgası! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-11-24T21:06:22.659736+00:00",
     "status": "published",
     "channel_id": "1",
@@ -301,6 +292,12 @@
   },
   {
     "timestamp": "2026-12-05T19:09:22.805093+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "upload"
+  },
+  {
+    "timestamp": "2026-12-05T22:08:43.024802+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "upload"
