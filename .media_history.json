@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:220444",
-      "source_url": "https://pixabay.com/videos/search/antarctica%20ice%20desert%20polar/",
-      "sha256": "90443e33879972c5eddf2c32d4fad0f423e1ebc6eafc7d84587a0dbd05055850",
-      "selected_at": "2026-11-24T09:53:16.133611+00:00",
-      "generation_id": "92c23476-41f8-4a28-b754-783b748daf54"
-    },
-    {
-      "key": "wikimedia:151568415",
-      "source_url": "https://commons.wikimedia.org/wiki/File:ICESat-2_Land_Ice_Height_Change_(SVS4984_-_is2_land-ice-change_antarctica-ice-streams_1080p30).webm",
-      "sha256": "7406082f336889a30f98e2a85169f0fb497b0cf6087c663eebdd98863f5a3bf9",
-      "selected_at": "2026-11-24T09:54:11.071507+00:00",
-      "generation_id": "92c23476-41f8-4a28-b754-783b748daf54"
-    },
-    {
-      "key": "wikimedia:151646895",
-      "source_url": "https://commons.wikimedia.org/wiki/File:ICESat-2_Land_Ice_Height_Change_(SVS4984_-_is2_land-ice-change_antarctica-ice-streams_2160p30).webm",
-      "sha256": "006cf3b810ebb31443cef81d0981409c3f052962c0d97fb1e43e5f22e2378acb",
-      "selected_at": "2026-11-24T09:54:55.667398+00:00",
-      "generation_id": "92c23476-41f8-4a28-b754-783b748daf54"
-    },
-    {
-      "key": "wikimedia:180953248",
-      "source_url": "https://commons.wikimedia.org/wiki/File:ICESat-2_Land_Ice_Height_Change_(2020-2025)_(SVS5591_-_antarctica_2160p60).webm",
-      "sha256": "5fa224003fe441278621f98b4497ae01a6d22f416c37f1d8d6804102a379f4e9",
-      "selected_at": "2026-11-24T09:55:53.152703+00:00",
-      "generation_id": "92c23476-41f8-4a28-b754-783b748daf54"
-    },
-    {
       "key": "wikimedia:179476944",
       "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Tower_at_Pena_Palace,_Sintra,_Portugal_(54876827882).jpg",
       "sha256": "13c5d7ab80c0f6c44a155aad7dd2776ebf65a92fac97430fd5788f16d9ed0e3b",
@@ -1400,6 +1372,34 @@
       "sha256": "d2175ef7e2d87dc91c8310a351719256e3d1a1f178ecab89722d8d589ebf454c",
       "selected_at": "2026-12-05T13:27:31.170250+00:00",
       "generation_id": "73615970-439a-4c4e-9972-4b34f65df3a2"
+    },
+    {
+      "key": "wikimedia:64482050",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Retorts_on_retort_stand_Gdansk_University_of_Technology.jpg",
+      "sha256": "aeb82d1c58fd0467c511eee0936035c457f10bc722904e7b00292a20b9307d3d",
+      "selected_at": "2026-12-05T19:01:28.850459+00:00",
+      "generation_id": "1a652b2a-8a8b-4cac-b94f-c37802905f02"
+    },
+    {
+      "key": "wikimedia:122549099",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2012_Sombke_et_al_f02.png",
+      "sha256": "edcb52f42e297ef5a95171db81cfe1e80660a5e8a1597607f6a937f42ec560cb",
+      "selected_at": "2026-12-05T19:01:48.632315+00:00",
+      "generation_id": "1a652b2a-8a8b-4cac-b94f-c37802905f02"
+    },
+    {
+      "key": "pexels:10642945",
+      "source_url": "https://www.pexels.com/search/videos/brain%20anatomy%20visualization/",
+      "sha256": "5ce027ee0b59b6f79a0a70f3c3d9d6523306562a73ea42a7d70b17765931ead2",
+      "selected_at": "2026-12-05T19:02:30.361901+00:00",
+      "generation_id": "1a652b2a-8a8b-4cac-b94f-c37802905f02"
+    },
+    {
+      "key": "wikimedia:53202965",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_Swan_in_his_Laboratory_(9672405514).jpg",
+      "sha256": "7d09fb858041d59ca65895c442ef18d935e669fd127c0b21727ed24bd146ea4f",
+      "selected_at": "2026-12-05T19:05:24.399924+00:00",
+      "generation_id": "1a652b2a-8a8b-4cac-b94f-c37802905f02"
     }
   ]
 }
