@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:130294",
-      "source_url": "https://pixabay.com/videos/search/roman%20emperor%20throne%20ancient/",
-      "sha256": "dbe2a6efb4f2efc0a762c66892d02648612b79f9789768733c7d27ccde48ae82",
-      "selected_at": "2026-11-23T23:52:45.103825+00:00",
-      "generation_id": "2b641cca-78eb-4693-b8a4-31ade94f1082"
-    },
-    {
-      "key": "pexels:20451756",
-      "source_url": "https://www.pexels.com/search/videos/history%20after/",
-      "sha256": "f6c3be759bf25da6331ab52ca441d605dfc18105a840b713d119aff1e1532065",
-      "selected_at": "2026-11-23T23:54:37.848732+00:00",
-      "generation_id": "2b641cca-78eb-4693-b8a4-31ade94f1082"
-    },
-    {
-      "key": "wikimedia:144585155",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Euthystira_brachyptera_--_Kleine_Goldschrecke_--_Small_Gold_Grasshopper.webm",
-      "sha256": "4003abc88b8a10ec03fede6ba50a85d794e2e19dce2824fb2f67eb7416a0ceaa",
-      "selected_at": "2026-11-23T23:55:54.547292+00:00",
-      "generation_id": "2b641cca-78eb-4693-b8a4-31ade94f1082"
-    },
-    {
-      "key": "pexels:3015500",
-      "source_url": "https://www.pexels.com/search/videos/history%20not/",
-      "sha256": "0b67d0e31ac8fda4370b2298429adff550f3777b4906e73003b80b8ba2a46be9",
-      "selected_at": "2026-11-23T23:57:29.916298+00:00",
-      "generation_id": "2b641cca-78eb-4693-b8a4-31ade94f1082"
-    },
-    {
       "key": "pixabay:13568",
       "source_url": "https://pixabay.com/videos/search/history%20thousand/",
       "sha256": "3e7866f622880f0ac5d923ba42953b8d2dfabaf5c7290481d050a0bab6aabfc3",
@@ -1400,6 +1372,34 @@
       "sha256": "1b0658a9dd4eea6d6c364bcdc84b745fc75c649eaf5f48b02f3c40902e9894b6",
       "selected_at": "2026-12-05T01:26:04.513080+00:00",
       "generation_id": "a9d8f9b7-9c0d-4fbd-9365-968fcc213773"
+    },
+    {
+      "key": "wikimedia:44226724",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christopher_Columbus_in_poetry,_history_and_art_(1917)_(14754316756).jpg",
+      "sha256": "ef8398865069a1da8bc4dbc8ceea6e013ed562bf6c1f49fdaba7245ddabd272c",
+      "selected_at": "2026-12-05T09:47:44.271064+00:00",
+      "generation_id": "4da3e328-2ac7-4c0d-8ae7-42e4eb2423ed"
+    },
+    {
+      "key": "wikimedia:43581076",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Children%27s_stories_of_American_progress_(1886)_(14781023574).jpg",
+      "sha256": "c4c5b46ae8bae7e2f105649e8d1ff10d5daea51e12783a4536e09cba306190ef",
+      "selected_at": "2026-12-05T09:48:28.193407+00:00",
+      "generation_id": "4da3e328-2ac7-4c0d-8ae7-42e4eb2423ed"
+    },
+    {
+      "key": "wikimedia:169569699",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coast_Guard_Cutter_Northland_visits_St_John%27s,_Newfoundland_(8661093).jpg",
+      "sha256": "1e8a4595127942ba6a4084b17cf45154d1acf22b37baac20c98eccaf8e9f994c",
+      "selected_at": "2026-12-05T09:48:59.134832+00:00",
+      "generation_id": "4da3e328-2ac7-4c0d-8ae7-42e4eb2423ed"
+    },
+    {
+      "key": "wikimedia:128468672",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Columbus_Murals_Bobadilla_Betrays_Columbus.jpg",
+      "sha256": "f4f6447ae8e2b27753117a962f1bc9d311326626d9e781b6b90d6a0e3cf75f35",
+      "selected_at": "2026-12-05T09:49:39.453465+00:00",
+      "generation_id": "4da3e328-2ac7-4c0d-8ae7-42e4eb2423ed"
     }
   ]
 }
