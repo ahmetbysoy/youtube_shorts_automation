@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24T09:58:16.405659+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "P4_5VA3zPNs",
-    "url": "https://youtube.com/shorts/P4_5VA3zPNs",
-    "title": "Antarktika Dünyanın En Büyük Çölüdür! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-11-24T15:44:28.883054+00:00",
     "status": "published",
     "channel_id": "1",
@@ -304,6 +295,12 @@
   },
   {
     "timestamp": "2026-12-05T13:31:23.648155+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "upload"
+  },
+  {
+    "timestamp": "2026-12-05T19:09:22.805093+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "upload"
