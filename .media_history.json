@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:165177401",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Your_Earth_Is_Blue-_Happy_Halloween!.webm",
-      "sha256": "e1e5666ed42d2f22df2c517cc9dc6adc3a50bbf701e987b47a53e5772efae6b0",
-      "selected_at": "2026-11-23T18:47:47.697271+00:00",
-      "generation_id": "7f40dc64-8fe8-4857-9d97-b34f86209298"
-    },
-    {
-      "key": "wikimedia:43167588",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Coast_watch_(1979)_(20472080678).jpg",
-      "sha256": "e497e39b45becfc22796af1307be0122c7ee1c1328cb0ad4c02d8b5895f11db0",
-      "selected_at": "2026-11-23T18:48:52.483738+00:00",
-      "generation_id": "7f40dc64-8fe8-4857-9d97-b34f86209298"
-    },
-    {
-      "key": "pexels:5427616",
-      "source_url": "https://www.pexels.com/search/videos/science%20child/",
-      "sha256": "cc26841d4eb65add698309510eca75e8b6b3d43f1a165ddd41c5473661c3d101",
-      "selected_at": "2026-11-23T18:50:19.521568+00:00",
-      "generation_id": "7f40dc64-8fe8-4857-9d97-b34f86209298"
-    },
-    {
-      "key": "wikimedia:201811698",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Signs_of_El_Ni%C3%B1o_in_2026_(SVS5683_-_avw_cb_1010_2160p60).webm",
-      "sha256": "8b2ff6a1ef8d01ac7c26dc23c48a4866bd587754bc642d0d04fba8abb26dd095",
-      "selected_at": "2026-11-23T18:51:45.630695+00:00",
-      "generation_id": "7f40dc64-8fe8-4857-9d97-b34f86209298"
-    },
-    {
       "key": "pixabay:130294",
       "source_url": "https://pixabay.com/videos/search/roman%20emperor%20throne%20ancient/",
       "sha256": "dbe2a6efb4f2efc0a762c66892d02648612b79f9789768733c7d27ccde48ae82",
@@ -1400,6 +1372,34 @@
       "sha256": "37a9f7f0da71939027c161b28409a0005c0fb8ed6cb959da17ca4f0ca2f6b403",
       "selected_at": "2026-12-04T22:35:32.579743+00:00",
       "generation_id": "1c3f798d-93f7-4e5d-9abd-27166316a4dd"
+    },
+    {
+      "key": "wikimedia:179476944",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Tower_at_Pena_Palace,_Sintra,_Portugal_(54876827882).jpg",
+      "sha256": "13c5d7ab80c0f6c44a155aad7dd2776ebf65a92fac97430fd5788f16d9ed0e3b",
+      "selected_at": "2026-12-05T01:24:47.100384+00:00",
+      "generation_id": "a9d8f9b7-9c0d-4fbd-9365-968fcc213773"
+    },
+    {
+      "key": "wikimedia:122457574",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Five_Things_to_Know_Before_Flying_the_Stars_and_Stripes_This_Fourth_of_July.webm",
+      "sha256": "1f9485ad79767e2b134f7a38754bc3c1af50c1e0964e60a581472254c8462eeb",
+      "selected_at": "2026-12-05T01:25:21.213321+00:00",
+      "generation_id": "a9d8f9b7-9c0d-4fbd-9365-968fcc213773"
+    },
+    {
+      "key": "wikimedia:66085349",
+      "source_url": "https://commons.wikimedia.org/wiki/File:148_of_%27A_History_of_the_United_States_for_schools_..._With_topical_analysis,_suggestive_questions_..._by_F._A._Hill._(With_maps.)%27_(11228979266).jpg",
+      "sha256": "693e88c466e20dfc514bae96983d94cf8b4d7015c2f3943484161a3646a7d849",
+      "selected_at": "2026-12-05T01:25:35.844181+00:00",
+      "generation_id": "a9d8f9b7-9c0d-4fbd-9365-968fcc213773"
+    },
+    {
+      "key": "pixabay:128273",
+      "source_url": "https://pixabay.com/videos/search/ancient%20library%20scrolls%20egypt/",
+      "sha256": "1b0658a9dd4eea6d6c364bcdc84b745fc75c649eaf5f48b02f3c40902e9894b6",
+      "selected_at": "2026-12-05T01:26:04.513080+00:00",
+      "generation_id": "a9d8f9b7-9c0d-4fbd-9365-968fcc213773"
     }
   ]
 }
