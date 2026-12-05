@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24T00:16:20.346911+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "mte8h-H0cyU",
-    "url": "https://youtube.com/shorts/mte8h-H0cyU",
-    "title": "Roma'yı Bitiren Son İmparator Sadece 16 Yaşındaydı! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-11-24T04:36:22.563457+00:00",
     "status": "published",
     "channel_id": "1",
@@ -310,6 +301,12 @@
   },
   {
     "timestamp": "2026-12-05T01:30:04.179464+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "upload"
+  },
+  {
+    "timestamp": "2026-12-05T09:53:38.485306+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "upload"
