@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24T21:06:22.659736+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "82XH2TRYMNo",
-    "url": "https://youtube.com/shorts/82XH2TRYMNo",
-    "title": "Çin Seddi Uzaydan Görünmez, Bu Bir Efsane! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-11-25T00:22:48.095652+00:00",
     "status": "error",
     "channel_id": "1",
@@ -298,6 +289,12 @@
   },
   {
     "timestamp": "2026-12-05T22:08:43.024802+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "upload"
+  },
+  {
+    "timestamp": "2026-12-06T01:25:14.030616+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "upload"
