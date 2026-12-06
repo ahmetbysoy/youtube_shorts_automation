@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pexels:1193306",
-      "source_url": "https://www.pexels.com/search/videos/great%20wall%20china%20aerial%20view/",
-      "sha256": "6248d023fafa649f88aa69d9f7cbda534acd62387556d1498c03f41a4558ca69",
-      "selected_at": "2026-11-24T20:43:08.721672+00:00",
-      "generation_id": "cd4f59a6-4c73-4fcc-8735-44c93988645d"
-    },
-    {
-      "key": "pixabay:173354",
-      "source_url": "https://pixabay.com/videos/search/history%20until/",
-      "sha256": "7a600e8d60f0ae333e076ffe92d8299849b2b7aec0d5d37c5ae7a9fe6613e388",
-      "selected_at": "2026-11-24T20:44:47.670394+00:00",
-      "generation_id": "cd4f59a6-4c73-4fcc-8735-44c93988645d"
-    },
-    {
-      "key": "pexels:14485621",
-      "source_url": "https://www.pexels.com/search/videos/china%20ancient%20architecture/",
-      "sha256": "cd87a014bb4951d7af4a7eba6790caab3218a027fc432317ad1ee90fcdac875f",
-      "selected_at": "2026-11-24T20:46:00.814870+00:00",
-      "generation_id": "cd4f59a6-4c73-4fcc-8735-44c93988645d"
-    },
-    {
-      "key": "pexels:10480415",
-      "source_url": "https://www.pexels.com/search/videos/history%20happen/",
-      "sha256": "c3a3e39166dfc71d3a461553803f47cbbc32a8774f8ac44b0db12542f7bad978",
-      "selected_at": "2026-11-24T20:47:15.649110+00:00",
-      "generation_id": "cd4f59a6-4c73-4fcc-8735-44c93988645d"
-    },
-    {
       "key": "wikimedia:166203178",
       "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Multiwavelength_Vertical_Video_(SVS14798_-_reel_crab_v4).webm",
       "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
@@ -1400,6 +1372,34 @@
       "sha256": "bc4ec657d34cc00334e897f14491e1c05aa17728180f6a4bacd594b78441740b",
       "selected_at": "2026-12-05T22:04:49.160622+00:00",
       "generation_id": "5ab240f4-1b89-425e-998f-d4219f2764c6"
+    },
+    {
+      "key": "pexels:7492693",
+      "source_url": "https://www.pexels.com/search/videos/history%20egypt/",
+      "sha256": "6ffc92dc3ebf922e05fa3c17e6b15784c0e5b580f5076e0eefac3d9399b13e81",
+      "selected_at": "2026-12-06T01:17:17.442075+00:00",
+      "generation_id": "a3c42b53-8203-4a49-8f00-b5516d89a71a"
+    },
+    {
+      "key": "pexels:10480415",
+      "source_url": "https://www.pexels.com/search/videos/history%20came/",
+      "sha256": "3bcaac3581124e4910a89cfd249756382e943909f662838d6ca57b5d0c8edb20",
+      "selected_at": "2026-12-06T01:18:51.181078+00:00",
+      "generation_id": "a3c42b53-8203-4a49-8f00-b5516d89a71a"
+    },
+    {
+      "key": "wikimedia:82777343",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Burning_of_Aquascogoc_1585.jpg",
+      "sha256": "403361d879b90e40dcf6ac19db99c7608aeb799fce562d1a053f53878bbd5fbf",
+      "selected_at": "2026-12-06T01:19:48.237818+00:00",
+      "generation_id": "a3c42b53-8203-4a49-8f00-b5516d89a71a"
+    },
+    {
+      "key": "pixabay:128273",
+      "source_url": "https://pixabay.com/videos/search/ancient%20library%20scrolls%20egypt/",
+      "sha256": "1b0658a9dd4eea6d6c364bcdc84b745fc75c649eaf5f48b02f3c40902e9894b6",
+      "selected_at": "2026-12-06T01:21:15.701308+00:00",
+      "generation_id": "a3c42b53-8203-4a49-8f00-b5516d89a71a"
     }
   ]
 }
