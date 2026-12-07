@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:23469266",
-      "source_url": "https://commons.wikimedia.org/wiki/File:China_-_Xian_21_-_Terracotta_warriors_(135952563).jpg",
-      "sha256": "57f4329f313f8cd6cc69a8a90f288433f7f6e577113e97c8cd90fd7079823636",
-      "selected_at": "2026-11-26T19:45:47.536230+00:00",
-      "generation_id": "95ec5aa1-6c73-46ac-a4e6-b0c2e417fcae"
-    },
-    {
-      "key": "wikimedia:179476944",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Tower_at_Pena_Palace,_Sintra,_Portugal_(54876827882).jpg",
-      "sha256": "13c5d7ab80c0f6c44a155aad7dd2776ebf65a92fac97430fd5788f16d9ed0e3b",
-      "selected_at": "2026-11-26T19:50:24.883710+00:00",
-      "generation_id": "95ec5aa1-6c73-46ac-a4e6-b0c2e417fcae"
-    },
-    {
-      "key": "wikimedia:199774167",
-      "source_url": "https://commons.wikimedia.org/wiki/File:A_Legacy_of_Discovery,_Built_for_the_Future_(A_History_of_NASA_Science_Video_MAIN).webm",
-      "sha256": "8f19bc7210a263850975f7fff789dd84d37d914581823f08d1eed4a17137a8a1",
-      "selected_at": "2026-11-26T19:51:24.073960+00:00",
-      "generation_id": "95ec5aa1-6c73-46ac-a4e6-b0c2e417fcae"
-    },
-    {
-      "key": "wikimedia:97207097",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Northern_Song_Imperial_Family_Tomb_-_3.jpg",
-      "sha256": "cbc73708eeeecf7bcbea4628c8aa8081db4a92b93c6c0b74c7040aae51bd514f",
-      "selected_at": "2026-11-26T19:51:41.088162+00:00",
-      "generation_id": "95ec5aa1-6c73-46ac-a4e6-b0c2e417fcae"
-    },
-    {
       "key": "wikimedia:84518925",
       "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_electrotechnical_laboratory_at_Gda%C5%84sk_University_of_Technology.jpg",
       "sha256": "271ab2525184272bf8ddfc1c3034d3f09267a5f0d4c52f151b30ee3d9576f7a2",
@@ -1400,6 +1372,34 @@
       "sha256": "38a739d732b0e081ab9ce502f3f2ad9c2fcd800bcff864d20278a069503aa425",
       "selected_at": "2026-12-07T09:03:29.018847+00:00",
       "generation_id": "a8d206de-b7df-43b4-9167-ff3ad3c27eda"
+    },
+    {
+      "key": "pixabay:117997",
+      "source_url": "https://pixabay.com/videos/search/gas%20giant%20clouds/",
+      "sha256": "016ebeb756c5f1752145cd8234cc00b2f4d29a82832eb3c715c6b42e55c85e45",
+      "selected_at": "2026-12-07T13:45:44.588315+00:00",
+      "generation_id": "f30fb2ce-0744-43b0-98eb-fcd565b7a404"
+    },
+    {
+      "key": "wikimedia:150033678",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Atmospheric_Carbon_Dioxide_Tagged_by_Source_for_Science-on-a-Sphere_(SVS5273_-_SOS_TaggedCO2_10-6-2023a_co2_foursources_quality_ScienceOnASphere_1024p30).webm",
+      "sha256": "65097a56886d70e4ca0cd2ab73169f93016e985d4c268a85f628ff0e65faeb2c",
+      "selected_at": "2026-12-07T13:46:28.953532+00:00",
+      "generation_id": "f30fb2ce-0744-43b0-98eb-fcd565b7a404"
+    },
+    {
+      "key": "wikimedia:58101633",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Great_Cold_Spot_discovered_on_Jupiter.jpg",
+      "sha256": "e340cefbc941d07db22824ffa236db047fe9bcbd3976dcd1f7a9cc06151b37d6",
+      "selected_at": "2026-12-07T13:46:59.870353+00:00",
+      "generation_id": "f30fb2ce-0744-43b0-98eb-fcd565b7a404"
+    },
+    {
+      "key": "wikimedia:185726032",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Introducing_NASA%27s_Roman_Space_Telescope_(SVS14969_Roman_Short_Overview_Good).webm",
+      "sha256": "d45a2126a68b441b7920c82554da56287c207debe99b56cdf9523cd59849f247",
+      "selected_at": "2026-12-07T13:47:44.514744+00:00",
+      "generation_id": "f30fb2ce-0744-43b0-98eb-fcd565b7a404"
     }
   ]
 }
