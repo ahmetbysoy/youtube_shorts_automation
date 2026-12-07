@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pexels:2916651",
-      "source_url": "https://www.pexels.com/search/videos/history%20single/",
-      "sha256": "37d234285d5bccb5412f8d060c04da8552a564c1fbaa20d69d5851eda495cd4c",
-      "selected_at": "2026-11-25T19:59:37.073943+00:00",
-      "generation_id": "978105ee-ec8e-4bb2-a19f-d49aefa293de"
-    },
-    {
-      "key": "pexels:7316609",
-      "source_url": "https://www.pexels.com/search/videos/history%20special/",
-      "sha256": "e870f6342efc5514999341c0558438bbc3d170070d050cb3cbbf0c918c827a13",
-      "selected_at": "2026-11-25T20:00:33.619898+00:00",
-      "generation_id": "978105ee-ec8e-4bb2-a19f-d49aefa293de"
-    },
-    {
-      "key": "wikimedia:179476944",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Tower_at_Pena_Palace,_Sintra,_Portugal_(54876827882).jpg",
-      "sha256": "13c5d7ab80c0f6c44a155aad7dd2776ebf65a92fac97430fd5788f16d9ed0e3b",
-      "selected_at": "2026-11-25T20:06:18.198252+00:00",
-      "generation_id": "978105ee-ec8e-4bb2-a19f-d49aefa293de"
-    },
-    {
-      "key": "wikimedia:165929364",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Warner_Wetlands_(32931133820).webm",
-      "sha256": "38a739d732b0e081ab9ce502f3f2ad9c2fcd800bcff864d20278a069503aa425",
-      "selected_at": "2026-11-25T20:06:57.449269+00:00",
-      "generation_id": "978105ee-ec8e-4bb2-a19f-d49aefa293de"
-    },
-    {
       "key": "wikimedia:168193969",
       "source_url": "https://commons.wikimedia.org/wiki/File:A_banana_tree!.jpg",
       "sha256": "67e9a267346e640e51914c69cb06e91173436936282040d6627c25846e918b6a",
@@ -1400,6 +1372,34 @@
       "sha256": "38010d69dfed14e94da271a5c3d716fc23146dbe9dd5f7dfaf8bd50c53705199",
       "selected_at": "2026-12-06T20:49:53.979078+00:00",
       "generation_id": "5baf7a7f-1ffe-4541-b1f2-fa71320386dc"
+    },
+    {
+      "key": "wikimedia:168193969",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_banana_tree!.jpg",
+      "sha256": "67e9a267346e640e51914c69cb06e91173436936282040d6627c25846e918b6a",
+      "selected_at": "2026-12-07T00:39:35.774556+00:00",
+      "generation_id": "750d5087-b8c0-49bb-89df-d89ed411201d"
+    },
+    {
+      "key": "pixabay:12500",
+      "source_url": "https://pixabay.com/videos/search/atomic%20physics%20visualization/",
+      "sha256": "c3c23ac460eb9ff4c7c2b9afd52dba87f55c34a1e83b8048f8cbe5ee6594c6e8",
+      "selected_at": "2026-12-07T00:40:34.579432+00:00",
+      "generation_id": "750d5087-b8c0-49bb-89df-d89ed411201d"
+    },
+    {
+      "key": "pixabay:1019",
+      "source_url": "https://pixabay.com/videos/search/science%20banana/",
+      "sha256": "654a0c6d07f1a5906ebe9f738fd936b36e7e2762ac9ac014ee597a9c93bd48cb",
+      "selected_at": "2026-12-07T00:41:29.200854+00:00",
+      "generation_id": "750d5087-b8c0-49bb-89df-d89ed411201d"
+    },
+    {
+      "key": "wikimedia:187907630",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_II_Launch_From_Banana_Creek_(KSC-20260401-MH-CSH01-0002-M19183).webm",
+      "sha256": "9ad7ec9b7e9c7a1c1babbca6b82c4cbcc07bfef2cea725304a931e8207619b62",
+      "selected_at": "2026-12-07T00:41:57.396436+00:00",
+      "generation_id": "750d5087-b8c0-49bb-89df-d89ed411201d"
     }
   ]
 }
