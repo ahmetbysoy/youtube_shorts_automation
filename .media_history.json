@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:151993747",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Discovering_Earth%E2%80%99s_Third_Global_Energy_Field_(SVS14628_-_Endurance_SEQ3C_4K).webm",
-      "sha256": "f3622c00b61135aff2095c8635d3d3da4eeb72ffc1b77fffbf344fcbd5c8266e",
-      "selected_at": "2026-11-26T09:42:08.728400+00:00",
-      "generation_id": "7818c339-6bca-442c-a2e6-41113f0d6088"
-    },
-    {
-      "key": "pixabay:110586",
-      "source_url": "https://pixabay.com/videos/search/cosmic%20dust%20particle%20microscope/",
-      "sha256": "683668761ddf38c0f55845198d3c865c0b5f2dd7eaed4d7307cc0071b8fd0269",
-      "selected_at": "2026-11-26T09:43:08.659639+00:00",
-      "generation_id": "7818c339-6bca-442c-a2e6-41113f0d6088"
-    },
-    {
-      "key": "wikimedia:180545436",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_Science-_Visualizing_NASA%E2%80%99s_Next_Lunar_Flyby_(SVS14938_-_Apollo_Visibility_Map_VERT_Small).webm",
-      "sha256": "46b2b42d1a9ebf89cc0c7a82f48df4c8097803d68a8621e861a7abc6c1727c19",
-      "selected_at": "2026-11-26T09:44:09.410490+00:00",
-      "generation_id": "7818c339-6bca-442c-a2e6-41113f0d6088"
-    },
-    {
-      "key": "wikimedia:105132412",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Ever_wonder_what_the_Earth%E2%80%99s_mantle_looks_like%3F_(51150649117).jpg",
-      "sha256": "3923d2dde140d37f9aa29a56e161c241a46a17bdd9e27b2d3f0c030f8fcb4ff0",
-      "selected_at": "2026-11-26T09:44:33.361948+00:00",
-      "generation_id": "7818c339-6bca-442c-a2e6-41113f0d6088"
-    },
-    {
       "key": "wikimedia:23469266",
       "source_url": "https://commons.wikimedia.org/wiki/File:China_-_Xian_21_-_Terracotta_warriors_(135952563).jpg",
       "sha256": "57f4329f313f8cd6cc69a8a90f288433f7f6e577113e97c8cd90fd7079823636",
@@ -1400,6 +1372,34 @@
       "sha256": "0df84132299b5da4cfde26d8be4629760b32409a9fa44e8388c5902fe00facdd",
       "selected_at": "2026-12-07T03:37:28.964941+00:00",
       "generation_id": "c05d3fe1-5cb5-4d62-b32f-5618e71cb306"
+    },
+    {
+      "key": "wikimedia:179476944",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Tower_at_Pena_Palace,_Sintra,_Portugal_(54876827882).jpg",
+      "sha256": "13c5d7ab80c0f6c44a155aad7dd2776ebf65a92fac97430fd5788f16d9ed0e3b",
+      "selected_at": "2026-12-07T09:01:09.785560+00:00",
+      "generation_id": "a8d206de-b7df-43b4-9167-ff3ad3c27eda"
+    },
+    {
+      "key": "pixabay:127039",
+      "source_url": "https://pixabay.com/videos/search/history%20special/",
+      "sha256": "2504bd1aac26d1b582dfcdb6452d2f7e9ab5420aadd5bc47f6a72a63bc5e4e11",
+      "selected_at": "2026-12-07T09:02:04.929332+00:00",
+      "generation_id": "a8d206de-b7df-43b4-9167-ff3ad3c27eda"
+    },
+    {
+      "key": "wikimedia:199774167",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Legacy_of_Discovery,_Built_for_the_Future_(A_History_of_NASA_Science_Video_MAIN).webm",
+      "sha256": "8f19bc7210a263850975f7fff789dd84d37d914581823f08d1eed4a17137a8a1",
+      "selected_at": "2026-12-07T09:02:54.878922+00:00",
+      "generation_id": "a8d206de-b7df-43b4-9167-ff3ad3c27eda"
+    },
+    {
+      "key": "wikimedia:165929364",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Warner_Wetlands_(32931133820).webm",
+      "sha256": "38a739d732b0e081ab9ce502f3f2ad9c2fcd800bcff864d20278a069503aa425",
+      "selected_at": "2026-12-07T09:03:29.018847+00:00",
+      "generation_id": "a8d206de-b7df-43b4-9167-ff3ad3c27eda"
     }
   ]
 }
