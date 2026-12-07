@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:84518925",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_electrotechnical_laboratory_at_Gda%C5%84sk_University_of_Technology.jpg",
-      "sha256": "271ab2525184272bf8ddfc1c3034d3f09267a5f0d4c52f151b30ee3d9576f7a2",
-      "selected_at": "2026-11-27T03:01:58.831803+00:00",
-      "generation_id": "70712efb-339a-4189-bd8c-a320645948a9"
-    },
-    {
-      "key": "wikimedia:122549232",
-      "source_url": "https://commons.wikimedia.org/wiki/File:2012_Sombke_et_al_f04.png",
-      "sha256": "bc84cd13127036f9cb5e938779e453b6d1a60913bf176986ee1ca2df98162fb3",
-      "selected_at": "2026-11-27T03:02:16.747332+00:00",
-      "generation_id": "70712efb-339a-4189-bd8c-a320645948a9"
-    },
-    {
-      "key": "pixabay:15522",
-      "source_url": "https://pixabay.com/videos/search/brain%20anatomy%20visualization/",
-      "sha256": "ab2bc458a007d4a0971442b55ea7479ec7230415e3146eeaeb2344d2f19170e5",
-      "selected_at": "2026-11-27T03:02:46.655635+00:00",
-      "generation_id": "70712efb-339a-4189-bd8c-a320645948a9"
-    },
-    {
-      "key": "wikimedia:84518926",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_electrotechnical_laboratory_at_Chemical_Faculty_of_Gda%C5%84sk_University_of_Technology.jpg",
-      "sha256": "2f69720bceee08c24b2eefd6f3c1a97bf58fe560a4969c4bf3009650c2ddf5b3",
-      "selected_at": "2026-11-27T03:06:22.130806+00:00",
-      "generation_id": "70712efb-339a-4189-bd8c-a320645948a9"
-    },
-    {
       "key": "pixabay:110937",
       "source_url": "https://pixabay.com/videos/search/middle%20east%20caravan/",
       "sha256": "71e64986af99b9f4b81ef13d0c99475072c04e24cc9c084dc5e21a2d12e23ee1",
@@ -1400,6 +1372,34 @@
       "sha256": "d45a2126a68b441b7920c82554da56287c207debe99b56cdf9523cd59849f247",
       "selected_at": "2026-12-07T13:47:44.514744+00:00",
       "generation_id": "f30fb2ce-0744-43b0-98eb-fcd565b7a404"
+    },
+    {
+      "key": "wikimedia:163785110",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Astronaut_Nichole_Ayers_poses_for_a_portrait_inside_the_seven_window_cupola_(iss072e978930).jpg",
+      "sha256": "3d9a9ea6b5213c3d0016abc3140c9e6c2c538aa7c8ccd11a87df7ed80e5fa948",
+      "selected_at": "2026-12-07T23:19:53.838620+00:00",
+      "generation_id": "7e1103c5-a9b9-4cd8-9d25-b040ed49ec58"
+    },
+    {
+      "key": "pixabay:170275",
+      "source_url": "https://pixabay.com/videos/search/earth%20orbit%20sunrise/",
+      "sha256": "90d61c1fe528ca627d344169f21248bcabfb3d5bb9ee12f5ae344cb63b7b21a1",
+      "selected_at": "2026-12-07T23:21:26.699817+00:00",
+      "generation_id": "7e1103c5-a9b9-4cd8-9d25-b040ed49ec58"
+    },
+    {
+      "key": "wikimedia:187803864",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024_Annual_Highlights_of_Results_from_the_International_Space_Station_(AHR_2024).webm",
+      "sha256": "30616a1e941bf07bd18c5a6d67af7bb0cf4b9b047701eee6925bde9ea99b864f",
+      "selected_at": "2026-12-07T23:23:18.957069+00:00",
+      "generation_id": "7e1103c5-a9b9-4cd8-9d25-b040ed49ec58"
+    },
+    {
+      "key": "wikimedia:199584773",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Collage_of_cutouts_of_star-forming_region_IC_348_(Webb_NIRCam_image)_(weic2619b).webm",
+      "sha256": "21940e8c3e543f5f35b36ce042472d3aedeff99b796d523900c8766c6f16dd53",
+      "selected_at": "2026-12-07T23:29:54.602313+00:00",
+      "generation_id": "7e1103c5-a9b9-4cd8-9d25-b040ed49ec58"
     }
   ]
 }
