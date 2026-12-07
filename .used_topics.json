@@ -2128,5 +2128,71 @@
       "created_at": "2026-11-24T20:41:31.128914+00:00"
     }
   ],
-  "pending": []
+  "pending": [
+    {
+      "title": "Jüpiter'in Kırmızı Leke Fırtınası Dünya'dan Daha Büyük! #Shorts",
+      "topic": "Bilim",
+      "topic_subject": "Jüpiter'in Kırmızı Leke Fırtınası Dünya'dan Daha Büyük! #Shorts",
+      "topic_key": "",
+      "category": "bilim",
+      "entities": [
+        "bilim",
+        "buyuk",
+        "dunya",
+        "firtinasi",
+        "jupiter",
+        "kirmizi",
+        "leke"
+      ],
+      "claims": [],
+      "scenario_tokens": [
+        "antisiklo",
+        "asar",
+        "az",
+        "bilim",
+        "boyunc",
+        "bulunmadig",
+        "buyuk",
+        "buyuklukt",
+        "carptig",
+        "dagilirken",
+        "daki",
+        "dan",
+        "dev",
+        "devam",
+        "devi",
+        "donen",
+        "donmey",
+        "earth",
+        "eder",
+        "enerjisin",
+        "firt",
+        "firtinadir",
+        "firtinas",
+        "gaz",
+        "gezegenin",
+        "jupiter",
+        "karay",
+        "kasirga",
+        "kati",
+        "kaybetme",
+        "kesintisiz",
+        "kilometre",
+        "kirmiz",
+        "leke",
+        "ruzgar",
+        "speed",
+        "surface",
+        "surtunme",
+        "tum",
+        "uzer",
+        "yildir",
+        "yutabilecek",
+        "yuzyil"
+      ],
+      "created_at": "2026-12-07T13:44:20.072971+00:00",
+      "reservation_id": "6b149881-fefe-40ea-8a62-2d8e8a6299b6",
+      "run_id": "47833324065:1"
+    }
+  ]
 }
