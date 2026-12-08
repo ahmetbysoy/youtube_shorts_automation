@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:2",
-      "source_url": "https://pixabay.com/videos/search/science%20according/",
-      "sha256": "7a6dda2c773ef782170f3333adf8bafa40cc9059170ed3a4e9a23cbadab170e4",
-      "selected_at": "2026-11-28T07:43:28.940030+00:00",
-      "generation_id": "03089918-5b3d-49f3-b5f9-bdd0d60e453a"
-    },
-    {
-      "key": "wikimedia:178046654",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Ecovative-_Growing_Sustainable_Products_From_Mushroom_Mycelium_To_Save_The_Planet.webm",
-      "sha256": "b192dd7ca10771f4cb3f8d34c2bfc832c29ebf0d0292289d8f6170171f718061",
-      "selected_at": "2026-11-28T07:44:08.789425+00:00",
-      "generation_id": "03089918-5b3d-49f3-b5f9-bdd0d60e453a"
-    },
-    {
-      "key": "pixabay:100220",
-      "source_url": "https://pixabay.com/videos/search/science%20bullet/",
-      "sha256": "79b8ff40abf1e78a352fa6b7ac976c2b72d8fc72120f7a8e086943deb4e38437",
-      "selected_at": "2026-11-28T07:45:03.323576+00:00",
-      "generation_id": "03089918-5b3d-49f3-b5f9-bdd0d60e453a"
-    },
-    {
-      "key": "pexels:3195443",
-      "source_url": "https://www.pexels.com/search/videos/science%20according/",
-      "sha256": "dbf20f653a17945f152fc6b11217f8c215c02ea0dc85cef50215d5f757528fb6",
-      "selected_at": "2026-11-28T07:45:33.754119+00:00",
-      "generation_id": "03089918-5b3d-49f3-b5f9-bdd0d60e453a"
-    },
-    {
       "key": "pixabay:199127",
       "source_url": "https://pixabay.com/videos/search/ancient%20greek%20harbor/",
       "sha256": "82ed5b8ade76dae03ba132009458738fa50e9dcbac80b3b6c9a9ece106adcc9d",
@@ -1400,6 +1372,34 @@
       "sha256": "0ab3455fbc006c52d462f83597841f4594944e1b105b8a49330dcf6a49f443be",
       "selected_at": "2026-12-08T15:45:24.741384+00:00",
       "generation_id": "af1b00be-dd9f-4d37-bb2b-db40f8fcb28a"
+    },
+    {
+      "key": "wikimedia:179233208",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beauty_exist_in_dark.jpg",
+      "sha256": "0e8725820e2a2cbcd226f899ea60baa710f119057596e110722913ed23d37389",
+      "selected_at": "2026-12-08T18:16:07.265408+00:00",
+      "generation_id": "6b0ecc68-d545-4c2f-a7d4-c813f7ec31e9"
+    },
+    {
+      "key": "wikimedia:196540664",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bumblebee_looking_for_nectar,_5_times_slower.webm",
+      "sha256": "6c0c88b866b957f5f9ac51cd24741a6d884027befd0c50678a5d72bc4825562d",
+      "selected_at": "2026-12-08T18:17:02.601824+00:00",
+      "generation_id": "6b0ecc68-d545-4c2f-a7d4-c813f7ec31e9"
+    },
+    {
+      "key": "wikimedia:184596322",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250629-USDA-OC-CDP-1006_(54624094898).jpg",
+      "sha256": "5c1e523f6eb44fd741bb4f72deff6823c39a32b9ff9497d386bf83eb89ad3467",
+      "selected_at": "2026-12-08T18:17:55.350866+00:00",
+      "generation_id": "6b0ecc68-d545-4c2f-a7d4-c813f7ec31e9"
+    },
+    {
+      "key": "wikimedia:110536096",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antares_Hybrid_Echinopsis_Flower_Opening_Time_Lapse_..._Six_Flowers_at_Once.webm",
+      "sha256": "a54bb13363f114ee29b359a373233a945ab759c2587c4c8b68eb6876875bfc2b",
+      "selected_at": "2026-12-08T18:18:54.570042+00:00",
+      "generation_id": "6b0ecc68-d545-4c2f-a7d4-c813f7ec31e9"
     }
   ]
 }
