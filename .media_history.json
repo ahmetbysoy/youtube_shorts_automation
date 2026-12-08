@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:199127",
-      "source_url": "https://pixabay.com/videos/search/ancient%20greek%20harbor/",
-      "sha256": "82ed5b8ade76dae03ba132009458738fa50e9dcbac80b3b6c9a9ece106adcc9d",
-      "selected_at": "2026-11-28T13:15:17.993237+00:00",
-      "generation_id": "14458074-5431-4b85-81e3-dc2f27048188"
-    },
-    {
-      "key": "wikimedia:91966776",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Die_ersten_Zahlungsmittel_(CC_BY_4.0).webm",
-      "sha256": "568a151b0a3e719f537cdac674fa87f4addbdfd514d4740e5fc34231cc6e4400",
-      "selected_at": "2026-11-28T13:16:04.202923+00:00",
-      "generation_id": "14458074-5431-4b85-81e3-dc2f27048188"
-    },
-    {
-      "key": "pixabay:120177",
-      "source_url": "https://pixabay.com/videos/search/history%20hundred/",
-      "sha256": "9a4c916017d641a60790a984dc31cd2bb3efaef9aaa6c9848d01701188fa6f15",
-      "selected_at": "2026-11-28T13:17:06.563634+00:00",
-      "generation_id": "14458074-5431-4b85-81e3-dc2f27048188"
-    },
-    {
-      "key": "pexels:17674905",
-      "source_url": "https://www.pexels.com/search/videos/ancient%20columns%20ruins/",
-      "sha256": "2571fad76cea1e5ec5a629636aab9a7a907428da666421ac979f0b3c1ef66811",
-      "selected_at": "2026-11-28T13:18:06.078162+00:00",
-      "generation_id": "14458074-5431-4b85-81e3-dc2f27048188"
-    },
-    {
       "key": "pixabay:134913",
       "source_url": "https://pixabay.com/videos/search/milky%20way%20stars%20galaxy/",
       "sha256": "bc51a89e674af20cb496cd9ef1dc2bb9b895a310c96fab75c2ca6e517cb9db97",
@@ -1400,6 +1372,34 @@
       "sha256": "a54bb13363f114ee29b359a373233a945ab759c2587c4c8b68eb6876875bfc2b",
       "selected_at": "2026-12-08T18:18:54.570042+00:00",
       "generation_id": "6b0ecc68-d545-4c2f-a7d4-c813f7ec31e9"
+    },
+    {
+      "key": "pixabay:16353",
+      "source_url": "https://pixabay.com/videos/search/amsterdam%20canal%20houses/",
+      "sha256": "cb9e1e1c8e5fa943d960dcdb5fbe73b4c5fdf5761b49fb39274d956e19e9d0ea",
+      "selected_at": "2026-12-08T20:53:15.676977+00:00",
+      "generation_id": "853e592d-15f0-4938-86f1-7d790344b4a7"
+    },
+    {
+      "key": "pixabay:122542",
+      "source_url": "https://pixabay.com/videos/search/history%20ottoman/",
+      "sha256": "de9a851272a0f265cf6a2fc7950516115f66813729596581ed02cd1fd8e965ea",
+      "selected_at": "2026-12-08T20:54:40.976689+00:00",
+      "generation_id": "853e592d-15f0-4938-86f1-7d790344b4a7"
+    },
+    {
+      "key": "pexels:18089664",
+      "source_url": "https://www.pexels.com/search/videos/history%20onto/",
+      "sha256": "132e030a6bad240d8ea28efdd193195cc0c6113ecc168bdffe8a82e3dd461919",
+      "selected_at": "2026-12-08T20:55:33.762382+00:00",
+      "generation_id": "853e592d-15f0-4938-86f1-7d790344b4a7"
+    },
+    {
+      "key": "pixabay:114984",
+      "source_url": "https://pixabay.com/videos/search/history%20amsterdam/",
+      "sha256": "e66df4f43e371574694aa8ebd5c426e73f133a044758feaf534d799e89fef35d",
+      "selected_at": "2026-12-08T20:56:29.744047+00:00",
+      "generation_id": "853e592d-15f0-4938-86f1-7d790344b4a7"
     }
   ]
 }
