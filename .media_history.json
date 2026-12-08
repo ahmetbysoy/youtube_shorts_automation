@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:11657",
-      "source_url": "https://pixabay.com/videos/search/mantis%20shrimp%20coral/",
-      "sha256": "e5114485d007b30fe1e307633d6fd937defff22c1404238a0645966135d9b64c",
-      "selected_at": "2026-11-27T22:07:57.835711+00:00",
-      "generation_id": "c25a9306-106f-4ed4-bf6a-75cbbcbe109d"
-    },
-    {
-      "key": "pexels:3735783",
-      "source_url": "https://www.pexels.com/search/videos/science%20three/",
-      "sha256": "dc7c93db34adfba8f03570a787b9d536a4b70770855e318cf99b45d112fe1167",
-      "selected_at": "2026-11-27T22:09:50.809803+00:00",
-      "generation_id": "c25a9306-106f-4ed4-bf6a-75cbbcbe109d"
-    },
-    {
-      "key": "wikimedia:175169296",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_Clouds_Spin_Around_a_High_Pressure_(CIRA_2025-09-16_-_nolabels_portrait).webm",
-      "sha256": "69db5940d7e5c4f43ca4286fa6f574545e0a02060db99b93986121a0bc86ae0c",
-      "selected_at": "2026-11-27T22:11:02.429604+00:00",
-      "generation_id": "c25a9306-106f-4ed4-bf6a-75cbbcbe109d"
-    },
-    {
-      "key": "pixabay:105322",
-      "source_url": "https://pixabay.com/videos/search/underwater%20ocean%20reef/",
-      "sha256": "b29e3d3e4a093b2366e4979a9d7debf14ccf513b5d5b1ff26476c146520e3eb6",
-      "selected_at": "2026-11-27T22:12:11.074877+00:00",
-      "generation_id": "c25a9306-106f-4ed4-bf6a-75cbbcbe109d"
-    },
-    {
       "key": "pexels:10156813",
       "source_url": "https://www.pexels.com/search/videos/ancient%20harbor%20ruins/",
       "sha256": "f50dcbf53b381743d522ea031bb1e5660f4f4f2ffdfb7a72dcc0b6fdf8c59250",
@@ -1400,6 +1372,34 @@
       "sha256": "4c86d26e0e66debb23b304d3fce68db6090876421f7a3605c1672ca61a6038ce",
       "selected_at": "2026-12-08T03:43:51.024059+00:00",
       "generation_id": "ba12b30a-ac30-4d05-892c-4f7c94141e84"
+    },
+    {
+      "key": "pixabay:270660",
+      "source_url": "https://pixabay.com/videos/search/tropical%20banana%20tree/",
+      "sha256": "2b36fb66823cd95e97dd1ec086d87de0ea5d91ac52f40d496d3c0d9e76cf4efa",
+      "selected_at": "2026-12-08T08:36:14.261806+00:00",
+      "generation_id": "6f2dbad1-e25c-4a5b-98de-66bdaba682bc"
+    },
+    {
+      "key": "pixabay:279446",
+      "source_url": "https://pixabay.com/videos/search/atomic%20physics%20visualization/",
+      "sha256": "c3c23ac460eb9ff4c7c2b9afd52dba87f55c34a1e83b8048f8cbe5ee6594c6e8",
+      "selected_at": "2026-12-08T08:37:04.142591+00:00",
+      "generation_id": "6f2dbad1-e25c-4a5b-98de-66bdaba682bc"
+    },
+    {
+      "key": "pixabay:1019",
+      "source_url": "https://pixabay.com/videos/search/science%20banana/",
+      "sha256": "654a0c6d07f1a5906ebe9f738fd936b36e7e2762ac9ac014ee597a9c93bd48cb",
+      "selected_at": "2026-12-08T08:37:54.005163+00:00",
+      "generation_id": "6f2dbad1-e25c-4a5b-98de-66bdaba682bc"
+    },
+    {
+      "key": "wikimedia:187907630",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_II_Launch_From_Banana_Creek_(KSC-20260401-MH-CSH01-0002-M19183).webm",
+      "sha256": "9ad7ec9b7e9c7a1c1babbca6b82c4cbcc07bfef2cea725304a931e8207619b62",
+      "selected_at": "2026-12-08T08:38:19.320970+00:00",
+      "generation_id": "6f2dbad1-e25c-4a5b-98de-66bdaba682bc"
     }
   ]
 }
