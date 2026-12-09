@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:151154399",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Deep_time_and_cosmic_history_as_one_year_%E2%80%93_the_cosmic_calendar.webm",
-      "sha256": "359248605825a50d057edb4b60bb00c0b86cb11175b8f113a55555a7db53c61d",
-      "selected_at": "2026-11-29T02:18:32.792490+00:00",
-      "generation_id": "e2e8f203-f980-4851-b734-505bc0a5bc54"
-    },
-    {
-      "key": "wikimedia:155084978",
-      "source_url": "https://commons.wikimedia.org/wiki/File:NSF_NOIRLab_Astronomers_Discover_the_Fastest-Feeding_Black_Hole_in_the_Early_Universe_(2024-lid568_-_lid568_lg).jpg",
-      "sha256": "bad752e374d0cd947893864a2dae2fd0cf708ff58690713164b51cb92d649328",
-      "selected_at": "2026-11-29T02:19:51.734859+00:00",
-      "generation_id": "e2e8f203-f980-4851-b734-505bc0a5bc54"
-    },
-    {
-      "key": "pixabay:136959",
-      "source_url": "https://pixabay.com/videos/search/photon%20travel%20space%20stars/",
-      "sha256": "51eee42a5083dfc3c6fcc157b4db1d7355230e00b3a1eb452d7e1457ccf1ea46",
-      "selected_at": "2026-11-29T02:21:07.989283+00:00",
-      "generation_id": "e2e8f203-f980-4851-b734-505bc0a5bc54"
-    },
-    {
-      "key": "pexels:5676145",
-      "source_url": "https://www.pexels.com/search/videos/einstein%20theory%20physics/",
-      "sha256": "014e7919f559ae07dc4f8743a8ba2d8949baae0676956a28b1edecc9365e85fe",
-      "selected_at": "2026-11-29T02:22:34.756980+00:00",
-      "generation_id": "e2e8f203-f980-4851-b734-505bc0a5bc54"
-    },
-    {
       "key": "wikimedia:163785110",
       "source_url": "https://commons.wikimedia.org/wiki/File:Astronaut_Nichole_Ayers_poses_for_a_portrait_inside_the_seven_window_cupola_(iss072e978930).jpg",
       "sha256": "3d9a9ea6b5213c3d0016abc3140c9e6c2c538aa7c8ccd11a87df7ed80e5fa948",
@@ -1400,6 +1372,34 @@
       "sha256": "c46115c91526511c2649e8d8cefb6084a176b8bc6cea21f999da2f7bac22878d",
       "selected_at": "2026-12-09T17:59:04.363083+00:00",
       "generation_id": "7fbbd79b-500f-4710-8ba1-1629af3edfc5"
+    },
+    {
+      "key": "pexels:11805191",
+      "source_url": "https://www.pexels.com/search/videos/gas%20giant%20clouds/",
+      "sha256": "c7908e6c7f156eec2dd655f9e9fe37801ad767398cbcb67f30bf58e82e75e3b1",
+      "selected_at": "2026-12-09T21:41:19.954138+00:00",
+      "generation_id": "fbf20404-55c5-4eb0-be81-2b6a65e64028"
+    },
+    {
+      "key": "pexels:8512873",
+      "source_url": "https://www.pexels.com/search/videos/science%20three/",
+      "sha256": "dc7c93db34adfba8f03570a787b9d536a4b70770855e318cf99b45d112fe1167",
+      "selected_at": "2026-12-09T21:42:47.577250+00:00",
+      "generation_id": "fbf20404-55c5-4eb0-be81-2b6a65e64028"
+    },
+    {
+      "key": "wikimedia:97334900",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hubble_Probes_Storm_Systems_on_Jupiter_(49887088206).jpg",
+      "sha256": "9b7535bb9919fc79f00ba6518ca6bffaf2605aa17c386ba9dc3d5b7791c2aeb1",
+      "selected_at": "2026-12-09T21:43:29.898162+00:00",
+      "generation_id": "fbf20404-55c5-4eb0-be81-2b6a65e64028"
+    },
+    {
+      "key": "wikimedia:66962320",
+      "source_url": "https://commons.wikimedia.org/wiki/File:An_extrasolar_planet_orbiting_a_star.webm",
+      "sha256": "999b4b4c4553cbe4b1e917b1ca8c00552737966a30554613c56de642fd312367",
+      "selected_at": "2026-12-09T21:44:26.392867+00:00",
+      "generation_id": "fbf20404-55c5-4eb0-be81-2b6a65e64028"
     }
   ]
 }
