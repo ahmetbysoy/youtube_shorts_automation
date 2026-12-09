@@ -2128,5 +2128,71 @@
       "created_at": "2026-11-24T20:41:31.128914+00:00"
     }
   ],
-  "pending": []
+  "pending": [
+    {
+      "title": "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts",
+      "topic": "Bilim",
+      "topic_subject": "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts",
+      "topic_key": "",
+      "category": "bilim",
+      "entities": [
+        "bilim",
+        "donecek",
+        "geri",
+        "halley",
+        "kuyruklu",
+        "yildizi",
+        "yilinda"
+      ],
+      "claims": [],
+      "scenario_tokens": [
+        "aralik",
+        "baslad",
+        "bilim",
+        "buz",
+        "cekirdeg",
+        "ciplak",
+        "complete",
+        "distance",
+        "dogr",
+        "donecek",
+        "etraf",
+        "gecen",
+        "geri",
+        "gokyuz",
+        "gosterdig",
+        "gozl",
+        "halley",
+        "ic",
+        "kez",
+        "kilometr",
+        "kuyrukl",
+        "neptun",
+        "noktas",
+        "orbit",
+        "otes",
+        "parlayacak",
+        "rotation",
+        "simd",
+        "sistemin",
+        "son",
+        "speed",
+        "sun",
+        "takvim",
+        "te",
+        "toz",
+        "ulast",
+        "uzunlugun",
+        "yazin",
+        "year",
+        "yeni",
+        "yild",
+        "yildiz",
+        "yolund"
+      ],
+      "created_at": "2026-12-09T15:02:34.766382+00:00",
+      "reservation_id": "640171e5-5f95-436e-bbf6-b0ac2307b2cd",
+      "run_id": "48330539902:1"
+    }
+  ]
 }
