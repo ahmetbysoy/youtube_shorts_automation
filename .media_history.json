@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pexels:4267248",
-      "source_url": "https://www.pexels.com/search/videos/science%20located/",
-      "sha256": "7656ef7e1e2d39dd65f4e8df65d6c2e1c7ed95bad521f28fa360e1909aa144a3",
-      "selected_at": "2026-11-28T23:43:30.146464+00:00",
-      "generation_id": "812f90e4-3bf4-4a19-a046-b318a97bbc07"
-    },
-    {
-      "key": "wikimedia:64482052",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_equipment,_Chemical_Faculty,_Gdansk_University_of_Technology2.jpg",
-      "sha256": "1aecfa6c4e08e0860025d6ee0ede08459fd5ca41c565c9355aadb633d5d1c0a9",
-      "selected_at": "2026-11-28T23:50:02.583733+00:00",
-      "generation_id": "812f90e4-3bf4-4a19-a046-b318a97bbc07"
-    },
-    {
-      "key": "wikimedia:96471749",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Inside_KSC!_Feb._15,_2019_4fv12NUZhd0.webm",
-      "sha256": "58677fd1dae9e7c089a7aee270f8a56e7784fe348e8c89ba907e33e47a100075",
-      "selected_at": "2026-11-28T23:51:23.981676+00:00",
-      "generation_id": "812f90e4-3bf4-4a19-a046-b318a97bbc07"
-    },
-    {
-      "key": "pixabay:13232",
-      "source_url": "https://pixabay.com/videos/search/science%20located/",
-      "sha256": "7a6dda2c773ef782170f3333adf8bafa40cc9059170ed3a4e9a23cbadab170e4",
-      "selected_at": "2026-11-28T23:52:35.953050+00:00",
-      "generation_id": "812f90e4-3bf4-4a19-a046-b318a97bbc07"
-    },
-    {
       "key": "wikimedia:151154399",
       "source_url": "https://commons.wikimedia.org/wiki/File:Deep_time_and_cosmic_history_as_one_year_%E2%80%93_the_cosmic_calendar.webm",
       "sha256": "359248605825a50d057edb4b60bb00c0b86cb11175b8f113a55555a7db53c61d",
@@ -1400,6 +1372,34 @@
       "sha256": "21940e8c3e543f5f35b36ce042472d3aedeff99b796d523900c8766c6f16dd53",
       "selected_at": "2026-12-09T15:16:35.879262+00:00",
       "generation_id": "68d606bd-4da1-4092-8386-e81a43985035"
+    },
+    {
+      "key": "pexels:15130070",
+      "source_url": "https://www.pexels.com/search/videos/history%20five/",
+      "sha256": "c782377f67c5ae3f3acb8c436f77947e1254fac7dfe16ab877dcafba52359a25",
+      "selected_at": "2026-12-09T17:55:46.254103+00:00",
+      "generation_id": "7fbbd79b-500f-4710-8ba1-1629af3edfc5"
+    },
+    {
+      "key": "pexels:10904397",
+      "source_url": "https://www.pexels.com/search/videos/viking%20ship%20ocean%20waves/",
+      "sha256": "46ca67710c46702a895b9feb3790f75eb693a9b95569061479865db907082361",
+      "selected_at": "2026-12-09T17:57:02.509344+00:00",
+      "generation_id": "7fbbd79b-500f-4710-8ba1-1629af3edfc5"
+    },
+    {
+      "key": "wikimedia:97575081",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_waterfall_on_the_Coast_of_Labrador_in_1931_-a.jpg",
+      "sha256": "4d9e87c73552c7ef8d6d49239cb1c849a1a544e237f76a8646352bc710986e41",
+      "selected_at": "2026-12-09T17:57:49.342015+00:00",
+      "generation_id": "7fbbd79b-500f-4710-8ba1-1629af3edfc5"
+    },
+    {
+      "key": "wikimedia:195837036",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Army_engineer_history_in_concrete_(956607).webm",
+      "sha256": "c46115c91526511c2649e8d8cefb6084a176b8bc6cea21f999da2f7bac22878d",
+      "selected_at": "2026-12-09T17:59:04.363083+00:00",
+      "generation_id": "7fbbd79b-500f-4710-8ba1-1629af3edfc5"
     }
   ]
 }
