@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:134913",
-      "source_url": "https://pixabay.com/videos/search/milky%20way%20stars%20galaxy/",
-      "sha256": "bc51a89e674af20cb496cd9ef1dc2bb9b895a310c96fab75c2ca6e517cb9db97",
-      "selected_at": "2026-11-28T16:54:13.578347+00:00",
-      "generation_id": "63a97418-71cc-4f5c-af6c-555d764c8030"
-    },
-    {
-      "key": "pexels:16935891",
-      "source_url": "https://www.pexels.com/search/videos/history%20day/",
-      "sha256": "c15aeafe8d19a64563e0052f56130e6a4620baf7cd5911d659bb571268fb1009",
-      "selected_at": "2026-11-28T16:56:05.748575+00:00",
-      "generation_id": "63a97418-71cc-4f5c-af6c-555d764c8030"
-    },
-    {
-      "key": "wikimedia:166203178",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Multiwavelength_Vertical_Video_(SVS14798_-_reel_crab_v4).webm",
-      "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
-      "selected_at": "2026-11-28T17:02:17.550657+00:00",
-      "generation_id": "63a97418-71cc-4f5c-af6c-555d764c8030"
-    },
-    {
-      "key": "wikimedia:199584773",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Collage_of_cutouts_of_star-forming_region_IC_348_(Webb_NIRCam_image)_(weic2619b).webm",
-      "sha256": "21940e8c3e543f5f35b36ce042472d3aedeff99b796d523900c8766c6f16dd53",
-      "selected_at": "2026-11-28T17:05:41.472750+00:00",
-      "generation_id": "63a97418-71cc-4f5c-af6c-555d764c8030"
-    },
-    {
       "key": "pixabay:1366",
       "source_url": "https://pixabay.com/videos/search/ancient%20greek%20harbor/",
       "sha256": "82ed5b8ade76dae03ba132009458738fa50e9dcbac80b3b6c9a9ece106adcc9d",
@@ -1400,6 +1372,34 @@
       "sha256": "e66df4f43e371574694aa8ebd5c426e73f133a044758feaf534d799e89fef35d",
       "selected_at": "2026-12-08T20:56:29.744047+00:00",
       "generation_id": "853e592d-15f0-4938-86f1-7d790344b4a7"
+    },
+    {
+      "key": "wikimedia:122457574",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Five_Things_to_Know_Before_Flying_the_Stars_and_Stripes_This_Fourth_of_July.webm",
+      "sha256": "1f9485ad79767e2b134f7a38754bc3c1af50c1e0964e60a581472254c8462eeb",
+      "selected_at": "2026-12-09T01:59:34.690705+00:00",
+      "generation_id": "93c4defc-ee15-40b9-b0e2-0036b26e63ae"
+    },
+    {
+      "key": "wikimedia:194445254",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Den_norske_Amerikalinje_NAL_Norwegian_America_Line_Norway_travel_poster_1948_art_by_Karl_Dahl_(1886-1954)_viking_ship_passenger_ship_PD-old.jpg",
+      "sha256": "bd8bad0212c11cd8a1b14609ee96cac099c4139052ad9adebb50c51dbac6b6de",
+      "selected_at": "2026-12-09T02:00:47.814137+00:00",
+      "generation_id": "93c4defc-ee15-40b9-b0e2-0036b26e63ae"
+    },
+    {
+      "key": "wikimedia:84954292",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Belleoram,_Newfoundland.jpg",
+      "sha256": "70fe2b2f3e52d3a8d41a020e5eea2c1f6da7bade79244a7555a9f2a8873d6ca5",
+      "selected_at": "2026-12-09T02:01:39.202180+00:00",
+      "generation_id": "93c4defc-ee15-40b9-b0e2-0036b26e63ae"
+    },
+    {
+      "key": "pixabay:247675",
+      "source_url": "https://pixabay.com/videos/search/history%20america/",
+      "sha256": "d23869f714cebca8940ae798b3f8a647a56b78134bd54abe614fcbe0f2374306",
+      "selected_at": "2026-12-09T02:02:56.861676+00:00",
+      "generation_id": "93c4defc-ee15-40b9-b0e2-0036b26e63ae"
     }
   ]
 }
