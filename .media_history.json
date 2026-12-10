@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:163785110",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Astronaut_Nichole_Ayers_poses_for_a_portrait_inside_the_seven_window_cupola_(iss072e978930).jpg",
-      "sha256": "3d9a9ea6b5213c3d0016abc3140c9e6c2c538aa7c8ccd11a87df7ed80e5fa948",
-      "selected_at": "2026-11-29T07:21:18.568275+00:00",
-      "generation_id": "57f2190c-faec-4c23-9730-12e40ccf97c4"
-    },
-    {
-      "key": "pexels:10415311",
-      "source_url": "https://www.pexels.com/search/videos/earth%20orbit%20sunrise/",
-      "sha256": "91a3e1eebb507892dddeee04a1b675cf60ea92ade2a0abdb348b7b10d39dffe7",
-      "selected_at": "2026-11-29T07:22:50.031333+00:00",
-      "generation_id": "57f2190c-faec-4c23-9730-12e40ccf97c4"
-    },
-    {
-      "key": "wikimedia:187803864",
-      "source_url": "https://commons.wikimedia.org/wiki/File:2024_Annual_Highlights_of_Results_from_the_International_Space_Station_(AHR_2024).webm",
-      "sha256": "30616a1e941bf07bd18c5a6d67af7bb0cf4b9b047701eee6925bde9ea99b864f",
-      "selected_at": "2026-11-29T07:24:40.847656+00:00",
-      "generation_id": "57f2190c-faec-4c23-9730-12e40ccf97c4"
-    },
-    {
-      "key": "wikimedia:187682370",
-      "source_url": "https://commons.wikimedia.org/wiki/File:2025_Astronaut_Candidates_Ceremony_Highlights.webm",
-      "sha256": "b619bfc60ca147717fe64a55ee468be1637b6489f3f9c9ee1507d16a88cdf4e2",
-      "selected_at": "2026-11-29T07:26:18.537699+00:00",
-      "generation_id": "57f2190c-faec-4c23-9730-12e40ccf97c4"
-    },
-    {
       "key": "wikimedia:55123390",
       "source_url": "https://commons.wikimedia.org/wiki/File:12th_International_Human-Powered_Submarine_Races_130626-N-PO203-213.jpg",
       "sha256": "bd758a01f70c81f6315c47857b9d8e574ef92d0774da94d77de7dadadce03786",
@@ -1400,6 +1372,34 @@
       "sha256": "999b4b4c4553cbe4b1e917b1ca8c00552737966a30554613c56de642fd312367",
       "selected_at": "2026-12-09T21:44:26.392867+00:00",
       "generation_id": "fbf20404-55c5-4eb0-be81-2b6a65e64028"
+    },
+    {
+      "key": "wikimedia:151568999",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_16_Lands_in_the_Lunar_Highlands_(SVS4989_-_apollo16_youtubehd).webm",
+      "sha256": "8bc501b19ecc4998eb851626168a1d17b4e47618ade2b9c6f1a0e14e165d7f90",
+      "selected_at": "2026-12-10T05:49:30.360790+00:00",
+      "generation_id": "69f2da0d-ca79-44fb-a61d-d4d965fd63f0"
+    },
+    {
+      "key": "wikimedia:151331093",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mons_Mouton,_a_Newly_Named_Lunar_Mountain_(SVS5074_-_mouton_earthrise_2160p30).webm",
+      "sha256": "34ad31b50c5abdbcc8ff81eca3d49644ad3a7ba8258d519675cccda97928d479",
+      "selected_at": "2026-12-10T05:50:23.236664+00:00",
+      "generation_id": "69f2da0d-ca79-44fb-a61d-d4d965fd63f0"
+    },
+    {
+      "key": "wikimedia:83468271",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HPV_Vaccine-_A_Pediatrician%27s_Recommendation.webm",
+      "sha256": "652e40328971fae3dbc945ffaf6437fd25568d52f7c37e2594112cc7f79d57dd",
+      "selected_at": "2026-12-10T05:51:18.987706+00:00",
+      "generation_id": "69f2da0d-ca79-44fb-a61d-d4d965fd63f0"
+    },
+    {
+      "key": "wikimedia:3847764",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg",
+      "sha256": "24df7374a24fce00ee56cafc543d6c3f4407940f4976e8486673898e39e60cc3",
+      "selected_at": "2026-12-10T05:52:37.845048+00:00",
+      "generation_id": "69f2da0d-ca79-44fb-a61d-d4d965fd63f0"
     }
   ]
 }
