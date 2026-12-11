@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pexels:3196465",
-      "source_url": "https://www.pexels.com/search/videos/science%20named/",
-      "sha256": "318d84ea0c2213c50737954fb70db37c166ae71ea6a3b8ec10fd2d3758114c12",
-      "selected_at": "2026-11-29T13:21:04.282588+00:00",
-      "generation_id": "b2028118-01d1-4d21-811c-479df07c3c15"
-    },
-    {
-      "key": "pexels:10882975",
-      "source_url": "https://www.pexels.com/search/videos/neutron%20star%20cosmos/",
-      "sha256": "e5acc1349c6c83edcaf3b4c9aea84f792c937ead950d41dc0ede52e806f01dc0",
-      "selected_at": "2026-11-29T13:21:59.087719+00:00",
-      "generation_id": "b2028118-01d1-4d21-811c-479df07c3c15"
-    },
-    {
-      "key": "wikimedia:177174256",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Birmingham_proton_synchrotron_01.jpg",
-      "sha256": "62c6d7a7a452b6ccae175c9887da4e73f6cb13e07583a885fea6c17b697a950d",
-      "selected_at": "2026-11-29T13:22:29.942246+00:00",
-      "generation_id": "b2028118-01d1-4d21-811c-479df07c3c15"
-    },
-    {
-      "key": "pexels:12275352",
-      "source_url": "https://www.pexels.com/search/videos/supernova%20explosion%20space/",
-      "sha256": "d2175ef7e2d87dc91c8310a351719256e3d1a1f178ecab89722d8d589ebf454c",
-      "selected_at": "2026-11-29T13:23:44.793384+00:00",
-      "generation_id": "b2028118-01d1-4d21-811c-479df07c3c15"
-    },
-    {
       "key": "pexels:10001215",
       "source_url": "https://www.pexels.com/search/videos/milky%20way%20stars%20galaxy/",
       "sha256": "414a2c7f979b62dcb3ff8fee8f0df595813786c005461d01f2e90fd4cbabb220",
@@ -1400,6 +1372,34 @@
       "sha256": "21940e8c3e543f5f35b36ce042472d3aedeff99b796d523900c8766c6f16dd53",
       "selected_at": "2026-12-10T23:12:18.955546+00:00",
       "generation_id": "1db5061c-4c55-4e69-98e3-db7d602d5d2c"
+    },
+    {
+      "key": "wikimedia:151993747",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Discovering_Earth%E2%80%99s_Third_Global_Energy_Field_(SVS14628_-_Endurance_SEQ3C_4K).webm",
+      "sha256": "f3622c00b61135aff2095c8635d3d3da4eeb72ffc1b77fffbf344fcbd5c8266e",
+      "selected_at": "2026-12-11T01:33:32.714691+00:00",
+      "generation_id": "4f19ecc0-f149-4569-a42c-186b64c24a05"
+    },
+    {
+      "key": "pixabay:154779",
+      "source_url": "https://pixabay.com/videos/search/cosmic%20dust%20particle%20microscope/",
+      "sha256": "4c3d2f7d8ed7dbd66c37ed191063cd5d7ca1345c62842fb0ecd00afc81f74a3f",
+      "selected_at": "2026-12-11T01:34:30.061988+00:00",
+      "generation_id": "4f19ecc0-f149-4569-a42c-186b64c24a05"
+    },
+    {
+      "key": "pixabay:1175",
+      "source_url": "https://pixabay.com/videos/search/science%20unit/",
+      "sha256": "7a6dda2c773ef782170f3333adf8bafa40cc9059170ed3a4e9a23cbadab170e4",
+      "selected_at": "2026-12-11T01:35:52.241163+00:00",
+      "generation_id": "4f19ecc0-f149-4569-a42c-186b64c24a05"
+    },
+    {
+      "key": "wikimedia:105132412",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ever_wonder_what_the_Earth%E2%80%99s_mantle_looks_like%3F_(51150649117).jpg",
+      "sha256": "3923d2dde140d37f9aa29a56e161c241a46a17bdd9e27b2d3f0c030f8fcb4ff0",
+      "selected_at": "2026-12-11T01:36:13.110078+00:00",
+      "generation_id": "4f19ecc0-f149-4569-a42c-186b64c24a05"
     }
   ]
 }
