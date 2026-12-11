@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pexels:10001215",
-      "source_url": "https://www.pexels.com/search/videos/milky%20way%20stars%20galaxy/",
-      "sha256": "414a2c7f979b62dcb3ff8fee8f0df595813786c005461d01f2e90fd4cbabb220",
-      "selected_at": "2026-11-29T16:59:26.115274+00:00",
-      "generation_id": "06c644f7-0419-4080-8dc4-9ce304ba8d6f"
-    },
-    {
-      "key": "pexels:4275306",
-      "source_url": "https://www.pexels.com/search/videos/history%20hundred/",
-      "sha256": "c782377f67c5ae3f3acb8c436f77947e1254fac7dfe16ab877dcafba52359a25",
-      "selected_at": "2026-11-29T17:00:58.510598+00:00",
-      "generation_id": "06c644f7-0419-4080-8dc4-9ce304ba8d6f"
-    },
-    {
-      "key": "wikimedia:166203178",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Multiwavelength_Vertical_Video_(SVS14798_-_reel_crab_v4).webm",
-      "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
-      "selected_at": "2026-11-29T17:06:32.806642+00:00",
-      "generation_id": "06c644f7-0419-4080-8dc4-9ce304ba8d6f"
-    },
-    {
-      "key": "wikimedia:199584773",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Collage_of_cutouts_of_star-forming_region_IC_348_(Webb_NIRCam_image)_(weic2619b).webm",
-      "sha256": "21940e8c3e543f5f35b36ce042472d3aedeff99b796d523900c8766c6f16dd53",
-      "selected_at": "2026-11-29T17:09:37.900859+00:00",
-      "generation_id": "06c644f7-0419-4080-8dc4-9ce304ba8d6f"
-    },
-    {
       "key": "wikimedia:54351614",
       "source_url": "https://commons.wikimedia.org/wiki/File:On_Board-_Travels_with_the_First_Lady_in_China,_Terracotta_Warriors.webm",
       "sha256": "9492fb6fdb1c4000589889a37b1b1823cf7db6a3c12a775394cd5f2a1fba8aa0",
@@ -1400,6 +1372,34 @@
       "sha256": "3923d2dde140d37f9aa29a56e161c241a46a17bdd9e27b2d3f0c030f8fcb4ff0",
       "selected_at": "2026-12-11T01:36:13.110078+00:00",
       "generation_id": "4f19ecc0-f149-4569-a42c-186b64c24a05"
+    },
+    {
+      "key": "pixabay:130446",
+      "source_url": "https://pixabay.com/videos/search/ancient%20harbor%20ruins/",
+      "sha256": "a73c1018bd5101a190c203569d7a9cb34ccd9cc9a053813329e4e0ba463d4b0b",
+      "selected_at": "2026-12-11T12:09:01.092003+00:00",
+      "generation_id": "0582614d-a8e0-4ebe-a1cf-a86a1f8c4aae"
+    },
+    {
+      "key": "wikimedia:145562084",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome),_Dome_interior.jpg",
+      "sha256": "348a34fad3d0a82994b9a703ebbccfca6d32fecd3b26bf70fa283c3debd9f6f2",
+      "selected_at": "2026-12-11T12:10:29.490330+00:00",
+      "generation_id": "0582614d-a8e0-4ebe-a1cf-a86a1f8c4aae"
+    },
+    {
+      "key": "pixabay:184069",
+      "source_url": "https://pixabay.com/videos/search/mediterranean%20sea%20waves/",
+      "sha256": "8fc9dc26c587c2dff808fe84678d7d10c4f5a0e8b89d05b77ef09573e3475755",
+      "selected_at": "2026-12-11T12:11:33.161674+00:00",
+      "generation_id": "0582614d-a8e0-4ebe-a1cf-a86a1f8c4aae"
+    },
+    {
+      "key": "wikimedia:151154399",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Deep_time_and_cosmic_history_as_one_year_%E2%80%93_the_cosmic_calendar.webm",
+      "sha256": "359248605825a50d057edb4b60bb00c0b86cb11175b8f113a55555a7db53c61d",
+      "selected_at": "2026-12-11T12:12:31.753590+00:00",
+      "generation_id": "0582614d-a8e0-4ebe-a1cf-a86a1f8c4aae"
     }
   ]
 }
