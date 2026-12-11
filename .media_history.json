@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:166203178",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Multiwavelength_Vertical_Video_(SVS14798_-_reel_crab_v4).webm",
-      "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
-      "selected_at": "2026-11-30T00:13:29.824769+00:00",
-      "generation_id": "e1fe8a2c-95dd-473f-a0a4-74fc65f16c3e"
-    },
-    {
-      "key": "wikimedia:200239901",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Asteroid_Apophis_2029_Earth_Flyby_%E2%80%93_Orbit_Visualizations_(SVS5651_-_apex_earth_flyby_wide_moving_03_2160p60).webm",
-      "sha256": "309120120139a30835f9c6a11a584227ebbcac9293ed966bb0e5b1a783bed51c",
-      "selected_at": "2026-11-30T00:14:35.794912+00:00",
-      "generation_id": "e1fe8a2c-95dd-473f-a0a4-74fc65f16c3e"
-    },
-    {
-      "key": "pexels:2539559",
-      "source_url": "https://www.pexels.com/search/videos/water%20droplet%20zero%20gravity/",
-      "sha256": "534c4c6e4293e2fb703c412e155cdc5fd6cd3010103f9aea84ac4b66a372fa0c",
-      "selected_at": "2026-11-30T00:15:25.450896+00:00",
-      "generation_id": "e1fe8a2c-95dd-473f-a0a4-74fc65f16c3e"
-    },
-    {
-      "key": "wikimedia:166203326",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Missions_Vertical_Video_(SVS14792_-_XRISM_36_Pixels_REEL_LL_FINAL).webm",
-      "sha256": "d20e9732dc32a9e0d9fe7fd0b80646e7535028d64d74f724af02e85115c1b55e",
-      "selected_at": "2026-11-30T00:16:36.324262+00:00",
-      "generation_id": "e1fe8a2c-95dd-473f-a0a4-74fc65f16c3e"
-    },
-    {
       "key": "pexels:3195443",
       "source_url": "https://www.pexels.com/search/videos/science%20according/",
       "sha256": "dbf20f653a17945f152fc6b11217f8c215c02ea0dc85cef50215d5f757528fb6",
@@ -1400,6 +1372,34 @@
       "sha256": "699eb4e9c3b5cd4b0a3500dfe559e2997172d44cc7b1fc6c8184d8133864ade4",
       "selected_at": "2026-12-11T15:08:58.150471+00:00",
       "generation_id": "96e81fd3-6efd-438b-90b4-44b685bba02c"
+    },
+    {
+      "key": "pixabay:11414",
+      "source_url": "https://pixabay.com/videos/search/science%20electricity/",
+      "sha256": "63c303aa7142e6763394f907b043da251cc9d65a141704fdd74b3267eb3472ef",
+      "selected_at": "2026-12-11T18:06:38.823647+00:00",
+      "generation_id": "7f505e29-a88f-4041-974a-8655272823c3"
+    },
+    {
+      "key": "pixabay:165065",
+      "source_url": "https://pixabay.com/videos/search/science%20bee/",
+      "sha256": "d7be08c37e5f3e79fe02ccd258e907e34d97ca65b723d5bceda9dcff73d24a7d",
+      "selected_at": "2026-12-11T18:08:03.733460+00:00",
+      "generation_id": "7f505e29-a88f-4041-974a-8655272823c3"
+    },
+    {
+      "key": "wikimedia:184596338",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250629-USDA-OC-CDP-1033_(54624094848).jpg",
+      "sha256": "065ac402e0ce4283d892509939dc82d6118d0f8d9383ae341f85f53236c60f11",
+      "selected_at": "2026-12-11T18:08:49.401146+00:00",
+      "generation_id": "7f505e29-a88f-4041-974a-8655272823c3"
+    },
+    {
+      "key": "pexels:11384861",
+      "source_url": "https://www.pexels.com/search/videos/science%20bee/",
+      "sha256": "966f9076afa152ec49c1175706150d971ad931f5cdc9eac495d1b8386c48f81c",
+      "selected_at": "2026-12-11T18:09:20.412395+00:00",
+      "generation_id": "7f505e29-a88f-4041-974a-8655272823c3"
     }
   ]
 }
