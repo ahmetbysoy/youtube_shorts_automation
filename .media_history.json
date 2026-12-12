@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:179476944",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Tower_at_Pena_Palace,_Sintra,_Portugal_(54876827882).jpg",
-      "sha256": "13c5d7ab80c0f6c44a155aad7dd2776ebf65a92fac97430fd5788f16d9ed0e3b",
-      "selected_at": "2026-11-30T11:55:40.450884+00:00",
-      "generation_id": "29643225-e8d2-47fa-92c1-315c724f3e5c"
-    },
-    {
-      "key": "pixabay:144042",
-      "source_url": "https://pixabay.com/videos/search/history%20special/",
-      "sha256": "b77636ce961d1ed7ad0fe90ab963a0b64b4dda9dc03e6582e08a3facc6fe923c",
-      "selected_at": "2026-11-30T11:56:34.193144+00:00",
-      "generation_id": "29643225-e8d2-47fa-92c1-315c724f3e5c"
-    },
-    {
-      "key": "wikimedia:18723643",
-      "source_url": "https://commons.wikimedia.org/wiki/File:A_view_near_Naze_(JW_Edy,_plate_01).jpg",
-      "sha256": "ba2c6ff2c75a2474c2bf48b18bbb8e13eea3976ed76b544b3fff0f61a52a7495",
-      "selected_at": "2026-11-30T11:59:16.661283+00:00",
-      "generation_id": "29643225-e8d2-47fa-92c1-315c724f3e5c"
-    },
-    {
-      "key": "wikimedia:165929380",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Warner_Wetlands_(33212280042).webm",
-      "sha256": "5e7ffa71cbcc52bfa9a10a5f7f71ba75833481f501deb71ef85ab95efa400ba1",
-      "selected_at": "2026-11-30T11:59:46.982544+00:00",
-      "generation_id": "29643225-e8d2-47fa-92c1-315c724f3e5c"
-    },
-    {
       "key": "wikimedia:114580632",
       "source_url": "https://commons.wikimedia.org/wiki/File:Astronaut_Thomas_Marshburn_peers_out_from_a_window_inside_the_Cupola_(ISS066-E-109471).jpg",
       "sha256": "b6b7c480e37cbb5bfa377f2e0e7e8c38bf3746336b21e6ae97e37585c6314d0c",
@@ -1400,6 +1372,34 @@
       "sha256": "10de5e691754518f3ecc26c9e499197658015ca79fa3e08f2b43530596016d52",
       "selected_at": "2026-12-12T06:04:51.260709+00:00",
       "generation_id": "fc94bfe4-0fab-4df3-a65f-e921aca78ba0"
+    },
+    {
+      "key": "wikimedia:165133700",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Close-up_observations_of_auroras_on_Jupiter_ESA508971.webm",
+      "sha256": "9f306ad5f87ee9a38ddc6b910ba5cefc94c9dfbfa97d27bfa236004f5ae314f9",
+      "selected_at": "2026-12-12T09:32:23.290325+00:00",
+      "generation_id": "0e86ef2a-998e-4575-8a7a-9ef875885b27"
+    },
+    {
+      "key": "pexels:10296171",
+      "source_url": "https://www.pexels.com/search/videos/cosmic%20dust%20particle%20microscope/",
+      "sha256": "57a99806506a60448726de5e7579f9a350764da610a8034fda3faa34aa160cdc",
+      "selected_at": "2026-12-12T09:33:22.453538+00:00",
+      "generation_id": "0e86ef2a-998e-4575-8a7a-9ef875885b27"
+    },
+    {
+      "key": "wikimedia:74372374",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Even_with_Diana_Lu%E2%80%99s_heavy_science_background,_PHAP_was_the_right_next_step.webm",
+      "sha256": "eeea89e630b055bf1aa1220378dea9b1506fa4cebe46c218c976ae3a26393b02",
+      "selected_at": "2026-12-12T09:34:07.030554+00:00",
+      "generation_id": "0e86ef2a-998e-4575-8a7a-9ef875885b27"
+    },
+    {
+      "key": "wikimedia:105132412",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ever_wonder_what_the_Earth%E2%80%99s_mantle_looks_like%3F_(51150649117).jpg",
+      "sha256": "3923d2dde140d37f9aa29a56e161c241a46a17bdd9e27b2d3f0c030f8fcb4ff0",
+      "selected_at": "2026-12-12T09:34:32.648272+00:00",
+      "generation_id": "0e86ef2a-998e-4575-8a7a-9ef875885b27"
     }
   ]
 }
