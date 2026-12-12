@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:166203178",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Multiwavelength_Vertical_Video_(SVS14798_-_reel_crab_v4).webm",
-      "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
-      "selected_at": "2026-11-30T08:13:40.464935+00:00",
-      "generation_id": "5b2e2f1f-31d4-4ee6-9564-8346fb7f0482"
-    },
-    {
-      "key": "wikimedia:67003693",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Animation_of_the_planets_in_orbit_around_TRAPPIST-1.webm",
-      "sha256": "6bb6d9de41817aa997e5c58ff19088e7e9dc6995da049220690ec99c2c4de6c7",
-      "selected_at": "2026-11-30T08:14:45.593905+00:00",
-      "generation_id": "5b2e2f1f-31d4-4ee6-9564-8346fb7f0482"
-    },
-    {
-      "key": "wikimedia:14979187",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Skylab_2,Kerwin_in_OWS.jpg",
-      "sha256": "8a038dd1a5452b1380f03f9452f7e62c6b76cd028b4df617693b63f970f6844c",
-      "selected_at": "2026-11-30T08:15:34.185383+00:00",
-      "generation_id": "5b2e2f1f-31d4-4ee6-9564-8346fb7f0482"
-    },
-    {
-      "key": "pexels:8392607",
-      "source_url": "https://www.pexels.com/search/videos/science%20tiny/",
-      "sha256": "b74b8ac9f9d732008ae3e00020e9616006dfa17c968cdb1a17044deb449cd489",
-      "selected_at": "2026-11-30T08:16:43.535608+00:00",
-      "generation_id": "5b2e2f1f-31d4-4ee6-9564-8346fb7f0482"
-    },
-    {
       "key": "wikimedia:179476944",
       "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Tower_at_Pena_Palace,_Sintra,_Portugal_(54876827882).jpg",
       "sha256": "13c5d7ab80c0f6c44a155aad7dd2776ebf65a92fac97430fd5788f16d9ed0e3b",
@@ -1400,6 +1372,34 @@
       "sha256": "d2175ef7e2d87dc91c8310a351719256e3d1a1f178ecab89722d8d589ebf454c",
       "selected_at": "2026-12-11T21:30:16.253651+00:00",
       "generation_id": "f68f43ea-8724-4d9c-bc6d-1cb5a56fe12f"
+    },
+    {
+      "key": "wikimedia:151569878",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_16_Lands_in_the_Lunar_Highlands_(SVS4989_-_apollo16_1080p30).webm",
+      "sha256": "d7702d1ee1d719547293de3090b9da606288a3e597a97af7350c1b17d1b534e3",
+      "selected_at": "2026-12-12T06:01:04.268503+00:00",
+      "generation_id": "fc94bfe4-0fab-4df3-a65f-e921aca78ba0"
+    },
+    {
+      "key": "wikimedia:180545422",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_Science-_Visualizing_NASA%E2%80%99s_Next_Lunar_Flyby_(SVS14938_-_Apollo_11_CSM_Earthrise_V8_4K).webm",
+      "sha256": "64a5704fa3fa50197690d959ad99bcbd3b31f62847035523fce869ad9a94543c",
+      "selected_at": "2026-12-12T06:02:15.189808+00:00",
+      "generation_id": "fc94bfe4-0fab-4df3-a65f-e921aca78ba0"
+    },
+    {
+      "key": "wikimedia:198877358",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flash_Talk-_Roman_Science_Overview_(SVS15091_-_16).webm",
+      "sha256": "00c17cb592804d370045fb74ad684fa0861ed270bca4e100f16b5fe24e5432e9",
+      "selected_at": "2026-12-12T06:03:48.518516+00:00",
+      "generation_id": "fc94bfe4-0fab-4df3-a65f-e921aca78ba0"
+    },
+    {
+      "key": "wikimedia:9971864",
+      "source_url": "https://commons.wikimedia.org/wiki/File:APOLLO_13_LITHIUM_HYDROXIDE_CANISTER.jpg",
+      "sha256": "10de5e691754518f3ecc26c9e499197658015ca79fa3e08f2b43530596016d52",
+      "selected_at": "2026-12-12T06:04:51.260709+00:00",
+      "generation_id": "fc94bfe4-0fab-4df3-a65f-e921aca78ba0"
     }
   ]
 }
