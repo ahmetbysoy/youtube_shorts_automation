@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:114580632",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Astronaut_Thomas_Marshburn_peers_out_from_a_window_inside_the_Cupola_(ISS066-E-109471).jpg",
-      "sha256": "b6b7c480e37cbb5bfa377f2e0e7e8c38bf3746336b21e6ae97e37585c6314d0c",
-      "selected_at": "2026-11-30T15:18:57.066976+00:00",
-      "generation_id": "69b0d94b-8915-4d3c-8219-45470ee46450"
-    },
-    {
-      "key": "pixabay:170275",
-      "source_url": "https://pixabay.com/videos/search/earth%20orbit%20sunrise/",
-      "sha256": "90d61c1fe528ca627d344169f21248bcabfb3d5bb9ee12f5ae344cb63b7b21a1",
-      "selected_at": "2026-11-30T15:20:19.811490+00:00",
-      "generation_id": "69b0d94b-8915-4d3c-8219-45470ee46450"
-    },
-    {
-      "key": "wikimedia:166203178",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Multiwavelength_Vertical_Video_(SVS14798_-_reel_crab_v4).webm",
-      "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
-      "selected_at": "2026-11-30T15:25:15.820249+00:00",
-      "generation_id": "69b0d94b-8915-4d3c-8219-45470ee46450"
-    },
-    {
-      "key": "wikimedia:199584773",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Collage_of_cutouts_of_star-forming_region_IC_348_(Webb_NIRCam_image)_(weic2619b).webm",
-      "sha256": "21940e8c3e543f5f35b36ce042472d3aedeff99b796d523900c8766c6f16dd53",
-      "selected_at": "2026-11-30T15:31:02.986936+00:00",
-      "generation_id": "69b0d94b-8915-4d3c-8219-45470ee46450"
-    },
-    {
       "key": "wikimedia:166203178",
       "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Multiwavelength_Vertical_Video_(SVS14798_-_reel_crab_v4).webm",
       "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
@@ -1400,6 +1372,34 @@
       "sha256": "3923d2dde140d37f9aa29a56e161c241a46a17bdd9e27b2d3f0c030f8fcb4ff0",
       "selected_at": "2026-12-12T09:34:32.648272+00:00",
       "generation_id": "0e86ef2a-998e-4575-8a7a-9ef875885b27"
+    },
+    {
+      "key": "pexels:2467495",
+      "source_url": "https://www.pexels.com/search/videos/yellow%20slime%20mold/",
+      "sha256": "f6f37f5b30fb0471e8b9dba0b4d8c202787f32617d8b83881584c813d06c701a",
+      "selected_at": "2026-12-12T22:26:44.128954+00:00",
+      "generation_id": "f00cf082-66b5-4adc-8b79-bd4c008c2267"
+    },
+    {
+      "key": "pexels:13515916",
+      "source_url": "https://www.pexels.com/search/videos/tokyo%20train%20network/",
+      "sha256": "14ba21fb4b716323417a826c61eea97394b55ad0e5ada2452e617976b97e2163",
+      "selected_at": "2026-12-12T22:28:16.126870+00:00",
+      "generation_id": "f00cf082-66b5-4adc-8b79-bd4c008c2267"
+    },
+    {
+      "key": "pexels:8326609",
+      "source_url": "https://www.pexels.com/search/videos/science%20chemical/",
+      "sha256": "e96da4e047e0d757815c1dcba11984879e8040faa31af246c79f3969aa10cff1",
+      "selected_at": "2026-12-12T22:29:17.405544+00:00",
+      "generation_id": "f00cf082-66b5-4adc-8b79-bd4c008c2267"
+    },
+    {
+      "key": "pexels:4121125",
+      "source_url": "https://www.pexels.com/search/videos/science%20yellow/",
+      "sha256": "e4751e26c1622154ca42c796110c4fab1faa43552130af4a186df7429fdf325f",
+      "selected_at": "2026-12-12T22:30:10.944254+00:00",
+      "generation_id": "f00cf082-66b5-4adc-8b79-bd4c008c2267"
     }
   ]
 }
