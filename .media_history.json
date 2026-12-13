@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:64482054",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_glass_Gdansk_University_of_Technology.jpg",
-      "sha256": "0230b4412d802390640aac4acd9ea7a20e2545ef637d1cbf83ed1a9126581ece",
-      "selected_at": "2026-12-01T10:54:29.768663+00:00",
-      "generation_id": "1a99d991-219d-44ec-9451-fce00f92287e"
-    },
-    {
-      "key": "wikimedia:122549055",
-      "source_url": "https://commons.wikimedia.org/wiki/File:2012_Sombke_et_al_f01.png",
-      "sha256": "69823aa907bafa9e2c17008f298b5d57d9a6204f739ee402f3e23324f6c2d2e9",
-      "selected_at": "2026-12-01T10:54:47.017248+00:00",
-      "generation_id": "1a99d991-219d-44ec-9451-fce00f92287e"
-    },
-    {
-      "key": "pixabay:119967",
-      "source_url": "https://pixabay.com/videos/search/brain%20anatomy%20visualization/",
-      "sha256": "ab2bc458a007d4a0971442b55ea7479ec7230415e3146eeaeb2344d2f19170e5",
-      "selected_at": "2026-12-01T10:55:16.352455+00:00",
-      "generation_id": "1a99d991-219d-44ec-9451-fce00f92287e"
-    },
-    {
-      "key": "wikimedia:64482056",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_glass_Gdansk_University_of_Technology1.jpg",
-      "sha256": "108897ec2bedc04ffb4b9a7c24c647bbef8e0d960c2e896b0bf6f6a705bfd7b5",
-      "selected_at": "2026-12-01T10:57:48.235385+00:00",
-      "generation_id": "1a99d991-219d-44ec-9451-fce00f92287e"
-    },
-    {
       "key": "wikimedia:150274341",
       "source_url": "https://commons.wikimedia.org/wiki/File:Continued_Strong_Solar_Flare_Activity-_May_10-14,_2024_(SVS14589_-_X1pt7_Flare_May_14_2024_171-131_crop).webm",
       "sha256": "cea3e318fccf026b5f619bf5786f7867ff0dabc15a2599d44840f83d3b9dc1f9",
@@ -1400,6 +1372,34 @@
       "sha256": "0db3ce241d20ac798ee4fce408a84ac65f157a257468658ebf014af169a31c81",
       "selected_at": "2026-12-13T13:20:35.966647+00:00",
       "generation_id": "f4bb5ed3-9370-47ee-b28e-36e7ae41f5ca"
+    },
+    {
+      "key": "pixabay:153580",
+      "source_url": "https://pixabay.com/videos/search/ancient%20forest%20trees/",
+      "sha256": "28511f262a7f9a9c9910b61c19bf2a90cd84d06faa5b46c4e99279cea8523c86",
+      "selected_at": "2026-12-13T15:59:24.709826+00:00",
+      "generation_id": "5ff3432b-6e7a-4cc9-a5f8-9f09e321231f"
+    },
+    {
+      "key": "wikimedia:43676193",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Better_fruit_(20375866301).jpg",
+      "sha256": "5987999db0e253b015b87f0c16c2691e53f95e0cb0216fc7a0c963d087f7fce6",
+      "selected_at": "2026-12-13T16:00:42.896320+00:00",
+      "generation_id": "5ff3432b-6e7a-4cc9-a5f8-9f09e321231f"
+    },
+    {
+      "key": "pixabay:123156",
+      "source_url": "https://pixabay.com/videos/search/tree%20roots%20soil/",
+      "sha256": "3961bb3c641d8da7c422eda8e040b908a2b5a384e32f5819b9a217501bb86b8f",
+      "selected_at": "2026-12-13T16:01:56.002070+00:00",
+      "generation_id": "5ff3432b-6e7a-4cc9-a5f8-9f09e321231f"
+    },
+    {
+      "key": "wikimedia:64482052",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_equipment,_Chemical_Faculty,_Gdansk_University_of_Technology2.jpg",
+      "sha256": "1aecfa6c4e08e0860025d6ee0ede08459fd5ca41c565c9355aadb633d5d1c0a9",
+      "selected_at": "2026-12-13T16:06:40.679982+00:00",
+      "generation_id": "5ff3432b-6e7a-4cc9-a5f8-9f09e321231f"
     }
   ]
 }
