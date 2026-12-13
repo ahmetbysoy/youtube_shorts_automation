@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:350334",
-      "source_url": "https://pixabay.com/videos/search/kitalar%20tirnaklarimizin%20uzama%20hiziyla/",
-      "sha256": "aac8ec8cd32891acbacf97389bdabdaf010ae834805a7da82eade88ab9e26815",
-      "selected_at": "2026-12-01T06:54:03.775484+00:00",
-      "generation_id": "dc3ede4e-44e5-44ca-9bb7-957d80a37ab9"
-    },
-    {
-      "key": "wikimedia:151205140",
-      "source_url": "https://commons.wikimedia.org/wiki/File:A_Year_in_Climate_(SVS14364).webm",
-      "sha256": "44c64976b2422087de41397607a1c98358c33422dcc7d01a5a28400c45bb8fc4",
-      "selected_at": "2026-12-01T06:55:04.489441+00:00",
-      "generation_id": "dc3ede4e-44e5-44ca-9bb7-957d80a37ab9"
-    },
-    {
-      "key": "pixabay:186389",
-      "source_url": "https://pixabay.com/videos/search/himalaya%20mountains%20peak/",
-      "sha256": "18dc34a03e9c1271119b6f238b0c1431087bba1de8f55e537b0308f31a57bedf",
-      "selected_at": "2026-12-01T06:55:39.854417+00:00",
-      "generation_id": "dc3ede4e-44e5-44ca-9bb7-957d80a37ab9"
-    },
-    {
-      "key": "wikimedia:157399783",
-      "source_url": "https://commons.wikimedia.org/wiki/File:The_Bahamas_(MODIS_2025-01-01).jpg",
-      "sha256": "b77f189598ff5eeb3583793b9ede472fdb5dc1566e58c0156e4ce6828cf90e58",
-      "selected_at": "2026-12-01T06:58:31.584024+00:00",
-      "generation_id": "dc3ede4e-44e5-44ca-9bb7-957d80a37ab9"
-    },
-    {
       "key": "wikimedia:64482054",
       "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_glass_Gdansk_University_of_Technology.jpg",
       "sha256": "0230b4412d802390640aac4acd9ea7a20e2545ef637d1cbf83ed1a9126581ece",
@@ -1400,6 +1372,34 @@
       "sha256": "6c0c88b866b957f5f9ac51cd24741a6d884027befd0c50678a5d72bc4825562d",
       "selected_at": "2026-12-13T10:08:59.125256+00:00",
       "generation_id": "aa2f762d-ef65-4976-b7d2-4c613dca0683"
+    },
+    {
+      "key": "wikimedia:150274341",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Continued_Strong_Solar_Flare_Activity-_May_10-14,_2024_(SVS14589_-_X1pt7_Flare_May_14_2024_171-131_crop).webm",
+      "sha256": "cea3e318fccf026b5f619bf5786f7867ff0dabc15a2599d44840f83d3b9dc1f9",
+      "selected_at": "2026-12-13T13:17:39.366836+00:00",
+      "generation_id": "f4bb5ed3-9370-47ee-b28e-36e7ae41f5ca"
+    },
+    {
+      "key": "pixabay:192906",
+      "source_url": "https://pixabay.com/videos/search/neutron%20star%20cosmos/",
+      "sha256": "e11f55f603cd0281524533c79aad58f916440920cab5efabf564720259272b13",
+      "selected_at": "2026-12-13T13:18:42.841193+00:00",
+      "generation_id": "f4bb5ed3-9370-47ee-b28e-36e7ae41f5ca"
+    },
+    {
+      "key": "wikimedia:177174257",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Birmingham_proton_synchrotron_03.jpg",
+      "sha256": "6888e112954d1c013a10f0f4714fb3cc814a1667a42a8e41a932e5998857062a",
+      "selected_at": "2026-12-13T13:19:13.925076+00:00",
+      "generation_id": "f4bb5ed3-9370-47ee-b28e-36e7ae41f5ca"
+    },
+    {
+      "key": "pixabay:174453",
+      "source_url": "https://pixabay.com/videos/search/supernova%20explosion%20space/",
+      "sha256": "0db3ce241d20ac798ee4fce408a84ac65f157a257468658ebf014af169a31c81",
+      "selected_at": "2026-12-13T13:20:35.966647+00:00",
+      "generation_id": "f4bb5ed3-9370-47ee-b28e-36e7ae41f5ca"
     }
   ]
 }
