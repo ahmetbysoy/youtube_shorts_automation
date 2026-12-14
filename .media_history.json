@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:151993747",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Discovering_Earth%E2%80%99s_Third_Global_Energy_Field_(SVS14628_-_Endurance_SEQ3C_4K).webm",
-      "sha256": "f3622c00b61135aff2095c8635d3d3da4eeb72ffc1b77fffbf344fcbd5c8266e",
-      "selected_at": "2026-12-02T17:36:08.662646+00:00",
-      "generation_id": "404e411a-9a65-48a7-9464-b51724cdd59b"
-    },
-    {
-      "key": "pexels:10296171",
-      "source_url": "https://www.pexels.com/search/videos/cosmic%20dust%20particle%20microscope/",
-      "sha256": "57a99806506a60448726de5e7579f9a350764da610a8034fda3faa34aa160cdc",
-      "selected_at": "2026-12-02T17:37:23.541875+00:00",
-      "generation_id": "404e411a-9a65-48a7-9464-b51724cdd59b"
-    },
-    {
-      "key": "wikimedia:74372374",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Even_with_Diana_Lu%E2%80%99s_heavy_science_background,_PHAP_was_the_right_next_step.webm",
-      "sha256": "eeea89e630b055bf1aa1220378dea9b1506fa4cebe46c218c976ae3a26393b02",
-      "selected_at": "2026-12-02T17:38:16.704459+00:00",
-      "generation_id": "404e411a-9a65-48a7-9464-b51724cdd59b"
-    },
-    {
-      "key": "wikimedia:105132412",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Ever_wonder_what_the_Earth%E2%80%99s_mantle_looks_like%3F_(51150649117).jpg",
-      "sha256": "3923d2dde140d37f9aa29a56e161c241a46a17bdd9e27b2d3f0c030f8fcb4ff0",
-      "selected_at": "2026-12-02T17:38:46.850259+00:00",
-      "generation_id": "404e411a-9a65-48a7-9464-b51724cdd59b"
-    },
-    {
       "key": "pixabay:213096",
       "source_url": "https://pixabay.com/videos/search/amsterdam%20canal%20houses/",
       "sha256": "cb9e1e1c8e5fa943d960dcdb5fbe73b4c5fdf5761b49fb39274d956e19e9d0ea",
@@ -1400,6 +1372,34 @@
       "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
       "selected_at": "2026-12-14T17:43:54.135102+00:00",
       "generation_id": "a0715ed6-5f5f-4feb-9205-b3092d1b437e"
+    },
+    {
+      "key": "pixabay:23769",
+      "source_url": "https://pixabay.com/videos/search/yellow%20slime%20mold/",
+      "sha256": "5dbdb5c722bb7d3f82bd4497fdcd6b87fd37f449b350cc57a159d2794df52f7f",
+      "selected_at": "2026-12-14T22:25:46.162400+00:00",
+      "generation_id": "494f2ec9-223b-42a3-8f7f-ae5a11ba048a"
+    },
+    {
+      "key": "wikimedia:110478227",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Train_from_Tokyo_Haneda_to_Asakusa-_and_I_goofed!_(48625244422).jpg",
+      "sha256": "5e4763ea4e04449af1c14c68236e7f3debe3906a3325d92010497295843ca2a4",
+      "selected_at": "2026-12-14T22:26:57.401079+00:00",
+      "generation_id": "494f2ec9-223b-42a3-8f7f-ae5a11ba048a"
+    },
+    {
+      "key": "pixabay:197482",
+      "source_url": "https://pixabay.com/videos/search/science%20chemical/",
+      "sha256": "c75e6fc7cdb8ad77db8cf7ad02d524045149262922359e67692df6f8d8144b30",
+      "selected_at": "2026-12-14T22:28:31.365845+00:00",
+      "generation_id": "494f2ec9-223b-42a3-8f7f-ae5a11ba048a"
+    },
+    {
+      "key": "pixabay:131925",
+      "source_url": "https://pixabay.com/videos/search/science%20yellow/",
+      "sha256": "0ab3455fbc006c52d462f83597841f4594944e1b105b8a49330dcf6a49f443be",
+      "selected_at": "2026-12-14T22:29:54.298482+00:00",
+      "generation_id": "494f2ec9-223b-42a3-8f7f-ae5a11ba048a"
     }
   ]
 }
