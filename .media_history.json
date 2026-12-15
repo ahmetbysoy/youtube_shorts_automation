@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:213096",
-      "source_url": "https://pixabay.com/videos/search/amsterdam%20canal%20houses/",
-      "sha256": "cb9e1e1c8e5fa943d960dcdb5fbe73b4c5fdf5761b49fb39274d956e19e9d0ea",
-      "selected_at": "2026-12-03T04:56:15.911060+00:00",
-      "generation_id": "7d91306d-bd32-4989-b55f-4c0df70e25a3"
-    },
-    {
-      "key": "pixabay:148397",
-      "source_url": "https://pixabay.com/videos/search/history%20virus/",
-      "sha256": "5b8da0479f56699bb5aa3d79630dc0c2293e0bdacdae59096579741ee3ad4867",
-      "selected_at": "2026-12-03T04:57:08.850706+00:00",
-      "generation_id": "7d91306d-bd32-4989-b55f-4c0df70e25a3"
-    },
-    {
-      "key": "pixabay:144043",
-      "source_url": "https://pixabay.com/videos/search/history%20first/",
-      "sha256": "98a1cf0030631c1395e2ca0a603307aad86f90b5bf151d97abd5477e7441a40b",
-      "selected_at": "2026-12-03T04:58:02.211454+00:00",
-      "generation_id": "7d91306d-bd32-4989-b55f-4c0df70e25a3"
-    },
-    {
-      "key": "pixabay:114984",
-      "source_url": "https://pixabay.com/videos/search/history%20amsterdam/",
-      "sha256": "9e1ff02bbabac0bd4e1fb2cb567a3b9e914e89d4dc22fbdfa9e400c94d0e7a5f",
-      "selected_at": "2026-12-03T04:58:38.149627+00:00",
-      "generation_id": "7d91306d-bd32-4989-b55f-4c0df70e25a3"
-    },
-    {
       "key": "wikimedia:151568999",
       "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_16_Lands_in_the_Lunar_Highlands_(SVS4989_-_apollo16_youtubehd).webm",
       "sha256": "8bc501b19ecc4998eb851626168a1d17b4e47618ade2b9c6f1a0e14e165d7f90",
@@ -1400,6 +1372,34 @@
       "sha256": "0ab3455fbc006c52d462f83597841f4594944e1b105b8a49330dcf6a49f443be",
       "selected_at": "2026-12-14T22:29:54.298482+00:00",
       "generation_id": "494f2ec9-223b-42a3-8f7f-ae5a11ba048a"
+    },
+    {
+      "key": "pixabay:167614",
+      "source_url": "https://pixabay.com/videos/search/ancient%20greek%20harbor/",
+      "sha256": "82ed5b8ade76dae03ba132009458738fa50e9dcbac80b3b6c9a9ece106adcc9d",
+      "selected_at": "2026-12-15T05:04:13.176481+00:00",
+      "generation_id": "4da3eaaa-0182-41f7-b9cb-6cd26d3d277a"
+    },
+    {
+      "key": "pixabay:207982",
+      "source_url": "https://pixabay.com/videos/search/history%20four/",
+      "sha256": "5ea79b2a7e7fc568729b1021a3a39e989a50089fc161ab96671aaad3aac5b901",
+      "selected_at": "2026-12-15T05:05:47.252950+00:00",
+      "generation_id": "4da3eaaa-0182-41f7-b9cb-6cd26d3d277a"
+    },
+    {
+      "key": "wikimedia:179476944",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Tower_at_Pena_Palace,_Sintra,_Portugal_(54876827882).jpg",
+      "sha256": "13c5d7ab80c0f6c44a155aad7dd2776ebf65a92fac97430fd5788f16d9ed0e3b",
+      "selected_at": "2026-12-15T05:10:30.908916+00:00",
+      "generation_id": "4da3eaaa-0182-41f7-b9cb-6cd26d3d277a"
+    },
+    {
+      "key": "pixabay:172455",
+      "source_url": "https://pixabay.com/videos/search/ancient%20columns%20ruins/",
+      "sha256": "1cac79bf0a16bc4f9429d240b039e3faaab81b3ffd2b400dc612c21b2957d8dd",
+      "selected_at": "2026-12-15T05:11:08.149587+00:00",
+      "generation_id": "4da3eaaa-0182-41f7-b9cb-6cd26d3d277a"
     }
   ]
 }
