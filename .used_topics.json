@@ -51,7 +51,8 @@
     "Uzaylılara Gönderilen Altın Mektup: Voyager Plağı! #Shorts",
     "Örümcek İpeği Çelikten Daha Güçlüdür! #Shorts",
     "Çölün Ortasında 2 Bin Yıllık Kaya Şehri: Petra! #Shorts",
-    "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts"
+    "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts",
+    "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts"
   ],
   "used_records": [
     {
@@ -2409,9 +2410,7 @@
         "yolund"
       ],
       "created_at": "2026-12-16T12:56:16.283131+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts",
       "topic": "Bilim",
@@ -2477,9 +2476,8 @@
         "yumrug",
         "yumruk"
       ],
-      "created_at": "2026-12-16T15:23:04.370226+00:00",
-      "reservation_id": "d6453f08-d0d5-49fc-a55c-7bcd55e3f03a",
-      "run_id": "49831070157:1"
+      "created_at": "2026-12-16T15:23:04.370226+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
