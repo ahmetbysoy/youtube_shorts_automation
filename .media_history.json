@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:64482052",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_equipment,_Chemical_Faculty,_Gdansk_University_of_Technology2.jpg",
-      "sha256": "1aecfa6c4e08e0860025d6ee0ede08459fd5ca41c565c9355aadb633d5d1c0a9",
-      "selected_at": "2026-12-04T18:31:59.933091+00:00",
-      "generation_id": "adde083a-e8e4-4702-b895-5b53987802d5"
-    },
-    {
-      "key": "pexels:12172471",
-      "source_url": "https://www.pexels.com/search/videos/speed%20of%20light%20beam%20cosmos/",
-      "sha256": "f03a16d65810a4fab4f481dc1a5116d9857296d8a191678f0b53236414987c1e",
-      "selected_at": "2026-12-04T18:32:56.099319+00:00",
-      "generation_id": "adde083a-e8e4-4702-b895-5b53987802d5"
-    },
-    {
-      "key": "pexels:12751030",
-      "source_url": "https://www.pexels.com/search/videos/photon%20travel%20space%20stars/",
-      "sha256": "e5acc1349c6c83edcaf3b4c9aea84f792c937ead950d41dc0ede52e806f01dc0",
-      "selected_at": "2026-12-04T18:33:48.061975+00:00",
-      "generation_id": "adde083a-e8e4-4702-b895-5b53987802d5"
-    },
-    {
-      "key": "pexels:5676145",
-      "source_url": "https://www.pexels.com/search/videos/einstein%20theory%20physics/",
-      "sha256": "014e7919f559ae07dc4f8743a8ba2d8949baae0676956a28b1edecc9365e85fe",
-      "selected_at": "2026-12-04T18:34:21.790828+00:00",
-      "generation_id": "adde083a-e8e4-4702-b895-5b53987802d5"
-    },
-    {
       "key": "wikimedia:179332129",
       "source_url": "https://commons.wikimedia.org/wiki/File:ARCSIX_Analyzes_Arctic_Sea_Ice_Loss_(153113).webm",
       "sha256": "868f0ad5a1fd62fb61f18e86842141880b0b0c717a43e48531654d2650be1a40",
@@ -1400,6 +1372,34 @@
       "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
       "selected_at": "2026-12-16T13:06:05.962152+00:00",
       "generation_id": "718aee94-4060-4601-a296-dc4ef348a817"
+    },
+    {
+      "key": "pixabay:155558",
+      "source_url": "https://pixabay.com/videos/search/mantis%20shrimp%20coral/",
+      "sha256": "e5114485d007b30fe1e307633d6fd937defff22c1404238a0645966135d9b64c",
+      "selected_at": "2026-12-16T15:24:38.179106+00:00",
+      "generation_id": "7d57b262-1580-4455-8345-05d27bade72d"
+    },
+    {
+      "key": "pixabay:2172",
+      "source_url": "https://pixabay.com/videos/search/science%20until/",
+      "sha256": "d59f71e232a496b9d197925286d789e2d79654800738b9a9a3adb1c9ef55d4b0",
+      "selected_at": "2026-12-16T15:26:18.261740+00:00",
+      "generation_id": "7d57b262-1580-4455-8345-05d27bade72d"
+    },
+    {
+      "key": "wikimedia:102063869",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_micro_photo_of_a_potato_plant_leaf.jpg",
+      "sha256": "795e9b43c182e4607523af3bf512022198e0512f6383ad69dea03a764b4fb6ff",
+      "selected_at": "2026-12-16T15:26:48.015983+00:00",
+      "generation_id": "7d57b262-1580-4455-8345-05d27bade72d"
+    },
+    {
+      "key": "pixabay:207042",
+      "source_url": "https://pixabay.com/videos/search/underwater%20ocean%20reef/",
+      "sha256": "b29e3d3e4a093b2366e4979a9d7debf14ccf513b5d5b1ff26476c146520e3eb6",
+      "selected_at": "2026-12-16T15:27:33.936844+00:00",
+      "generation_id": "7d57b262-1580-4455-8345-05d27bade72d"
     }
   ]
 }
