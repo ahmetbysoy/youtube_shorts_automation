@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pexels:7192583",
-      "source_url": "https://www.pexels.com/search/videos/kitalar%20tirnaklarimizin%20uzama%20hiziyla/",
-      "sha256": "811425366a0fd4b22dd6e82a493b4b1a7e3d403fbeeb9ebd5e03eb4e9cab36c9",
-      "selected_at": "2026-12-04T14:52:29.759472+00:00",
-      "generation_id": "c3f3f7c3-fd8f-410f-a456-ecd8d65274d4"
-    },
-    {
-      "key": "pexels:14569526",
-      "source_url": "https://www.pexels.com/search/videos/science%20europe/",
-      "sha256": "bf0ca94d63154256acd09a0fb4e7006c7daa3111a5c0f9fc6a09a0183ee1a203",
-      "selected_at": "2026-12-04T14:53:37.204681+00:00",
-      "generation_id": "c3f3f7c3-fd8f-410f-a456-ecd8d65274d4"
-    },
-    {
-      "key": "pexels:1439950",
-      "source_url": "https://www.pexels.com/search/videos/himalaya%20mountains%20peak/",
-      "sha256": "f29e6fd4db86bb44d22e540472f96545a4b133587cfa304774e839221a9cc539",
-      "selected_at": "2026-12-04T14:54:29.290614+00:00",
-      "generation_id": "c3f3f7c3-fd8f-410f-a456-ecd8d65274d4"
-    },
-    {
-      "key": "pixabay:350334",
-      "source_url": "https://pixabay.com/videos/search/kitalar%20tirnaklarimizin%20uzama%20hiziyla/",
-      "sha256": "aac8ec8cd32891acbacf97389bdabdaf010ae834805a7da82eade88ab9e26815",
-      "selected_at": "2026-12-04T14:57:54.169937+00:00",
-      "generation_id": "c3f3f7c3-fd8f-410f-a456-ecd8d65274d4"
-    },
-    {
       "key": "wikimedia:64482052",
       "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_equipment,_Chemical_Faculty,_Gdansk_University_of_Technology2.jpg",
       "sha256": "1aecfa6c4e08e0860025d6ee0ede08459fd5ca41c565c9355aadb633d5d1c0a9",
@@ -1400,6 +1372,34 @@
       "sha256": "3af018fb1bde77d32da673fce0581f74be42f19f3b87ee5ab539c989a44ecf08",
       "selected_at": "2026-12-16T07:07:03.354358+00:00",
       "generation_id": "3c3e206a-08fc-44b7-bc1d-5e9d33b21e58"
+    },
+    {
+      "key": "pixabay:103751",
+      "source_url": "https://pixabay.com/videos/search/science%20back/",
+      "sha256": "bede507130baba70534e13358f8167a9d9a53b48e3ac0a7f6d5b879341f44671",
+      "selected_at": "2026-12-16T12:57:44.140842+00:00",
+      "generation_id": "718aee94-4060-4601-a296-dc4ef348a817"
+    },
+    {
+      "key": "wikimedia:96296955",
+      "source_url": "https://commons.wikimedia.org/wiki/File:EPIC_Observations_of_Ice_in_Earth%27s_Atmosphere_YN4aSHc0n0w.webm",
+      "sha256": "7a3b77b2fdf858a866189044daf01907060230dfd2e593edc6a6a70e68269555",
+      "selected_at": "2026-12-16T12:58:34.268303+00:00",
+      "generation_id": "718aee94-4060-4601-a296-dc4ef348a817"
+    },
+    {
+      "key": "pexels:14569526",
+      "source_url": "https://www.pexels.com/search/videos/science%20far/",
+      "sha256": "8de2d23a00d240606443c11ea6177e8612c66fbaa19caed8a6bf1f62c4bf8afa",
+      "selected_at": "2026-12-16T12:59:45.639845+00:00",
+      "generation_id": "718aee94-4060-4601-a296-dc4ef348a817"
+    },
+    {
+      "key": "wikimedia:166203178",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Multiwavelength_Vertical_Video_(SVS14798_-_reel_crab_v4).webm",
+      "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
+      "selected_at": "2026-12-16T13:06:05.962152+00:00",
+      "generation_id": "718aee94-4060-4601-a296-dc4ef348a817"
     }
   ]
 }
