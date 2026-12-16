@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-12-04T09:05:51.053970+00:00",
-    "status": "error",
-    "channel_id": "1",
-    "stage": "upload"
-  },
-  {
     "timestamp": "2026-12-04T15:01:53.868165+00:00",
     "status": "error",
     "channel_id": "1",
@@ -303,6 +297,15 @@
     "video_id": "c-lIH0d51y0",
     "url": "https://youtube.com/shorts/c-lIH0d51y0",
     "title": "Örümcek İpeği Çelikten Daha Güçlüdür! #Shorts",
+    "visibility": "PUBLIC"
+  },
+  {
+    "timestamp": "2026-12-16T07:11:44.039939+00:00",
+    "status": "published",
+    "channel_id": "1",
+    "video_id": "SOE2ndTpP7c",
+    "url": "https://youtube.com/shorts/SOE2ndTpP7c",
+    "title": "Çölün Ortasında 2 Bin Yıllık Kaya Şehri: Petra! #Shorts",
     "visibility": "PUBLIC"
   }
 ]
