@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:165133700",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Close-up_observations_of_auroras_on_Jupiter_ESA508971.webm",
-      "sha256": "9f306ad5f87ee9a38ddc6b910ba5cefc94c9dfbfa97d27bfa236004f5ae314f9",
-      "selected_at": "2026-12-04T08:59:52.543564+00:00",
-      "generation_id": "87a91676-bca6-4c8b-8060-8f7e9e913386"
-    },
-    {
-      "key": "pixabay:113346",
-      "source_url": "https://pixabay.com/videos/search/cosmic%20dust%20particle%20microscope/",
-      "sha256": "683668761ddf38c0f55845198d3c865c0b5f2dd7eaed4d7307cc0071b8fd0269",
-      "selected_at": "2026-12-04T09:00:35.889125+00:00",
-      "generation_id": "87a91676-bca6-4c8b-8060-8f7e9e913386"
-    },
-    {
-      "key": "wikimedia:180545436",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_Science-_Visualizing_NASA%E2%80%99s_Next_Lunar_Flyby_(SVS14938_-_Apollo_Visibility_Map_VERT_Small).webm",
-      "sha256": "46b2b42d1a9ebf89cc0c7a82f48df4c8097803d68a8621e861a7abc6c1727c19",
-      "selected_at": "2026-12-04T09:01:39.033105+00:00",
-      "generation_id": "87a91676-bca6-4c8b-8060-8f7e9e913386"
-    },
-    {
-      "key": "wikimedia:105132412",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Ever_wonder_what_the_Earth%E2%80%99s_mantle_looks_like%3F_(51150649117).jpg",
-      "sha256": "3923d2dde140d37f9aa29a56e161c241a46a17bdd9e27b2d3f0c030f8fcb4ff0",
-      "selected_at": "2026-12-04T09:01:59.774098+00:00",
-      "generation_id": "87a91676-bca6-4c8b-8060-8f7e9e913386"
-    },
-    {
       "key": "pexels:7192583",
       "source_url": "https://www.pexels.com/search/videos/kitalar%20tirnaklarimizin%20uzama%20hiziyla/",
       "sha256": "811425366a0fd4b22dd6e82a493b4b1a7e3d403fbeeb9ebd5e03eb4e9cab36c9",
@@ -1400,6 +1372,34 @@
       "sha256": "c2d33abf21f87ab384462f9f4e0c2bb7040048a6bbef630b29049c85621bb356",
       "selected_at": "2026-12-16T01:47:12.391474+00:00",
       "generation_id": "b5bafcae-f4a6-4445-a059-9d06d9a3954c"
+    },
+    {
+      "key": "pexels:12511425",
+      "source_url": "https://www.pexels.com/search/videos/middle%20east%20caravan/",
+      "sha256": "6d758c22b4d82694e4ffa6bffc003bf011e78148bd4d8556b3a23f757d19e12b",
+      "selected_at": "2026-12-16T07:03:59.991091+00:00",
+      "generation_id": "3c3e206a-08fc-44b7-bc1d-5e9d33b21e58"
+    },
+    {
+      "key": "pexels:4259460",
+      "source_url": "https://www.pexels.com/search/videos/petra%20jordan%20canyon/",
+      "sha256": "c09807aa7bf02e6c432e142c2deee4fb20978c586207f5c873492f6a9304b3fc",
+      "selected_at": "2026-12-16T07:05:06.758706+00:00",
+      "generation_id": "3c3e206a-08fc-44b7-bc1d-5e9d33b21e58"
+    },
+    {
+      "key": "pexels:1741279",
+      "source_url": "https://www.pexels.com/search/videos/history%20year/",
+      "sha256": "c0599bde4abdf66194a03060457d8cc343df57d84e88febca26a65211132243f",
+      "selected_at": "2026-12-16T07:06:14.556362+00:00",
+      "generation_id": "3c3e206a-08fc-44b7-bc1d-5e9d33b21e58"
+    },
+    {
+      "key": "pexels:19288799",
+      "source_url": "https://www.pexels.com/search/videos/history%20thirty/",
+      "sha256": "3af018fb1bde77d32da673fce0581f74be42f19f3b87ee5ab539c989a44ecf08",
+      "selected_at": "2026-12-16T07:07:03.354358+00:00",
+      "generation_id": "3c3e206a-08fc-44b7-bc1d-5e9d33b21e58"
     }
   ]
 }
