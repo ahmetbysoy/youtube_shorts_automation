@@ -52,7 +52,8 @@
     "Örümcek İpeği Çelikten Daha Güçlüdür! #Shorts",
     "Çölün Ortasında 2 Bin Yıllık Kaya Şehri: Petra! #Shorts",
     "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts",
-    "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts"
+    "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts",
+    "Uluslararası Uzay İstasyonu Günde 16 Kez Gün Doğumu Görür! #Shorts"
   ],
   "used_records": [
     {
@@ -2477,9 +2478,7 @@
         "yumruk"
       ],
       "created_at": "2026-12-16T15:23:04.370226+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "Uluslararası Uzay İstasyonu Günde 16 Kez Gün Doğumu Görür! #Shorts",
       "topic": "Bilim",
@@ -2541,9 +2540,8 @@
         "yasayan",
         "yer"
       ],
-      "created_at": "2026-12-16T18:05:34.226164+00:00",
-      "reservation_id": "70e8de30-cac6-43ef-8d35-6266394e9a15",
-      "run_id": "49866643707:1"
+      "created_at": "2026-12-16T18:05:34.226164+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
