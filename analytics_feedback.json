@@ -1,15 +1,15 @@
 {
-  "scraped_at": "2026-11-24T16:56:00.734Z",
+  "scraped_at": "2026-12-16T01:53:04.473Z",
   "channel_id": "UCBZVbwc7s7TeUCcOaN58oHQ",
   "videos_analyzed": 15,
   "duplicates_removed": 0,
   "status": "ok",
   "winning_topic": "Tarih",
   "boost_active": false,
-  "boost_reason": "insufficient_sample(top=3,second=9)",
-  "outperformance_ratio": 1.18,
+  "boost_reason": "insufficient_sample(top=2,second=3)",
+  "outperformance_ratio": 1.19,
   "discarded_topics": [],
-  "optimization_directive": "En yüksek skor 'Tarih' görünse de örneklem küçük (n=3); agresif kategori kayması YAPILMIYOR, dengeli dağılım korunuyor.",
+  "optimization_directive": "En yüksek skor 'Tarih' görünse de örneklem küçük (n=2); agresif kategori kayması YAPILMIYOR, dengeli dağılım korunuyor.",
   "data_quality": {
     "avg_view_duration_available_count": 0,
     "avg_view_duration_total": 15,
@@ -19,30 +19,30 @@
   "topic_scores": [
     {
       "niche": "Tarih",
-      "video_count": 3,
-      "avg_views": 1108.67,
+      "video_count": 2,
+      "avg_views": 1096,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 1108.67,
+      "avg_score": 1096,
       "statistically_reliable": false
-    },
-    {
-      "niche": "Bilim",
-      "video_count": 9,
-      "avg_views": 937.44,
-      "avg_view_duration_sec": null,
-      "avg_view_duration_sample_size": 0,
-      "avg_score": 937.44,
-      "statistically_reliable": true
     },
     {
       "niche": "Uzay",
       "video_count": 3,
-      "avg_views": 916.33,
+      "avg_views": 917.67,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 916.33,
+      "avg_score": 917.67,
       "statistically_reliable": false
+    },
+    {
+      "niche": "Bilim",
+      "video_count": 10,
+      "avg_views": 872.5,
+      "avg_view_duration_sec": null,
+      "avg_view_duration_sample_size": 0,
+      "avg_score": 872.5,
+      "statistically_reliable": true
     }
   ],
   "recent_videos": [
@@ -50,10 +50,10 @@
       "videoId": "6zwOEVEjOeo",
       "title": "2 Bin Yıllık Antik Bilgisayar: Antikythera Düzeneği! #Shorts",
       "niche": "Tarih",
-      "views": 1210,
+      "views": 1211,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1210
+      "compositeScore": 1211
     },
     {
       "videoId": "Ji6u0gBcg1E",
@@ -65,31 +65,13 @@
       "compositeScore": 1136
     },
     {
-      "videoId": "IyiItvCRj30",
-      "title": "Avustralya Ordusunun Emularına Karşı Başarısız Operasyonu! #Shorts",
-      "niche": "Tarih",
-      "views": 1135,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 1135
-    },
-    {
       "videoId": "zDYtDQ0gt_Q",
       "title": "İnsan Vücudunda Bakteri Hücreden Fazladır! #Shorts",
       "niche": "Bilim",
-      "views": 1099,
+      "views": 1100,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1099
-    },
-    {
-      "videoId": "SXZd8a12n-Y",
-      "title": "Tesla'ya Söz Verilen Parayı Edison Vermedi! #Shorts",
-      "niche": "Bilim",
-      "views": 1080,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 1080
+      "compositeScore": 1100
     },
     {
       "videoId": "JxGi0kasJ4o",
@@ -131,10 +113,10 @@
       "videoId": "LIsIn3mAsmQ",
       "title": "Göz Renginiz Gerçekte Yalnızca Kahverengi Pigmentten Oluşuyor! #Shorts",
       "niche": "Bilim",
-      "views": 976,
+      "views": 973,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 976
+      "compositeScore": 973
     },
     {
       "videoId": "NKBqoA_o34I",
@@ -149,37 +131,55 @@
       "videoId": "Xy1QzBs_fF0",
       "title": "Elmas Yağmurları Yağan Gezegenler: Neptün ve Uranüs! #Shorts",
       "niche": "Uzay",
-      "views": 899,
+      "views": 902,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 899
+      "compositeScore": 902
+    },
+    {
+      "videoId": "ROFQim1XCEQ",
+      "title": "Mavi Balinanın Kalbi Küçük Bir Otomobil Boyutundadır! #Shorts",
+      "niche": "Bilim",
+      "views": 781,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 781
     },
     {
       "videoId": "WsPqj2rgqx0",
       "title": "Dünya'nın İç Çekirdeği Güneş Yüzeyi Kadar Sıcak! #Shorts",
       "niche": "Uzay",
-      "views": 714,
+      "views": 715,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 714
+      "compositeScore": 715
     },
     {
       "videoId": "1RPILZ4--5Q",
       "title": "Fransız İhtilali Ekmek Kıtlığıyla Başladı! #Shorts",
       "niche": "Bilim",
-      "views": 632,
+      "views": 634,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 632
+      "compositeScore": 634
     },
     {
       "videoId": "R2qiXpjYllI",
       "title": "En Az Bilen En Çok Bildiğini Zanneder: Dunning-Kruger! #Shorts",
       "niche": "Bilim",
-      "views": 609,
+      "views": 611,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 609
+      "compositeScore": 611
+    },
+    {
+      "videoId": "Cp3HO7YvGVE",
+      "title": "İnsan Beyninin Kapasitesi 2.5 Milyon Gigabayt! #Shorts",
+      "niche": "Bilim",
+      "views": 585,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 585
     }
   ]
 }
