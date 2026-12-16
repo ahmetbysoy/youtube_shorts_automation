@@ -1,15 +1,15 @@
 {
-  "scraped_at": "2026-12-16T01:53:04.473Z",
+  "scraped_at": "2026-12-16T16:39:57.712Z",
   "channel_id": "UCBZVbwc7s7TeUCcOaN58oHQ",
   "videos_analyzed": 15,
   "duplicates_removed": 0,
   "status": "ok",
   "winning_topic": "Tarih",
   "boost_active": false,
-  "boost_reason": "insufficient_sample(top=2,second=3)",
-  "outperformance_ratio": 1.19,
+  "boost_reason": "insufficient_sample(top=1,second=10)",
+  "outperformance_ratio": 1.08,
   "discarded_topics": [],
-  "optimization_directive": "En yüksek skor 'Tarih' görünse de örneklem küçük (n=2); agresif kategori kayması YAPILMIYOR, dengeli dağılım korunuyor.",
+  "optimization_directive": "En yüksek skor 'Tarih' görünse de örneklem küçük (n=1); agresif kategori kayması YAPILMIYOR, dengeli dağılım korunuyor.",
   "data_quality": {
     "avg_view_duration_available_count": 0,
     "avg_view_duration_total": 15,
@@ -19,42 +19,33 @@
   "topic_scores": [
     {
       "niche": "Tarih",
-      "video_count": 2,
-      "avg_views": 1096,
+      "video_count": 1,
+      "avg_views": 981,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 1096,
-      "statistically_reliable": false
-    },
-    {
-      "niche": "Uzay",
-      "video_count": 3,
-      "avg_views": 917.67,
-      "avg_view_duration_sec": null,
-      "avg_view_duration_sample_size": 0,
-      "avg_score": 917.67,
+      "avg_score": 981,
       "statistically_reliable": false
     },
     {
       "niche": "Bilim",
       "video_count": 10,
-      "avg_views": 872.5,
+      "avg_views": 905,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 872.5,
+      "avg_score": 905,
+      "statistically_reliable": true
+    },
+    {
+      "niche": "Uzay",
+      "video_count": 4,
+      "avg_views": 860.5,
+      "avg_view_duration_sec": null,
+      "avg_view_duration_sample_size": 0,
+      "avg_score": 860.5,
       "statistically_reliable": true
     }
   ],
   "recent_videos": [
-    {
-      "videoId": "6zwOEVEjOeo",
-      "title": "2 Bin Yıllık Antik Bilgisayar: Antikythera Düzeneği! #Shorts",
-      "niche": "Tarih",
-      "views": 1211,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 1211
-    },
     {
       "videoId": "Ji6u0gBcg1E",
       "title": "Güneş Her Saniye 4 Milyon Ton Kütlesini Işığa Dönüştürür! #Shorts",
@@ -63,6 +54,15 @@
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
       "compositeScore": 1136
+    },
+    {
+      "videoId": "c-lIH0d51y0",
+      "title": "Örümcek İpeği Çelikten Daha Güçlüdür! #Shorts",
+      "niche": "Bilim",
+      "views": 1114,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 1114
     },
     {
       "videoId": "zDYtDQ0gt_Q",
@@ -90,15 +90,6 @@
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
       "compositeScore": 1017
-    },
-    {
-      "videoId": "hJfgLHaF534",
-      "title": "Yunuslar Uyurken Beyninin Yarısı Uyanık Kalır! #Shorts",
-      "niche": "Bilim",
-      "views": 1008,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 1008
     },
     {
       "videoId": "4Dvf_l9Q6n8",
@@ -137,6 +128,15 @@
       "compositeScore": 902
     },
     {
+      "videoId": "SOE2ndTpP7c",
+      "title": "Çölün Ortasında 2 Bin Yıllık Kaya Şehri: Petra! #Shorts",
+      "niche": "Bilim",
+      "views": 853,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 853
+    },
+    {
       "videoId": "ROFQim1XCEQ",
       "title": "Mavi Balinanın Kalbi Küçük Bir Otomobil Boyutundadır! #Shorts",
       "niche": "Bilim",
@@ -155,13 +155,13 @@
       "compositeScore": 715
     },
     {
-      "videoId": "1RPILZ4--5Q",
-      "title": "Fransız İhtilali Ekmek Kıtlığıyla Başladı! #Shorts",
-      "niche": "Bilim",
-      "views": 634,
+      "videoId": "EaCRDx7skVg",
+      "title": "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts",
+      "niche": "Uzay",
+      "views": 689,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 634
+      "compositeScore": 689
     },
     {
       "videoId": "R2qiXpjYllI",
