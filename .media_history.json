@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:179476944",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Tower_at_Pena_Palace,_Sintra,_Portugal_(54876827882).jpg",
-      "sha256": "13c5d7ab80c0f6c44a155aad7dd2776ebf65a92fac97430fd5788f16d9ed0e3b",
-      "selected_at": "2026-12-05T01:24:47.100384+00:00",
-      "generation_id": "a9d8f9b7-9c0d-4fbd-9365-968fcc213773"
-    },
-    {
-      "key": "wikimedia:122457574",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Five_Things_to_Know_Before_Flying_the_Stars_and_Stripes_This_Fourth_of_July.webm",
-      "sha256": "1f9485ad79767e2b134f7a38754bc3c1af50c1e0964e60a581472254c8462eeb",
-      "selected_at": "2026-12-05T01:25:21.213321+00:00",
-      "generation_id": "a9d8f9b7-9c0d-4fbd-9365-968fcc213773"
-    },
-    {
-      "key": "wikimedia:66085349",
-      "source_url": "https://commons.wikimedia.org/wiki/File:148_of_%27A_History_of_the_United_States_for_schools_..._With_topical_analysis,_suggestive_questions_..._by_F._A._Hill._(With_maps.)%27_(11228979266).jpg",
-      "sha256": "693e88c466e20dfc514bae96983d94cf8b4d7015c2f3943484161a3646a7d849",
-      "selected_at": "2026-12-05T01:25:35.844181+00:00",
-      "generation_id": "a9d8f9b7-9c0d-4fbd-9365-968fcc213773"
-    },
-    {
-      "key": "pixabay:128273",
-      "source_url": "https://pixabay.com/videos/search/ancient%20library%20scrolls%20egypt/",
-      "sha256": "1b0658a9dd4eea6d6c364bcdc84b745fc75c649eaf5f48b02f3c40902e9894b6",
-      "selected_at": "2026-12-05T01:26:04.513080+00:00",
-      "generation_id": "a9d8f9b7-9c0d-4fbd-9365-968fcc213773"
-    },
-    {
       "key": "wikimedia:44226724",
       "source_url": "https://commons.wikimedia.org/wiki/File:Christopher_Columbus_in_poetry,_history_and_art_(1917)_(14754316756).jpg",
       "sha256": "ef8398865069a1da8bc4dbc8ceea6e013ed562bf6c1f49fdaba7245ddabd272c",
@@ -1400,6 +1372,34 @@
       "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
       "selected_at": "2026-12-16T18:16:03.623233+00:00",
       "generation_id": "403c9cf6-b1ce-46bf-b09f-9514bed5b73e"
+    },
+    {
+      "key": "pixabay:128409",
+      "source_url": "https://pixabay.com/videos/search/ottoman%20palace%20istanbul/",
+      "sha256": "45fd556d30f83254b91d0152ab5bee1b09063d190f2d42fd2c189a5240e520d0",
+      "selected_at": "2026-12-16T22:00:47.824880+00:00",
+      "generation_id": "6dab26f2-c52a-4c94-b025-23150612cc41"
+    },
+    {
+      "key": "pixabay:205194",
+      "source_url": "https://pixabay.com/videos/search/topkapi%20palace%20turkey/",
+      "sha256": "0c6dfe9069ea41216d1ee3cbebae2c8ba29d24545de8ef305221040004c0d11b",
+      "selected_at": "2026-12-16T22:01:44.730715+00:00",
+      "generation_id": "6dab26f2-c52a-4c94-b025-23150612cc41"
+    },
+    {
+      "key": "pixabay:169049",
+      "source_url": "https://pixabay.com/videos/search/history%20even/",
+      "sha256": "39c0af1687e7338acbdabc5ae90ed0df332329fff65c9cfaebe14f35ba64bfd4",
+      "selected_at": "2026-12-16T22:03:08.254666+00:00",
+      "generation_id": "6dab26f2-c52a-4c94-b025-23150612cc41"
+    },
+    {
+      "key": "pixabay:158690",
+      "source_url": "https://pixabay.com/videos/search/ottoman%20empire%20history/",
+      "sha256": "4e850609f95e8acc987941988dfa6c334d1f87b5c628697e3b5291e0451e6e1b",
+      "selected_at": "2026-12-16T22:03:49.270627+00:00",
+      "generation_id": "6dab26f2-c52a-4c94-b025-23150612cc41"
     }
   ]
 }
