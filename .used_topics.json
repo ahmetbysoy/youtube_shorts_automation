@@ -50,7 +50,8 @@
     "Çin Seddi Uzaydan Görünmez, Bu Bir Efsane! #Shorts",
     "Uzaylılara Gönderilen Altın Mektup: Voyager Plağı! #Shorts",
     "Örümcek İpeği Çelikten Daha Güçlüdür! #Shorts",
-    "Çölün Ortasında 2 Bin Yıllık Kaya Şehri: Petra! #Shorts"
+    "Çölün Ortasında 2 Bin Yıllık Kaya Şehri: Petra! #Shorts",
+    "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts"
   ],
   "used_records": [
     {
@@ -2345,9 +2346,7 @@
         "yuzyild"
       ],
       "created_at": "2026-12-16T07:02:44.085875+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts",
       "topic": "Bilim",
@@ -2409,9 +2408,8 @@
         "yildiz",
         "yolund"
       ],
-      "created_at": "2026-12-16T12:56:16.283131+00:00",
-      "reservation_id": "eb8c3e8e-68b0-4f87-9b34-769d1482bb13",
-      "run_id": "49801035382:1"
+      "created_at": "2026-12-16T12:56:16.283131+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
