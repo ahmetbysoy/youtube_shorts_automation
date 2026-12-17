@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pexels:7492693",
-      "source_url": "https://www.pexels.com/search/videos/history%20egypt/",
-      "sha256": "6ffc92dc3ebf922e05fa3c17e6b15784c0e5b580f5076e0eefac3d9399b13e81",
-      "selected_at": "2026-12-06T01:17:17.442075+00:00",
-      "generation_id": "a3c42b53-8203-4a49-8f00-b5516d89a71a"
-    },
-    {
-      "key": "pexels:10480415",
-      "source_url": "https://www.pexels.com/search/videos/history%20came/",
-      "sha256": "3bcaac3581124e4910a89cfd249756382e943909f662838d6ca57b5d0c8edb20",
-      "selected_at": "2026-12-06T01:18:51.181078+00:00",
-      "generation_id": "a3c42b53-8203-4a49-8f00-b5516d89a71a"
-    },
-    {
-      "key": "wikimedia:82777343",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Burning_of_Aquascogoc_1585.jpg",
-      "sha256": "403361d879b90e40dcf6ac19db99c7608aeb799fce562d1a053f53878bbd5fbf",
-      "selected_at": "2026-12-06T01:19:48.237818+00:00",
-      "generation_id": "a3c42b53-8203-4a49-8f00-b5516d89a71a"
-    },
-    {
-      "key": "pixabay:128273",
-      "source_url": "https://pixabay.com/videos/search/ancient%20library%20scrolls%20egypt/",
-      "sha256": "1b0658a9dd4eea6d6c364bcdc84b745fc75c649eaf5f48b02f3c40902e9894b6",
-      "selected_at": "2026-12-06T01:21:15.701308+00:00",
-      "generation_id": "a3c42b53-8203-4a49-8f00-b5516d89a71a"
-    },
-    {
       "key": "pixabay:309430",
       "source_url": "https://pixabay.com/videos/search/history%20egypt/",
       "sha256": "4d2cadebde2c22a1f49ee760c176dd736cdb7b236887da4dd38c454bc894838f",
@@ -1400,6 +1372,34 @@
       "sha256": "c71a2e2aeab0cb405884d2bf830e31e97ddad45c32b45f213ce43bc764d372fd",
       "selected_at": "2026-12-17T13:01:31.401069+00:00",
       "generation_id": "14bce9cc-2fb6-4f9b-a814-d5aee5f6220b"
+    },
+    {
+      "key": "wikimedia:110597230",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Official_correspondence_of_the_Strategus_of_Panopolis_concerning_the_preparations_for_the_forthcoming_visit_of_Diocletian_(CBL_PapPan_I.12).jpg",
+      "sha256": "20ec33b43ab3eeae4aa6824a358d03fcb8c6a3f260d83e52ab1711969c698688",
+      "selected_at": "2026-12-17T17:00:09.645804+00:00",
+      "generation_id": "1030ef88-451d-4ce7-a4c4-c9e230c90592"
+    },
+    {
+      "key": "pixabay:118545",
+      "source_url": "https://pixabay.com/videos/search/history%20after/",
+      "sha256": "f22b296be7161b57ad41241a05e8c0e1373079f7453548ca2d10cb417b074e82",
+      "selected_at": "2026-12-17T17:01:04.348544+00:00",
+      "generation_id": "1030ef88-451d-4ce7-a4c4-c9e230c90592"
+    },
+    {
+      "key": "wikimedia:66085349",
+      "source_url": "https://commons.wikimedia.org/wiki/File:148_of_%27A_History_of_the_United_States_for_schools_..._With_topical_analysis,_suggestive_questions_..._by_F._A._Hill._(With_maps.)%27_(11228979266).jpg",
+      "sha256": "693e88c466e20dfc514bae96983d94cf8b4d7015c2f3943484161a3646a7d849",
+      "selected_at": "2026-12-17T17:02:08.766569+00:00",
+      "generation_id": "1030ef88-451d-4ce7-a4c4-c9e230c90592"
+    },
+    {
+      "key": "pixabay:128271",
+      "source_url": "https://pixabay.com/videos/search/ancient%20library%20scrolls%20egypt/",
+      "sha256": "74e00418801f8f958e9d04b641ac2ed52b282a840d2aa1710c1f49ea73365703",
+      "selected_at": "2026-12-17T17:02:46.106766+00:00",
+      "generation_id": "1030ef88-451d-4ce7-a4c4-c9e230c90592"
     }
   ]
 }
