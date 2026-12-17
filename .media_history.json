@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pexels:10186779",
-      "source_url": "https://www.pexels.com/search/videos/science%20electricity/",
-      "sha256": "bf73f1716fb3025849107d143a7d507615cbe6da9b6f22f8adc419b1c0c1e2c0",
-      "selected_at": "2026-12-06T18:14:41.420945+00:00",
-      "generation_id": "5d86ed2d-7cae-4a5f-be58-f711cf0f68b8"
-    },
-    {
-      "key": "pexels:10186880",
-      "source_url": "https://www.pexels.com/search/videos/science%20flower/",
-      "sha256": "ddf059f27b1f52d4bd1c97df78c42721eaab38fb650827e34e91147cf9fe33d5",
-      "selected_at": "2026-12-06T18:16:07.350362+00:00",
-      "generation_id": "5d86ed2d-7cae-4a5f-be58-f711cf0f68b8"
-    },
-    {
-      "key": "wikimedia:184596303",
-      "source_url": "https://commons.wikimedia.org/wiki/File:20250627-USDA-OC-CDP-1006_(54624184095).jpg",
-      "sha256": "ebee2ffc444c9f9d2c63df84166d57d6c2f8146465b9186329f2fe2c00876ed7",
-      "selected_at": "2026-12-06T18:16:56.293418+00:00",
-      "generation_id": "5d86ed2d-7cae-4a5f-be58-f711cf0f68b8"
-    },
-    {
-      "key": "pixabay:2",
-      "source_url": "https://pixabay.com/videos/search/science%20flower/",
-      "sha256": "1a9ad148f4ff35035d61723fecdef055ddd820767c30e4ae4ad5b44882d86884",
-      "selected_at": "2026-12-06T18:17:49.331218+00:00",
-      "generation_id": "5d86ed2d-7cae-4a5f-be58-f711cf0f68b8"
-    },
-    {
       "key": "pexels:12511425",
       "source_url": "https://www.pexels.com/search/videos/middle%20east%20caravan/",
       "sha256": "6d758c22b4d82694e4ffa6bffc003bf011e78148bd4d8556b3a23f757d19e12b",
@@ -1400,6 +1372,34 @@
       "sha256": "9efa5caf54f071d80e6e8cc3c100a2d5eeee6b0d313406450b191aed51380782",
       "selected_at": "2026-12-17T21:36:52.933835+00:00",
       "generation_id": "60cb593b-2ce4-4c16-a0bb-952dcf082422"
+    },
+    {
+      "key": "pixabay:126334",
+      "source_url": "https://pixabay.com/videos/search/kitalar%20tirnaklarimizin%20uzama%20hiziyla/",
+      "sha256": "eb905923a500696e29c742a98f8c6cb6ea8015a2145aa2a8c60e242efe4d41ce",
+      "selected_at": "2026-12-17T23:44:26.933091+00:00",
+      "generation_id": "194c74aa-237a-4bba-8368-91a1e4c8915d"
+    },
+    {
+      "key": "wikimedia:199774167",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Legacy_of_Discovery,_Built_for_the_Future_(A_History_of_NASA_Science_Video_MAIN).webm",
+      "sha256": "8f19bc7210a263850975f7fff789dd84d37d914581823f08d1eed4a17137a8a1",
+      "selected_at": "2026-12-17T23:45:04.536574+00:00",
+      "generation_id": "194c74aa-237a-4bba-8368-91a1e4c8915d"
+    },
+    {
+      "key": "pixabay:153821",
+      "source_url": "https://pixabay.com/videos/search/himalaya%20mountains%20peak/",
+      "sha256": "7c6940dc2001c43ca9468c8f7da86e9bf71341334aae2878fbb0c499c10080c9",
+      "selected_at": "2026-12-17T23:45:38.056442+00:00",
+      "generation_id": "194c74aa-237a-4bba-8368-91a1e4c8915d"
+    },
+    {
+      "key": "wikimedia:143754820",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bahamas_(MODIS_2022-01-03).jpg",
+      "sha256": "699eb4e9c3b5cd4b0a3500dfe559e2997172d44cc7b1fc6c8184d8133864ade4",
+      "selected_at": "2026-12-17T23:48:23.032477+00:00",
+      "generation_id": "194c74aa-237a-4bba-8368-91a1e4c8915d"
     }
   ]
 }
