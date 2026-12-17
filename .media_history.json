@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pexels:10156813",
-      "source_url": "https://www.pexels.com/search/videos/ancient%20harbor%20ruins/",
-      "sha256": "f50dcbf53b381743d522ea031bb1e5660f4f4f2ffdfb7a72dcc0b6fdf8c59250",
-      "selected_at": "2026-12-06T12:10:21.559255+00:00",
-      "generation_id": "6c9207a8-2ee3-4e8e-b6ae-5d20b812ac9f"
-    },
-    {
-      "key": "wikimedia:145562084",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome),_Dome_interior.jpg",
-      "sha256": "5a515e4846edff28b44ad376176edc2a914f79ef98780eab5290bdb9f7f837e3",
-      "selected_at": "2026-12-06T12:12:39.630019+00:00",
-      "generation_id": "6c9207a8-2ee3-4e8e-b6ae-5d20b812ac9f"
-    },
-    {
-      "key": "pexels:16469966",
-      "source_url": "https://www.pexels.com/search/videos/mediterranean%20sea%20waves/",
-      "sha256": "b8d5a7d9e4150c133841f419dab94e52b92e6f3fa43a35810199fb6ec1fa7c5c",
-      "selected_at": "2026-12-06T12:14:16.807412+00:00",
-      "generation_id": "6c9207a8-2ee3-4e8e-b6ae-5d20b812ac9f"
-    },
-    {
-      "key": "wikimedia:147124946",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Evolution_of_United_States_standard_time_zone_boundaries.webm",
-      "sha256": "287295efcaddad9d7512063d32058ae49ee161470b90bec55929ce1d4fc09b10",
-      "selected_at": "2026-12-06T12:15:59.395492+00:00",
-      "generation_id": "6c9207a8-2ee3-4e8e-b6ae-5d20b812ac9f"
-    },
-    {
       "key": "pexels:10186779",
       "source_url": "https://www.pexels.com/search/videos/science%20electricity/",
       "sha256": "bf73f1716fb3025849107d143a7d507615cbe6da9b6f22f8adc419b1c0c1e2c0",
@@ -1400,6 +1372,34 @@
       "sha256": "643476585dc70081d3f832603bd2dbf15c5acca026acf32187d0f9d50cd32a93",
       "selected_at": "2026-12-17T19:09:05.993551+00:00",
       "generation_id": "ab00d39a-2eb5-414f-8186-0db244c38452"
+    },
+    {
+      "key": "pixabay:15138",
+      "source_url": "https://pixabay.com/videos/search/history%20south/",
+      "sha256": "f7667aff8eec8dc735c4f10ee64d2a92277fb5f1b4d24fdaf1ad516b92376291",
+      "selected_at": "2026-12-17T21:34:10.793040+00:00",
+      "generation_id": "60cb593b-2ce4-4c16-a0bb-952dcf082422"
+    },
+    {
+      "key": "pixabay:208304",
+      "source_url": "https://pixabay.com/videos/search/history%20colorful/",
+      "sha256": "c01494a90beb0584489e8a3c27c928e62bd7b7c546a754236240d5d789bc4ba7",
+      "selected_at": "2026-12-17T21:35:05.852712+00:00",
+      "generation_id": "60cb593b-2ce4-4c16-a0bb-952dcf082422"
+    },
+    {
+      "key": "pixabay:138440",
+      "source_url": "https://pixabay.com/videos/search/history%20population/",
+      "sha256": "0558e2443dcf5d2d104e1099f1242d9982941f6fa93eeeac81fdc6e94af5d9cd",
+      "selected_at": "2026-12-17T21:35:55.169303+00:00",
+      "generation_id": "60cb593b-2ce4-4c16-a0bb-952dcf082422"
+    },
+    {
+      "key": "pixabay:135326",
+      "source_url": "https://pixabay.com/videos/search/mountain%20stone%20trail/",
+      "sha256": "9efa5caf54f071d80e6e8cc3c100a2d5eeee6b0d313406450b191aed51380782",
+      "selected_at": "2026-12-17T21:36:52.933835+00:00",
+      "generation_id": "60cb593b-2ce4-4c16-a0bb-952dcf082422"
     }
   ]
 }
