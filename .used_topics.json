@@ -59,7 +59,8 @@
     "Ağaçlar Yer Altındaki Mantar Ağıyla Birbirine Haber Gönderir! #Shorts",
     "Sıfırın Altında 271 Derecede Kavanozdan Tırmanıp Kaçan Sıvı Helyum! #Shorts",
     "Dünyanın En Derin Noktasında Plastik Torba Bulundu! #Shorts",
-    "İskenderiye Kütüphanesi Tek Bir Gecede Yanmadı! #Shorts"
+    "İskenderiye Kütüphanesi Tek Bir Gecede Yanmadı! #Shorts",
+    "Uzayda Ağlarsanız Gözyaşlarınız Düşmez! #Shorts"
   ],
   "used_records": [
     {
@@ -2947,9 +2948,7 @@
         "yuzyild"
       ],
       "created_at": "2026-12-17T16:56:53.400561+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "Uzayda Ağlarsanız Gözyaşlarınız Düşmez! #Shorts",
       "topic": "Bilim",
@@ -3018,9 +3017,8 @@
         "yeterinc",
         "yuzunuz"
       ],
-      "created_at": "2026-12-17T19:01:32.839544+00:00",
-      "reservation_id": "990b0eef-81a3-4644-8b0b-410e76687be0",
-      "run_id": "50132387717:1"
+      "created_at": "2026-12-17T19:01:32.839544+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
