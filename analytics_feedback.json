@@ -1,15 +1,15 @@
 {
-  "scraped_at": "2026-12-16T16:39:57.712Z",
+  "scraped_at": "2026-12-17T12:18:31.510Z",
   "channel_id": "UCBZVbwc7s7TeUCcOaN58oHQ",
   "videos_analyzed": 15,
   "duplicates_removed": 0,
   "status": "ok",
-  "winning_topic": "Tarih",
+  "winning_topic": "Uzay",
   "boost_active": false,
-  "boost_reason": "insufficient_sample(top=1,second=10)",
-  "outperformance_ratio": 1.08,
+  "boost_reason": "no_clear_lead",
+  "outperformance_ratio": 1.05,
   "discarded_topics": [],
-  "optimization_directive": "En yüksek skor 'Tarih' görünse de örneklem küçük (n=1); agresif kategori kayması YAPILMIYOR, dengeli dağılım korunuyor.",
+  "optimization_directive": "Kategoriler arası performans farkı 5% (eşik %30); boost YAPILMIYOR, dengeli dağılım korunuyor.",
   "data_quality": {
     "avg_view_duration_available_count": 0,
     "avg_view_duration_total": 15,
@@ -18,34 +18,34 @@
   },
   "topic_scores": [
     {
-      "niche": "Tarih",
-      "video_count": 1,
-      "avg_views": 981,
+      "niche": "Uzay",
+      "video_count": 4,
+      "avg_views": 967.5,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 981,
-      "statistically_reliable": false
-    },
-    {
-      "niche": "Bilim",
-      "video_count": 10,
-      "avg_views": 905,
-      "avg_view_duration_sec": null,
-      "avg_view_duration_sample_size": 0,
-      "avg_score": 905,
+      "avg_score": 967.5,
       "statistically_reliable": true
     },
     {
-      "niche": "Uzay",
-      "video_count": 4,
-      "avg_views": 860.5,
+      "niche": "Bilim",
+      "video_count": 11,
+      "avg_views": 923.09,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 860.5,
+      "avg_score": 923.09,
       "statistically_reliable": true
     }
   ],
   "recent_videos": [
+    {
+      "videoId": "c-lIH0d51y0",
+      "title": "Örümcek İpeği Çelikten Daha Güçlüdür! #Shorts",
+      "niche": "Bilim",
+      "views": 1196,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 1196
+    },
     {
       "videoId": "Ji6u0gBcg1E",
       "title": "Güneş Her Saniye 4 Milyon Ton Kütlesini Işığa Dönüştürür! #Shorts",
@@ -56,22 +56,31 @@
       "compositeScore": 1136
     },
     {
-      "videoId": "c-lIH0d51y0",
-      "title": "Örümcek İpeği Çelikten Daha Güçlüdür! #Shorts",
+      "videoId": "Eha-Yl2P5wM",
+      "title": "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts",
       "niche": "Bilim",
-      "views": 1114,
+      "views": 1126,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1114
+      "compositeScore": 1126
     },
     {
-      "videoId": "zDYtDQ0gt_Q",
-      "title": "İnsan Vücudunda Bakteri Hücreden Fazladır! #Shorts",
-      "niche": "Bilim",
-      "views": 1100,
+      "videoId": "EaCRDx7skVg",
+      "title": "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts",
+      "niche": "Uzay",
+      "views": 1117,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1100
+      "compositeScore": 1117
+    },
+    {
+      "videoId": "SOE2ndTpP7c",
+      "title": "Çölün Ortasında 2 Bin Yıllık Kaya Şehri: Petra! #Shorts",
+      "niche": "Bilim",
+      "views": 1117,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 1117
     },
     {
       "videoId": "JxGi0kasJ4o",
@@ -90,15 +99,6 @@
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
       "compositeScore": 1017
-    },
-    {
-      "videoId": "4Dvf_l9Q6n8",
-      "title": "Moğol İmparatorluğu Tarihin En Büyük Kara İmparatorluğuydu! #Shorts",
-      "niche": "Tarih",
-      "views": 981,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 981
     },
     {
       "videoId": "LIsIn3mAsmQ",
@@ -128,15 +128,6 @@
       "compositeScore": 902
     },
     {
-      "videoId": "SOE2ndTpP7c",
-      "title": "Çölün Ortasında 2 Bin Yıllık Kaya Şehri: Petra! #Shorts",
-      "niche": "Bilim",
-      "views": 853,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 853
-    },
-    {
       "videoId": "ROFQim1XCEQ",
       "title": "Mavi Balinanın Kalbi Küçük Bir Otomobil Boyutundadır! #Shorts",
       "niche": "Bilim",
@@ -146,6 +137,15 @@
       "compositeScore": 781
     },
     {
+      "videoId": "QVgM4EQLB1Q",
+      "title": "Osmanlı Padişahı Hüküm Sürdüğü Ülkelerin Hiçbirini Görmedi! #Shorts",
+      "niche": "Bilim",
+      "views": 732,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 732
+    },
+    {
       "videoId": "WsPqj2rgqx0",
       "title": "Dünya'nın İç Çekirdeği Güneş Yüzeyi Kadar Sıcak! #Shorts",
       "niche": "Uzay",
@@ -153,15 +153,6 @@
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
       "compositeScore": 715
-    },
-    {
-      "videoId": "EaCRDx7skVg",
-      "title": "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts",
-      "niche": "Uzay",
-      "views": 689,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 689
     },
     {
       "videoId": "R2qiXpjYllI",
