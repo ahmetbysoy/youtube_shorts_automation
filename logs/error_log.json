@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-12-05T19:09:22.805093+00:00",
-    "status": "error",
-    "channel_id": "1",
-    "stage": "upload"
-  },
-  {
     "timestamp": "2026-12-05T22:08:43.024802+00:00",
     "status": "error",
     "channel_id": "1",
@@ -324,6 +318,15 @@
     "video_id": "ySxdvDtGBpo",
     "url": "https://youtube.com/shorts/ySxdvDtGBpo",
     "title": "Ağaçlar Yer Altındaki Mantar Ağıyla Birbirine Haber Gönderir! #Shorts",
+    "visibility": "PUBLIC"
+  },
+  {
+    "timestamp": "2026-12-17T10:36:50.711201+00:00",
+    "status": "published",
+    "channel_id": "1",
+    "video_id": "8J0kcW7QR9M",
+    "url": "https://youtube.com/shorts/8J0kcW7QR9M",
+    "title": "Sıfırın Altında 271 Derecede Kavanozdan Tırmanıp Kaçan Sıvı Helyum! #Shorts",
     "visibility": "PUBLIC"
   }
 ]
