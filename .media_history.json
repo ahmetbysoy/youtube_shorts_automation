@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:64482050",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Retorts_on_retort_stand_Gdansk_University_of_Technology.jpg",
-      "sha256": "aeb82d1c58fd0467c511eee0936035c457f10bc722904e7b00292a20b9307d3d",
-      "selected_at": "2026-12-05T19:01:28.850459+00:00",
-      "generation_id": "1a652b2a-8a8b-4cac-b94f-c37802905f02"
-    },
-    {
-      "key": "wikimedia:122549099",
-      "source_url": "https://commons.wikimedia.org/wiki/File:2012_Sombke_et_al_f02.png",
-      "sha256": "edcb52f42e297ef5a95171db81cfe1e80660a5e8a1597607f6a937f42ec560cb",
-      "selected_at": "2026-12-05T19:01:48.632315+00:00",
-      "generation_id": "1a652b2a-8a8b-4cac-b94f-c37802905f02"
-    },
-    {
-      "key": "pexels:10642945",
-      "source_url": "https://www.pexels.com/search/videos/brain%20anatomy%20visualization/",
-      "sha256": "5ce027ee0b59b6f79a0a70f3c3d9d6523306562a73ea42a7d70b17765931ead2",
-      "selected_at": "2026-12-05T19:02:30.361901+00:00",
-      "generation_id": "1a652b2a-8a8b-4cac-b94f-c37802905f02"
-    },
-    {
-      "key": "wikimedia:53202965",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_Swan_in_his_Laboratory_(9672405514).jpg",
-      "sha256": "7d09fb858041d59ca65895c442ef18d935e669fd127c0b21727ed24bd146ea4f",
-      "selected_at": "2026-12-05T19:05:24.399924+00:00",
-      "generation_id": "1a652b2a-8a8b-4cac-b94f-c37802905f02"
-    },
-    {
       "key": "wikimedia:180545434",
       "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_Science-_Visualizing_NASA%E2%80%99s_Next_Lunar_Flyby_(SVS14938_-_Apollo_Visibility_Map_V5_4K).webm",
       "sha256": "8b1cad7c1a7bbfb23086c809e9e91e11ab08e740467cedbb33f3ff5700d4f63e",
@@ -1400,6 +1372,34 @@
       "sha256": "2a0d2558d153ac70398bad646e3fc9f22b52fbbc16de2cd93d7e343cd1fcaaf1",
       "selected_at": "2026-12-17T05:55:30.896011+00:00",
       "generation_id": "11ad37ce-b9c4-476a-bca4-1b24dd4ff517"
+    },
+    {
+      "key": "pixabay:106703",
+      "source_url": "https://pixabay.com/videos/search/physics%20laboratory%20experiment/",
+      "sha256": "3b55c764a488f1b9d9d984f18276bd01a3b2cba69632aae9db119af2abc4b467",
+      "selected_at": "2026-12-17T10:31:10.201310+00:00",
+      "generation_id": "40f2a669-0d5f-4862-9353-20ab2a0c2cc7"
+    },
+    {
+      "key": "pixabay:1085",
+      "source_url": "https://pixabay.com/videos/search/liquid%20nitrogen%20cryogenics/",
+      "sha256": "dd83157fb859ea1ab8cef799edfc3ea6ca47c1b00903bf1f5b7d7a48444dc8e8",
+      "selected_at": "2026-12-17T10:32:08.158996+00:00",
+      "generation_id": "40f2a669-0d5f-4862-9353-20ab2a0c2cc7"
+    },
+    {
+      "key": "pixabay:1175",
+      "source_url": "https://pixabay.com/videos/search/science%20into/",
+      "sha256": "d59f71e232a496b9d197925286d789e2d79654800738b9a9a3adb1c9ef55d4b0",
+      "selected_at": "2026-12-17T10:33:01.752973+00:00",
+      "generation_id": "40f2a669-0d5f-4862-9353-20ab2a0c2cc7"
+    },
+    {
+      "key": "wikimedia:132528840",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FMN_Lab_single_photon_detector.jpg",
+      "sha256": "5cb0cd1ec25e5820d2a5fa6fb9802248d45373632980bbedfbc1bc4f114c4cf8",
+      "selected_at": "2026-12-17T10:33:29.144697+00:00",
+      "generation_id": "40f2a669-0d5f-4862-9353-20ab2a0c2cc7"
     }
   ]
 }
