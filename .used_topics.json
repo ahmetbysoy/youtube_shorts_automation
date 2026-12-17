@@ -58,7 +58,8 @@
     "Kalbi ve Beyni Olmadan Labirent Çözen Canlı: Cıvık Mantar! #Shorts",
     "Ağaçlar Yer Altındaki Mantar Ağıyla Birbirine Haber Gönderir! #Shorts",
     "Sıfırın Altında 271 Derecede Kavanozdan Tırmanıp Kaçan Sıvı Helyum! #Shorts",
-    "Dünyanın En Derin Noktasında Plastik Torba Bulundu! #Shorts"
+    "Dünyanın En Derin Noktasında Plastik Torba Bulundu! #Shorts",
+    "İskenderiye Kütüphanesi Tek Bir Gecede Yanmadı! #Shorts"
   ],
   "used_records": [
     {
@@ -2888,9 +2889,7 @@
         "yasayan"
       ],
       "created_at": "2026-12-17T12:57:16.836424+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "İskenderiye Kütüphanesi Tek Bir Gecede Yanmadı! #Shorts",
       "topic": "Tarih",
@@ -2947,9 +2946,8 @@
         "yuzyil",
         "yuzyild"
       ],
-      "created_at": "2026-12-17T16:56:53.400561+00:00",
-      "reservation_id": "380e0632-cc55-4298-9914-87110ed178e4",
-      "run_id": "50106676845:1"
+      "created_at": "2026-12-17T16:56:53.400561+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
