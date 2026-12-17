@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-12-05T13:31:23.648155+00:00",
-    "status": "error",
-    "channel_id": "1",
-    "stage": "upload"
-  },
-  {
     "timestamp": "2026-12-05T19:09:22.805093+00:00",
     "status": "error",
     "channel_id": "1",
@@ -321,6 +315,15 @@
     "video_id": "yKvNJW7p32g",
     "url": "https://youtube.com/shorts/yKvNJW7p32g",
     "title": "Kalbi ve Beyni Olmadan Labirent Çözen Canlı: Cıvık Mantar! #Shorts",
+    "visibility": "PUBLIC"
+  },
+  {
+    "timestamp": "2026-12-17T05:59:12.739599+00:00",
+    "status": "published",
+    "channel_id": "1",
+    "video_id": "ySxdvDtGBpo",
+    "url": "https://youtube.com/shorts/ySxdvDtGBpo",
+    "title": "Ağaçlar Yer Altındaki Mantar Ağıyla Birbirine Haber Gönderir! #Shorts",
     "visibility": "PUBLIC"
   }
 ]
