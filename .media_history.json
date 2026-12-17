@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:44226724",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Christopher_Columbus_in_poetry,_history_and_art_(1917)_(14754316756).jpg",
-      "sha256": "ef8398865069a1da8bc4dbc8ceea6e013ed562bf6c1f49fdaba7245ddabd272c",
-      "selected_at": "2026-12-05T09:47:44.271064+00:00",
-      "generation_id": "4da3e328-2ac7-4c0d-8ae7-42e4eb2423ed"
-    },
-    {
-      "key": "wikimedia:43581076",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Children%27s_stories_of_American_progress_(1886)_(14781023574).jpg",
-      "sha256": "c4c5b46ae8bae7e2f105649e8d1ff10d5daea51e12783a4536e09cba306190ef",
-      "selected_at": "2026-12-05T09:48:28.193407+00:00",
-      "generation_id": "4da3e328-2ac7-4c0d-8ae7-42e4eb2423ed"
-    },
-    {
-      "key": "wikimedia:169569699",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Coast_Guard_Cutter_Northland_visits_St_John%27s,_Newfoundland_(8661093).jpg",
-      "sha256": "1e8a4595127942ba6a4084b17cf45154d1acf22b37baac20c98eccaf8e9f994c",
-      "selected_at": "2026-12-05T09:48:59.134832+00:00",
-      "generation_id": "4da3e328-2ac7-4c0d-8ae7-42e4eb2423ed"
-    },
-    {
-      "key": "wikimedia:128468672",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Columbus_Murals_Bobadilla_Betrays_Columbus.jpg",
-      "sha256": "f4f6447ae8e2b27753117a962f1bc9d311326626d9e781b6b90d6a0e3cf75f35",
-      "selected_at": "2026-12-05T09:49:39.453465+00:00",
-      "generation_id": "4da3e328-2ac7-4c0d-8ae7-42e4eb2423ed"
-    },
-    {
       "key": "wikimedia:166203178",
       "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Multiwavelength_Vertical_Video_(SVS14798_-_reel_crab_v4).webm",
       "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
@@ -1400,6 +1372,34 @@
       "sha256": "4e850609f95e8acc987941988dfa6c334d1f87b5c628697e3b5291e0451e6e1b",
       "selected_at": "2026-12-16T22:03:49.270627+00:00",
       "generation_id": "6dab26f2-c52a-4c94-b025-23150612cc41"
+    },
+    {
+      "key": "pixabay:23769",
+      "source_url": "https://pixabay.com/videos/search/yellow%20slime%20mold/",
+      "sha256": "5dbdb5c722bb7d3f82bd4497fdcd6b87fd37f449b350cc57a159d2794df52f7f",
+      "selected_at": "2026-12-17T02:50:58.685830+00:00",
+      "generation_id": "b26a0bb4-5031-483b-ab35-c5e9721882b6"
+    },
+    {
+      "key": "pixabay:211067",
+      "source_url": "https://pixabay.com/videos/search/tokyo%20train%20network/",
+      "sha256": "bf9037917e48524f55d2d5ae7d0b3ecf7b0c09cc23d7669aafff388eb343190a",
+      "selected_at": "2026-12-17T02:52:10.871615+00:00",
+      "generation_id": "b26a0bb4-5031-483b-ab35-c5e9721882b6"
+    },
+    {
+      "key": "pixabay:113367",
+      "source_url": "https://pixabay.com/videos/search/science%20chemistry/",
+      "sha256": "0b61d96476f0c241351f598cee70f94e2fcf2a04f96aa99d7f7db6cf2baf8ea8",
+      "selected_at": "2026-12-17T02:53:58.743671+00:00",
+      "generation_id": "b26a0bb4-5031-483b-ab35-c5e9721882b6"
+    },
+    {
+      "key": "wikimedia:64482053",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_equipment,_Chemical_Faculty,_Gdansk_University_of_Technology.jpg",
+      "sha256": "0df84132299b5da4cfde26d8be4629760b32409a9fa44e8388c5902fe00facdd",
+      "selected_at": "2026-12-17T02:58:55.802414+00:00",
+      "generation_id": "b26a0bb4-5031-483b-ab35-c5e9721882b6"
     }
   ]
 }
