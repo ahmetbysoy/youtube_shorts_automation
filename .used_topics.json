@@ -60,7 +60,8 @@
     "Sıfırın Altında 271 Derecede Kavanozdan Tırmanıp Kaçan Sıvı Helyum! #Shorts",
     "Dünyanın En Derin Noktasında Plastik Torba Bulundu! #Shorts",
     "İskenderiye Kütüphanesi Tek Bir Gecede Yanmadı! #Shorts",
-    "Uzayda Ağlarsanız Gözyaşlarınız Düşmez! #Shorts"
+    "Uzayda Ağlarsanız Gözyaşlarınız Düşmez! #Shorts",
+    "Yazısız İmparatorluk İnkalar Düğümlerle Nasıl Hesap Yaptı? #Shorts"
   ],
   "used_records": [
     {
@@ -3018,9 +3019,7 @@
         "yuzunuz"
       ],
       "created_at": "2026-12-17T19:01:32.839544+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "Yazısız İmparatorluk İnkalar Düğümlerle Nasıl Hesap Yaptı? #Shorts",
       "topic": "Tarih",
@@ -3101,9 +3100,8 @@
         "yonett",
         "yonu"
       ],
-      "created_at": "2026-12-17T21:32:59.896387+00:00",
-      "reservation_id": "6930b27a-d8c9-4158-ac92-c83d2bd1ce45",
-      "run_id": "50162185777:1"
+      "created_at": "2026-12-17T21:32:59.896387+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
