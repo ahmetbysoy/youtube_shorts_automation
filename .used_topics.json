@@ -54,7 +54,8 @@
     "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts",
     "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts",
     "Uluslararası Uzay İstasyonu Günde 16 Kez Gün Doğumu Görür! #Shorts",
-    "Osmanlı Padişahı Hüküm Sürdüğü Ülkelerin Hiçbirini Görmedi! #Shorts"
+    "Osmanlı Padişahı Hüküm Sürdüğü Ülkelerin Hiçbirini Görmedi! #Shorts",
+    "Kalbi ve Beyni Olmadan Labirent Çözen Canlı: Cıvık Mantar! #Shorts"
   ],
   "used_records": [
     {
@@ -2613,9 +2614,7 @@
         "yurt"
       ],
       "created_at": "2026-12-16T21:59:15.742283+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "Kalbi ve Beyni Olmadan Labirent Çözen Canlı: Cıvık Mantar! #Shorts",
       "topic": "Bilim",
@@ -2685,9 +2684,8 @@
         "tuplerl",
         "yulaf"
       ],
-      "created_at": "2026-12-17T02:49:14.488920+00:00",
-      "reservation_id": "c0029b24-3cc8-44e8-a743-42aa91982295",
-      "run_id": "49962028526:1"
+      "created_at": "2026-12-17T02:49:14.488920+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
