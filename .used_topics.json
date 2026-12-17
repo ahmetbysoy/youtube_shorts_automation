@@ -57,7 +57,8 @@
     "Osmanlı Padişahı Hüküm Sürdüğü Ülkelerin Hiçbirini Görmedi! #Shorts",
     "Kalbi ve Beyni Olmadan Labirent Çözen Canlı: Cıvık Mantar! #Shorts",
     "Ağaçlar Yer Altındaki Mantar Ağıyla Birbirine Haber Gönderir! #Shorts",
-    "Sıfırın Altında 271 Derecede Kavanozdan Tırmanıp Kaçan Sıvı Helyum! #Shorts"
+    "Sıfırın Altında 271 Derecede Kavanozdan Tırmanıp Kaçan Sıvı Helyum! #Shorts",
+    "Dünyanın En Derin Noktasında Plastik Torba Bulundu! #Shorts"
   ],
   "used_records": [
     {
@@ -2825,9 +2826,7 @@
         "yukar"
       ],
       "created_at": "2026-12-17T10:29:43.387781+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "Dünyanın En Derin Noktasında Plastik Torba Bulundu! #Shorts",
       "topic": "Bilim",
@@ -2888,9 +2887,8 @@
         "ulastigin",
         "yasayan"
       ],
-      "created_at": "2026-12-17T12:57:16.836424+00:00",
-      "reservation_id": "090acf51-a5c8-406a-a8a4-8983fd09e3e6",
-      "run_id": "50057441765:1"
+      "created_at": "2026-12-17T12:57:16.836424+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
