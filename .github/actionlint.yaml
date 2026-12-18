@@ -5,9 +5,33 @@
 # Bu repo 26.04 gecisini ayri bir test workflow'u ile dogruluyor
 # (.github/workflows/ubuntu_26_test.yml), ana workflow'lar ubuntu-24.04'te sabitli.
 #
+# GUNCELLEME (2026-12-18): `ubuntu-26.04` etiketi yalniz ubuntu_26_test.yml'de
+# degil; probe workflow'larda da kullaniliyor:
+#   - phase4_media_probe.yml
+#   - phase4b_history_probe.yml
+#   - topic_history_persistence_probe.yml
+# Eski config sadece ubuntu_26_test.yml'yi kapsadigi icin actionlint bu uc
+# dosyada `label "ubuntu-26.04" is unknown` hatasi veriyordu. Etiket gercek ve
+# destekli oldugundan her probe workflow icin ayni ignore kaydi eklendi.
+# (Not: actionlint'in `runner-labels` kullanimi, etiketin self-hosted runner'a
+# ait oldugunu varsayar; GitHub'in resmi hosted etiketini "self-hosted" gibi
+# gosterip kirpik/emoji ile render ettigi icin tercih edilmedi -- log temizligi
+# acisindan path bazli ignore daha dogru cozum.)
+#
 # Bu dosya actionlint'in kendi config dosyasidir; workflow'a etki etmez.
 paths:
   .github/workflows/ubuntu_26_test.yml:
+    ignore:
+      - 'label "ubuntu-26.04" is unknown'
+      # SC2129 (shellcheck stil onerisi): bkz. asagidaki aciklama
+      - 'SC2129'
+  .github/workflows/phase4_media_probe.yml:
+    ignore:
+      - 'label "ubuntu-26.04" is unknown'
+  .github/workflows/phase4b_history_probe.yml:
+    ignore:
+      - 'label "ubuntu-26.04" is unknown'
+  .github/workflows/topic_history_persistence_probe.yml:
     ignore:
       - 'label "ubuntu-26.04" is unknown'
 
@@ -25,3 +49,15 @@ paths:
     ignore:
       - 'function "join\(array<string>\) -> string" takes 1 parameters but 2 arguments are given'
       - '"string" cannot be assigned to "array<string>"'
+
+  # SC2129 (shellcheck stil onerisi): ayni dosyaya tekrarlanan `>>` yerine
+  # `{ cmd1; cmd2; } >> file` oneilir. Bizim rapor adimlarinda her `echo`
+  # bilincli olarak ayri yazilir; tek blok haline getirmek okunabilirligi
+  # dusurur ve davranis farki yaratmaz. Bu yuzden kasitli olarak susturulur
+  # (davranis degisikligi yapilmaz).
+  .github/workflows/cache_verification.yml:
+    ignore:
+      - 'SC2129'
+  .github/workflows/phase4g_e2e_no_upload.yml:
+    ignore:
+      - 'SC2129'
