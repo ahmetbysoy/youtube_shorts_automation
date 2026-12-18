@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:179476944",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Tower_at_Pena_Palace,_Sintra,_Portugal_(54876827882).jpg",
-      "sha256": "13c5d7ab80c0f6c44a155aad7dd2776ebf65a92fac97430fd5788f16d9ed0e3b",
-      "selected_at": "2026-12-07T09:01:09.785560+00:00",
-      "generation_id": "a8d206de-b7df-43b4-9167-ff3ad3c27eda"
-    },
-    {
-      "key": "pixabay:127039",
-      "source_url": "https://pixabay.com/videos/search/history%20special/",
-      "sha256": "2504bd1aac26d1b582dfcdb6452d2f7e9ab5420aadd5bc47f6a72a63bc5e4e11",
-      "selected_at": "2026-12-07T09:02:04.929332+00:00",
-      "generation_id": "a8d206de-b7df-43b4-9167-ff3ad3c27eda"
-    },
-    {
-      "key": "wikimedia:199774167",
-      "source_url": "https://commons.wikimedia.org/wiki/File:A_Legacy_of_Discovery,_Built_for_the_Future_(A_History_of_NASA_Science_Video_MAIN).webm",
-      "sha256": "8f19bc7210a263850975f7fff789dd84d37d914581823f08d1eed4a17137a8a1",
-      "selected_at": "2026-12-07T09:02:54.878922+00:00",
-      "generation_id": "a8d206de-b7df-43b4-9167-ff3ad3c27eda"
-    },
-    {
-      "key": "wikimedia:165929364",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Warner_Wetlands_(32931133820).webm",
-      "sha256": "38a739d732b0e081ab9ce502f3f2ad9c2fcd800bcff864d20278a069503aa425",
-      "selected_at": "2026-12-07T09:03:29.018847+00:00",
-      "generation_id": "a8d206de-b7df-43b4-9167-ff3ad3c27eda"
-    },
-    {
       "key": "pixabay:117997",
       "source_url": "https://pixabay.com/videos/search/gas%20giant%20clouds/",
       "sha256": "016ebeb756c5f1752145cd8234cc00b2f4d29a82832eb3c715c6b42e55c85e45",
@@ -1400,6 +1372,34 @@
       "sha256": "9e1ff02bbabac0bd4e1fb2cb567a3b9e914e89d4dc22fbdfa9e400c94d0e7a5f",
       "selected_at": "2026-12-18T09:52:25.848619+00:00",
       "generation_id": "811d0998-d562-449b-8261-ac1469fd7aab"
+    },
+    {
+      "key": "pixabay:143567",
+      "source_url": "https://pixabay.com/videos/search/science%20brain/",
+      "sha256": "22f6e0544b825d3b173938e66ebdf6695c29c754719bafc23ef753a2a4342e11",
+      "selected_at": "2026-12-18T12:38:01.789005+00:00",
+      "generation_id": "73d6a9cf-105d-4aee-91bc-413f1b6563e6"
+    },
+    {
+      "key": "wikimedia:122549232",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2012_Sombke_et_al_f04.png",
+      "sha256": "a10961f1933f7e88708b0dff19b843d4b8d3703be2544dfed3e32be47543c7ec",
+      "selected_at": "2026-12-18T12:38:25.319492+00:00",
+      "generation_id": "73d6a9cf-105d-4aee-91bc-413f1b6563e6"
+    },
+    {
+      "key": "pixabay:119670",
+      "source_url": "https://pixabay.com/videos/search/brain%20anatomy%20visualization/",
+      "sha256": "ab2bc458a007d4a0971442b55ea7479ec7230415e3146eeaeb2344d2f19170e5",
+      "selected_at": "2026-12-18T12:39:08.174856+00:00",
+      "generation_id": "73d6a9cf-105d-4aee-91bc-413f1b6563e6"
+    },
+    {
+      "key": "wikimedia:64482054",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_glass_Gdansk_University_of_Technology.jpg",
+      "sha256": "0230b4412d802390640aac4acd9ea7a20e2545ef637d1cbf83ed1a9126581ece",
+      "selected_at": "2026-12-18T12:42:23.538104+00:00",
+      "generation_id": "73d6a9cf-105d-4aee-91bc-413f1b6563e6"
     }
   ]
 }
