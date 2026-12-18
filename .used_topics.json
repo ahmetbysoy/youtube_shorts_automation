@@ -63,7 +63,8 @@
     "Uzayda Ağlarsanız Gözyaşlarınız Düşmez! #Shorts",
     "Yazısız İmparatorluk İnkalar Düğümlerle Nasıl Hesap Yaptı? #Shorts",
     "Kıtalar Tırnaklarımızın Uzama Hızıyla Hareket Ediyor! #Shorts",
-    "1816 Yazsız Yıl: Haziran Ayında Neden Kar Yağdı? #Shorts"
+    "1816 Yazsız Yıl: Haziran Ayında Neden Kar Yağdı? #Shorts",
+    "Işık Hızında Giderseniz Zaman Durur! #Shorts"
   ],
   "used_records": [
     {
@@ -3242,9 +3243,7 @@
         "yukselen"
       ],
       "created_at": "2026-12-18T02:29:21.643554+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "Işık Hızında Giderseniz Zaman Durur! #Shorts",
       "topic": "Bilim",
@@ -3306,9 +3305,8 @@
         "yuzden",
         "zaman"
       ],
-      "created_at": "2026-12-18T05:14:22.927895+00:00",
-      "reservation_id": "224f54ef-7e4c-4f62-868e-d8f7b0dbd30c",
-      "run_id": "50230083969:1"
+      "created_at": "2026-12-18T05:14:22.927895+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
