@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-12-07T00:46:04.811080+00:00",
-    "status": "error",
-    "channel_id": "1",
-    "stage": "upload"
-  },
-  {
     "timestamp": "2026-12-07T03:41:27.559302+00:00",
     "status": "error",
     "channel_id": "1",
@@ -345,6 +339,15 @@
     "video_id": "wY-TvkIfMKM",
     "url": "https://youtube.com/shorts/wY-TvkIfMKM",
     "title": "1816 Yazsız Yıl: Haziran Ayında Neden Kar Yağdı? #Shorts",
+    "visibility": "PUBLIC"
+  },
+  {
+    "timestamp": "2026-12-18T05:39:01.547737+00:00",
+    "status": "published",
+    "channel_id": "1",
+    "video_id": "JLy0xftBSW0",
+    "url": "https://youtube.com/shorts/JLy0xftBSW0",
+    "title": "Işık Hızında Giderseniz Zaman Durur! #Shorts",
     "visibility": "PUBLIC"
   }
 ]
