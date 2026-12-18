@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:54351614",
-      "source_url": "https://commons.wikimedia.org/wiki/File:On_Board-_Travels_with_the_First_Lady_in_China,_Terracotta_Warriors.webm",
-      "sha256": "9492fb6fdb1c4000589889a37b1b1823cf7db6a3c12a775394cd5f2a1fba8aa0",
-      "selected_at": "2026-12-08T03:39:37.019775+00:00",
-      "generation_id": "ba12b30a-ac30-4d05-892c-4f7c94141e84"
-    },
-    {
-      "key": "wikimedia:179476944",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Tower_at_Pena_Palace,_Sintra,_Portugal_(54876827882).jpg",
-      "sha256": "13c5d7ab80c0f6c44a155aad7dd2776ebf65a92fac97430fd5788f16d9ed0e3b",
-      "selected_at": "2026-12-08T03:42:54.073290+00:00",
-      "generation_id": "ba12b30a-ac30-4d05-892c-4f7c94141e84"
-    },
-    {
-      "key": "pixabay:120177",
-      "source_url": "https://pixabay.com/videos/search/history%20hundred/",
-      "sha256": "9a4c916017d641a60790a984dc31cd2bb3efaef9aaa6c9848d01701188fa6f15",
-      "selected_at": "2026-12-08T03:43:36.770120+00:00",
-      "generation_id": "ba12b30a-ac30-4d05-892c-4f7c94141e84"
-    },
-    {
-      "key": "wikimedia:97207101",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Northern_Song_Imperial_Family_Tomb_-_4.jpg",
-      "sha256": "4c86d26e0e66debb23b304d3fce68db6090876421f7a3605c1672ca61a6038ce",
-      "selected_at": "2026-12-08T03:43:51.024059+00:00",
-      "generation_id": "ba12b30a-ac30-4d05-892c-4f7c94141e84"
-    },
-    {
       "key": "pixabay:270660",
       "source_url": "https://pixabay.com/videos/search/tropical%20banana%20tree/",
       "sha256": "2b36fb66823cd95e97dd1ec086d87de0ea5d91ac52f40d496d3c0d9e76cf4efa",
@@ -1400,6 +1372,34 @@
       "sha256": "6f338287419cec2527ce0c31766184ff903243a85430240d7c4a51d8ddf68586",
       "selected_at": "2026-12-18T17:55:55.364734+00:00",
       "generation_id": "93fb205a-1507-4715-8751-34ffc9b10857"
+    },
+    {
+      "key": "pixabay:185082",
+      "source_url": "https://pixabay.com/videos/search/gas%20giant%20clouds/",
+      "sha256": "fef9fd9ab69d487f47e557a9acab1c58faebd10d3eac038166b5752730904a09",
+      "selected_at": "2026-12-18T21:58:24.585580+00:00",
+      "generation_id": "0bfa4c0b-c507-4cff-9224-45cb478456b6"
+    },
+    {
+      "key": "pixabay:20857",
+      "source_url": "https://pixabay.com/videos/search/science%20hundred/",
+      "sha256": "0fab2f0e5e632e40dad5c298252009c98ed0d7755220380ba8d03e2f46e76b06",
+      "selected_at": "2026-12-18T21:59:55.459914+00:00",
+      "generation_id": "0bfa4c0b-c507-4cff-9224-45cb478456b6"
+    },
+    {
+      "key": "wikimedia:146484454",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jupiter_(5_January_2024)_(heic2404b).jpg",
+      "sha256": "4ee6c2f3fad0aca7fcaa0f222ed27ccf037432fe89e3a782d70eaa969937717a",
+      "selected_at": "2026-12-18T22:00:39.764246+00:00",
+      "generation_id": "0bfa4c0b-c507-4cff-9224-45cb478456b6"
+    },
+    {
+      "key": "pixabay:121776",
+      "source_url": "https://pixabay.com/videos/search/space%20telescope%20planet/",
+      "sha256": "842446c73bb0c1f5a63db180d6e1f773f946900fb18a6ce7295af71361d20148",
+      "selected_at": "2026-12-18T22:02:17.723957+00:00",
+      "generation_id": "0bfa4c0b-c507-4cff-9224-45cb478456b6"
     }
   ]
 }
