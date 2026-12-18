@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:117997",
-      "source_url": "https://pixabay.com/videos/search/gas%20giant%20clouds/",
-      "sha256": "016ebeb756c5f1752145cd8234cc00b2f4d29a82832eb3c715c6b42e55c85e45",
-      "selected_at": "2026-12-07T13:45:44.588315+00:00",
-      "generation_id": "f30fb2ce-0744-43b0-98eb-fcd565b7a404"
-    },
-    {
-      "key": "wikimedia:150033678",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Atmospheric_Carbon_Dioxide_Tagged_by_Source_for_Science-on-a-Sphere_(SVS5273_-_SOS_TaggedCO2_10-6-2023a_co2_foursources_quality_ScienceOnASphere_1024p30).webm",
-      "sha256": "65097a56886d70e4ca0cd2ab73169f93016e985d4c268a85f628ff0e65faeb2c",
-      "selected_at": "2026-12-07T13:46:28.953532+00:00",
-      "generation_id": "f30fb2ce-0744-43b0-98eb-fcd565b7a404"
-    },
-    {
-      "key": "wikimedia:58101633",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Great_Cold_Spot_discovered_on_Jupiter.jpg",
-      "sha256": "e340cefbc941d07db22824ffa236db047fe9bcbd3976dcd1f7a9cc06151b37d6",
-      "selected_at": "2026-12-07T13:46:59.870353+00:00",
-      "generation_id": "f30fb2ce-0744-43b0-98eb-fcd565b7a404"
-    },
-    {
-      "key": "wikimedia:185726032",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Introducing_NASA%27s_Roman_Space_Telescope_(SVS14969_Roman_Short_Overview_Good).webm",
-      "sha256": "d45a2126a68b441b7920c82554da56287c207debe99b56cdf9523cd59849f247",
-      "selected_at": "2026-12-07T13:47:44.514744+00:00",
-      "generation_id": "f30fb2ce-0744-43b0-98eb-fcd565b7a404"
-    },
-    {
       "key": "wikimedia:163785110",
       "source_url": "https://commons.wikimedia.org/wiki/File:Astronaut_Nichole_Ayers_poses_for_a_portrait_inside_the_seven_window_cupola_(iss072e978930).jpg",
       "sha256": "3d9a9ea6b5213c3d0016abc3140c9e6c2c538aa7c8ccd11a87df7ed80e5fa948",
@@ -1400,6 +1372,34 @@
       "sha256": "0230b4412d802390640aac4acd9ea7a20e2545ef637d1cbf83ed1a9126581ece",
       "selected_at": "2026-12-18T12:42:23.538104+00:00",
       "generation_id": "73d6a9cf-105d-4aee-91bc-413f1b6563e6"
+    },
+    {
+      "key": "pixabay:111280",
+      "source_url": "https://pixabay.com/videos/search/history%20curiosity/",
+      "sha256": "a7ab905a72200479497f6c937b6f8247bc10f90084037e4847bb58ea23a28567",
+      "selected_at": "2026-12-18T13:50:42.644843+00:00",
+      "generation_id": "d7cca1c1-fb2a-47f0-9471-b7a525165d48"
+    },
+    {
+      "key": "pixabay:131871",
+      "source_url": "https://pixabay.com/videos/search/history%20thirty/",
+      "sha256": "0e35c14b92cae09e8f228e2af9e6bb71597dea5d27c7c30f7b997d9e07d1ebed",
+      "selected_at": "2026-12-18T13:51:30.645242+00:00",
+      "generation_id": "d7cca1c1-fb2a-47f0-9471-b7a525165d48"
+    },
+    {
+      "key": "wikimedia:169517573",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(Plate_05)_Portrait_of_Spotted_Tail_and_Fast_Bear._-_DPLA_-_84c116e2ce89cb16475f30cb6478d98e_(page_1).jpg",
+      "sha256": "a5f351aee26af4997f920678a1c67824c9083520ee0a9262fa335c176a7a80bd",
+      "selected_at": "2026-12-18T13:52:16.840617+00:00",
+      "generation_id": "d7cca1c1-fb2a-47f0-9471-b7a525165d48"
+    },
+    {
+      "key": "pixabay:172469",
+      "source_url": "https://pixabay.com/videos/search/ancient%20roman%20ruins%20columns/",
+      "sha256": "5a82c519450fe68049e32b538bfdf439b34da3a65f42c8c323b73e6f79f4a89b",
+      "selected_at": "2026-12-18T13:53:23.334905+00:00",
+      "generation_id": "d7cca1c1-fb2a-47f0-9471-b7a525165d48"
     }
   ]
 }
