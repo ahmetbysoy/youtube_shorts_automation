@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08T03:47:56.629781+00:00",
-    "status": "error",
-    "channel_id": "1",
-    "stage": "upload"
-  },
-  {
     "timestamp": "2026-12-08T08:42:09.969007+00:00",
     "status": "error",
     "channel_id": "1",
@@ -360,6 +354,15 @@
     "video_id": "mHw7esPaBWM",
     "url": "https://youtube.com/shorts/mHw7esPaBWM",
     "title": "Bukalemunlar Kamuflaj İçin Değil, Duygularını Anlatmak İçin Renk Değiştirir! #Shorts",
+    "visibility": "PUBLIC"
+  },
+  {
+    "timestamp": "2026-12-18T22:05:14.643198+00:00",
+    "status": "published",
+    "channel_id": "1",
+    "video_id": "MD6zXa43Msc",
+    "url": "https://youtube.com/shorts/MD6zXa43Msc",
+    "title": "Jüpiter'in Kırmızı Leke Fırtınası Dünya'dan Daha Büyük! #Shorts",
     "visibility": "PUBLIC"
   }
 ]
