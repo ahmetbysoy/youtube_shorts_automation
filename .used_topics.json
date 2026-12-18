@@ -65,7 +65,8 @@
     "Kıtalar Tırnaklarımızın Uzama Hızıyla Hareket Ediyor! #Shorts",
     "1816 Yazsız Yıl: Haziran Ayında Neden Kar Yağdı? #Shorts",
     "Işık Hızında Giderseniz Zaman Durur! #Shorts",
-    "1637'de Tek Bir Lale Soğanı Bir Ev Fiyatına Satıldı! #Shorts"
+    "1637'de Tek Bir Lale Soğanı Bir Ev Fiyatına Satıldı! #Shorts",
+    "Beyin Ağrıyı Hissedemez, Ağrıyı Siz Hissedersiniz! #Shorts"
   ],
   "used_records": [
     {
@@ -3376,9 +3377,7 @@
         "year"
       ],
       "created_at": "2026-12-18T09:49:01.934490+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "Beyin Ağrıyı Hissedemez, Ağrıyı Siz Hissedersiniz! #Shorts",
       "topic": "Bilim",
@@ -3442,9 +3441,8 @@
         "yoktur",
         "yuzden"
       ],
-      "created_at": "2026-12-18T12:35:58.118171+00:00",
-      "reservation_id": "03db8d7e-c165-4874-b7df-43433c5a2d55",
-      "run_id": "50296068172:1"
+      "created_at": "2026-12-18T12:35:58.118171+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
