@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-12-06T20:53:50.811189+00:00",
-    "status": "error",
-    "channel_id": "1",
-    "stage": "upload"
-  },
-  {
     "timestamp": "2026-12-07T00:46:04.811080+00:00",
     "status": "error",
     "channel_id": "1",
@@ -342,6 +336,15 @@
     "video_id": "Sul-6pPa0Dg",
     "url": "https://youtube.com/shorts/Sul-6pPa0Dg",
     "title": "Kıtalar Tırnaklarımızın Uzama Hızıyla Hareket Ediyor! #Shorts",
+    "visibility": "PUBLIC"
+  },
+  {
+    "timestamp": "2026-12-18T02:36:16.430894+00:00",
+    "status": "published",
+    "channel_id": "1",
+    "video_id": "wY-TvkIfMKM",
+    "url": "https://youtube.com/shorts/wY-TvkIfMKM",
+    "title": "1816 Yazsız Yıl: Haziran Ayında Neden Kar Yağdı? #Shorts",
     "visibility": "PUBLIC"
   }
 ]
