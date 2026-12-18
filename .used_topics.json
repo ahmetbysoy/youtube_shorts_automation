@@ -67,7 +67,8 @@
     "Işık Hızında Giderseniz Zaman Durur! #Shorts",
     "1637'de Tek Bir Lale Soğanı Bir Ev Fiyatına Satıldı! #Shorts",
     "Beyin Ağrıyı Hissedemez, Ağrıyı Siz Hissedersiniz! #Shorts",
-    "Pompeii'yi Saniyeler İçinde Donduran Yanardağ Felaketi! #Shorts"
+    "Pompeii'yi Saniyeler İçinde Donduran Yanardağ Felaketi! #Shorts",
+    "Bukalemunlar Kamuflaj İçin Değil, Duygularını Anlatmak İçin Renk Değiştirir! #Shorts"
   ],
   "used_records": [
     {
@@ -3527,9 +3528,7 @@
         "zaman"
       ],
       "created_at": "2026-12-18T13:48:55.463906+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "Bukalemunlar Kamuflaj İçin Değil, Duygularını Anlatmak İçin Renk Değiştirir! #Shorts",
       "topic": "Bilim",
@@ -3602,9 +3601,8 @@
         "yansiyan",
         "yaygin"
       ],
-      "created_at": "2026-12-18T17:45:49.400675+00:00",
-      "reservation_id": "a469f9c0-d0d4-447f-8392-464eafdb748c",
-      "run_id": "50352286363:1"
+      "created_at": "2026-12-18T17:45:49.400675+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
