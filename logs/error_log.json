@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08T08:42:09.969007+00:00",
-    "status": "error",
-    "channel_id": "1",
-    "stage": "upload"
-  },
-  {
     "timestamp": "2026-12-08T15:49:21.159415+00:00",
     "status": "error",
     "channel_id": "1",
@@ -363,6 +357,15 @@
     "video_id": "MD6zXa43Msc",
     "url": "https://youtube.com/shorts/MD6zXa43Msc",
     "title": "Jüpiter'in Kırmızı Leke Fırtınası Dünya'dan Daha Büyük! #Shorts",
+    "visibility": "PUBLIC"
+  },
+  {
+    "timestamp": "2026-12-18T23:47:46.262506+00:00",
+    "status": "published",
+    "channel_id": "1",
+    "video_id": "kXCUCWP-bAw",
+    "url": "https://youtube.com/shorts/kXCUCWP-bAw",
+    "title": "Balarıları Çiçekleri Elektrik Alanıyla Buluyor! #Shorts",
     "visibility": "PUBLIC"
   }
 ]
