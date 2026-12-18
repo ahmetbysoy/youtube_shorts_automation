@@ -338,6 +338,13 @@ jobs:
           if [ -f storage_state.json ]; then
             update_secret "STORAGE_STATE_JSON" "storage_state.json"
             update_secret "STORAGE_STATE_JSON_${CHANNEL_ID}" "storage_state.json"
+            # Draft Publisher aynı kanalı (Kanal 1) STORAGE_STATE_JSON_DRAFT ile kullanir.
+            # O secret 2026-11-24'ten beri guncellenmiyordu ve surekli "oturum gecersiz"
+            # (rc=2) ile kirmizi oluyordu; taze oturumu oraya da yansit (2026-12-18).
+            if [ "${CHANNEL_ID}" = "1" ]; then
+              update_secret "STORAGE_STATE_JSON_DRAFT" "storage_state.json"
+              [ -f cookies.json ] && update_secret "COOKIES_JSON_DRAFT" "cookies.json"
+            fi
           fi
 
       - name: "Kanal Hijyeni (Faz 12.5): Banner + About + Sabitlenmiş Yorum"
