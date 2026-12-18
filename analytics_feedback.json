@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-17T12:18:31.510Z",
+  "scraped_at": "2026-12-18T11:56:33.746Z",
   "channel_id": "UCBZVbwc7s7TeUCcOaN58oHQ",
   "videos_analyzed": 15,
   "duplicates_removed": 0,
@@ -7,9 +7,9 @@
   "winning_topic": "Uzay",
   "boost_active": false,
   "boost_reason": "no_clear_lead",
-  "outperformance_ratio": 1.05,
+  "outperformance_ratio": 1.04,
   "discarded_topics": [],
-  "optimization_directive": "Kategoriler arası performans farkı 5% (eşik %30); boost YAPILMIYOR, dengeli dağılım korunuyor.",
+  "optimization_directive": "Kategoriler arası performans farkı 4% (eşik %30); boost YAPILMIYOR, dengeli dağılım korunuyor.",
   "data_quality": {
     "avg_view_duration_available_count": 0,
     "avg_view_duration_total": 15,
@@ -20,31 +20,49 @@
     {
       "niche": "Uzay",
       "video_count": 4,
-      "avg_views": 967.5,
+      "avg_views": 989.5,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 967.5,
+      "avg_score": 989.5,
       "statistically_reliable": true
     },
     {
       "niche": "Bilim",
       "video_count": 11,
-      "avg_views": 923.09,
+      "avg_views": 955.55,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 923.09,
+      "avg_score": 955.55,
       "statistically_reliable": true
     }
   ],
   "recent_videos": [
     {
+      "videoId": "Eha-Yl2P5wM",
+      "title": "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts",
+      "niche": "Bilim",
+      "views": 1204,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 1204
+    },
+    {
+      "videoId": "EaCRDx7skVg",
+      "title": "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts",
+      "niche": "Uzay",
+      "views": 1199,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 1199
+    },
+    {
       "videoId": "c-lIH0d51y0",
       "title": "Örümcek İpeği Çelikten Daha Güçlüdür! #Shorts",
       "niche": "Bilim",
-      "views": 1196,
+      "views": 1199,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1196
+      "compositeScore": 1199
     },
     {
       "videoId": "Ji6u0gBcg1E",
@@ -56,76 +74,67 @@
       "compositeScore": 1136
     },
     {
-      "videoId": "Eha-Yl2P5wM",
-      "title": "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts",
-      "niche": "Bilim",
-      "views": 1126,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 1126
-    },
-    {
-      "videoId": "EaCRDx7skVg",
-      "title": "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts",
-      "niche": "Uzay",
-      "views": 1117,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 1117
-    },
-    {
       "videoId": "SOE2ndTpP7c",
       "title": "Çölün Ortasında 2 Bin Yıllık Kaya Şehri: Petra! #Shorts",
       "niche": "Bilim",
-      "views": 1117,
+      "views": 1131,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1117
+      "compositeScore": 1131
     },
     {
-      "videoId": "JxGi0kasJ4o",
-      "title": "Kuzey Kore ile Finlandiya'nın Arasında Tek Bir Ülke Var! #Shorts",
+      "videoId": "fd958pn0r6g",
+      "title": "Dünyanın En Derin Noktasında Plastik Torba Bulundu! #Shorts",
       "niche": "Bilim",
-      "views": 1070,
+      "views": 1128,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1070
+      "compositeScore": 1128
     },
     {
-      "videoId": "V6geVxL3hb8",
-      "title": "Ahtapotlar Renk Körü Olmalarına Rağmen Renkleri Görüyor! #Shorts",
+      "videoId": "QVgM4EQLB1Q",
+      "title": "Osmanlı Padişahı Hüküm Sürdüğü Ülkelerin Hiçbirini Görmedi! #Shorts",
       "niche": "Bilim",
-      "views": 1017,
+      "views": 979,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1017
+      "compositeScore": 979
     },
     {
       "videoId": "LIsIn3mAsmQ",
       "title": "Göz Renginiz Gerçekte Yalnızca Kahverengi Pigmentten Oluşuyor! #Shorts",
       "niche": "Bilim",
-      "views": 973,
+      "views": 974,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 973
+      "compositeScore": 974
     },
     {
-      "videoId": "NKBqoA_o34I",
-      "title": "Bir Denizaltıyı Tuvalet Arızası Yüzünden Kaybetmek: U-1206! #Shorts",
+      "videoId": "7dH9h065zv0",
+      "title": "Yazısız İmparatorluk İnkalar Düğümlerle Nasıl Hesap Yaptı? #Shorts",
       "niche": "Bilim",
-      "views": 946,
+      "views": 933,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 946
+      "compositeScore": 933
     },
     {
-      "videoId": "Xy1QzBs_fF0",
-      "title": "Elmas Yağmurları Yağan Gezegenler: Neptün ve Uranüs! #Shorts",
+      "videoId": "XYiA1vC44OA",
+      "title": "Uzayda Ağlarsanız Gözyaşlarınız Düşmez! #Shorts",
       "niche": "Uzay",
-      "views": 902,
+      "views": 908,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 902
+      "compositeScore": 908
+    },
+    {
+      "videoId": "yKvNJW7p32g",
+      "title": "Kalbi ve Beyni Olmadan Labirent Çözen Canlı: Cıvık Mantar! #Shorts",
+      "niche": "Bilim",
+      "views": 899,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 899
     },
     {
       "videoId": "ROFQim1XCEQ",
@@ -137,15 +146,6 @@
       "compositeScore": 781
     },
     {
-      "videoId": "QVgM4EQLB1Q",
-      "title": "Osmanlı Padişahı Hüküm Sürdüğü Ülkelerin Hiçbirini Görmedi! #Shorts",
-      "niche": "Bilim",
-      "views": 732,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 732
-    },
-    {
       "videoId": "WsPqj2rgqx0",
       "title": "Dünya'nın İç Çekirdeği Güneş Yüzeyi Kadar Sıcak! #Shorts",
       "niche": "Uzay",
@@ -155,22 +155,22 @@
       "compositeScore": 715
     },
     {
-      "videoId": "R2qiXpjYllI",
-      "title": "En Az Bilen En Çok Bildiğini Zanneder: Dunning-Kruger! #Shorts",
+      "videoId": "8J0kcW7QR9M",
+      "title": "Sıfırın Altında 271 Derecede Kavanozdan Tırmanıp Kaçan Sıvı Helyum! #Shorts",
       "niche": "Bilim",
-      "views": 611,
+      "views": 661,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 611
+      "compositeScore": 661
     },
     {
-      "videoId": "Cp3HO7YvGVE",
-      "title": "İnsan Beyninin Kapasitesi 2.5 Milyon Gigabayt! #Shorts",
+      "videoId": "Sul-6pPa0Dg",
+      "title": "Kıtalar Tırnaklarımızın Uzama Hızıyla Hareket Ediyor! #Shorts",
       "niche": "Bilim",
-      "views": 585,
+      "views": 622,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 585
+      "compositeScore": 622
     }
   ]
 }
