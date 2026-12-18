@@ -64,7 +64,8 @@
     "Yazısız İmparatorluk İnkalar Düğümlerle Nasıl Hesap Yaptı? #Shorts",
     "Kıtalar Tırnaklarımızın Uzama Hızıyla Hareket Ediyor! #Shorts",
     "1816 Yazsız Yıl: Haziran Ayında Neden Kar Yağdı? #Shorts",
-    "Işık Hızında Giderseniz Zaman Durur! #Shorts"
+    "Işık Hızında Giderseniz Zaman Durur! #Shorts",
+    "1637'de Tek Bir Lale Soğanı Bir Ev Fiyatına Satıldı! #Shorts"
   ],
   "used_records": [
     {
@@ -3306,9 +3307,7 @@
         "zaman"
       ],
       "created_at": "2026-12-18T05:14:22.927895+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "1637'de Tek Bir Lale Soğanı Bir Ev Fiyatına Satıldı! #Shorts",
       "topic": "Tarih",
@@ -3376,9 +3375,8 @@
         "yapraklar",
         "year"
       ],
-      "created_at": "2026-12-18T09:49:01.934490+00:00",
-      "reservation_id": "fe66e02c-8a25-4094-a63c-45c6917b7b7f",
-      "run_id": "50269355708:1"
+      "created_at": "2026-12-18T09:49:01.934490+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
