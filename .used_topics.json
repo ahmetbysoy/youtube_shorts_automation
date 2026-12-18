@@ -62,7 +62,8 @@
     "İskenderiye Kütüphanesi Tek Bir Gecede Yanmadı! #Shorts",
     "Uzayda Ağlarsanız Gözyaşlarınız Düşmez! #Shorts",
     "Yazısız İmparatorluk İnkalar Düğümlerle Nasıl Hesap Yaptı? #Shorts",
-    "Kıtalar Tırnaklarımızın Uzama Hızıyla Hareket Ediyor! #Shorts"
+    "Kıtalar Tırnaklarımızın Uzama Hızıyla Hareket Ediyor! #Shorts",
+    "1816 Yazsız Yıl: Haziran Ayında Neden Kar Yağdı? #Shorts"
   ],
   "used_records": [
     {
@@ -3169,9 +3170,7 @@
         "yuzuyor"
       ],
       "created_at": "2026-12-17T23:38:12.407557+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "1816 Yazsız Yıl: Haziran Ayında Neden Kar Yağdı? #Shorts",
       "topic": "Tarih",
@@ -3242,9 +3241,8 @@
         "year",
         "yukselen"
       ],
-      "created_at": "2026-12-18T02:29:21.643554+00:00",
-      "reservation_id": "f3c6e2b4-4b92-4696-a587-94f8ee896521",
-      "run_id": "50209430019:1"
+      "created_at": "2026-12-18T02:29:21.643554+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
