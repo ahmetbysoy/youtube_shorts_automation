@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:23769",
-      "source_url": "https://pixabay.com/videos/search/yellow%20slime%20mold/",
-      "sha256": "a16b1de1c168b6394ece8e78744ee16c709f683b32be4583ac52ddb5257c6821",
-      "selected_at": "2026-12-07T03:29:14.569759+00:00",
-      "generation_id": "c05d3fe1-5cb5-4d62-b32f-5618e71cb306"
-    },
-    {
-      "key": "wikimedia:110478227",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Train_from_Tokyo_Haneda_to_Asakusa-_and_I_goofed!_(48625244422).jpg",
-      "sha256": "5e4763ea4e04449af1c14c68236e7f3debe3906a3325d92010497295843ca2a4",
-      "selected_at": "2026-12-07T03:30:33.473902+00:00",
-      "generation_id": "c05d3fe1-5cb5-4d62-b32f-5618e71cb306"
-    },
-    {
-      "key": "pixabay:113367",
-      "source_url": "https://pixabay.com/videos/search/science%20chemistry/",
-      "sha256": "df48d1a0fd565737ef8ee8ef6943d992247a74a70f965431c4f09531f1a1ce54",
-      "selected_at": "2026-12-07T03:32:23.603805+00:00",
-      "generation_id": "c05d3fe1-5cb5-4d62-b32f-5618e71cb306"
-    },
-    {
-      "key": "wikimedia:64482053",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_equipment,_Chemical_Faculty,_Gdansk_University_of_Technology.jpg",
-      "sha256": "0df84132299b5da4cfde26d8be4629760b32409a9fa44e8388c5902fe00facdd",
-      "selected_at": "2026-12-07T03:37:28.964941+00:00",
-      "generation_id": "c05d3fe1-5cb5-4d62-b32f-5618e71cb306"
-    },
-    {
       "key": "wikimedia:179476944",
       "source_url": "https://commons.wikimedia.org/wiki/File:Castle_Tower_at_Pena_Palace,_Sintra,_Portugal_(54876827882).jpg",
       "sha256": "13c5d7ab80c0f6c44a155aad7dd2776ebf65a92fac97430fd5788f16d9ed0e3b",
@@ -1400,6 +1372,34 @@
       "sha256": "4a7cec1090b7cf516bcd298dfab5c151bb3a7e2036c53acb6246d15327d6fa5a",
       "selected_at": "2026-12-18T05:20:01.290182+00:00",
       "generation_id": "0abb320c-de16-48ac-80f0-a997c16f86d8"
+    },
+    {
+      "key": "pixabay:142767",
+      "source_url": "https://pixabay.com/videos/search/amsterdam%20canal%20houses/",
+      "sha256": "cb9e1e1c8e5fa943d960dcdb5fbe73b4c5fdf5761b49fb39274d956e19e9d0ea",
+      "selected_at": "2026-12-18T09:50:32.928970+00:00",
+      "generation_id": "811d0998-d562-449b-8261-ac1469fd7aab"
+    },
+    {
+      "key": "wikimedia:133005263",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Feuer_revolutioniert_Leben.webm",
+      "sha256": "b12219524bf6c211c229d86f423e4500d93459cdfad0c2f836f802b2f8cebb3b",
+      "selected_at": "2026-12-18T09:51:10.887318+00:00",
+      "generation_id": "811d0998-d562-449b-8261-ac1469fd7aab"
+    },
+    {
+      "key": "pixabay:326739",
+      "source_url": "https://pixabay.com/videos/search/history%20onto/",
+      "sha256": "eb9d0d47155c61c76a75b28c860ebc370eda3d9d6473f612620eeeddda96b263",
+      "selected_at": "2026-12-18T09:51:52.673918+00:00",
+      "generation_id": "811d0998-d562-449b-8261-ac1469fd7aab"
+    },
+    {
+      "key": "pixabay:213096",
+      "source_url": "https://pixabay.com/videos/search/history%20amsterdam/",
+      "sha256": "9e1ff02bbabac0bd4e1fb2cb567a3b9e914e89d4dc22fbdfa9e400c94d0e7a5f",
+      "selected_at": "2026-12-18T09:52:25.848619+00:00",
+      "generation_id": "811d0998-d562-449b-8261-ac1469fd7aab"
     }
   ]
 }
