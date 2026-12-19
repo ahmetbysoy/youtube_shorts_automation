@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:122457574",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Five_Things_to_Know_Before_Flying_the_Stars_and_Stripes_This_Fourth_of_July.webm",
-      "sha256": "1f9485ad79767e2b134f7a38754bc3c1af50c1e0964e60a581472254c8462eeb",
-      "selected_at": "2026-12-09T01:59:34.690705+00:00",
-      "generation_id": "93c4defc-ee15-40b9-b0e2-0036b26e63ae"
-    },
-    {
-      "key": "wikimedia:194445254",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Den_norske_Amerikalinje_NAL_Norwegian_America_Line_Norway_travel_poster_1948_art_by_Karl_Dahl_(1886-1954)_viking_ship_passenger_ship_PD-old.jpg",
-      "sha256": "bd8bad0212c11cd8a1b14609ee96cac099c4139052ad9adebb50c51dbac6b6de",
-      "selected_at": "2026-12-09T02:00:47.814137+00:00",
-      "generation_id": "93c4defc-ee15-40b9-b0e2-0036b26e63ae"
-    },
-    {
-      "key": "wikimedia:84954292",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Belleoram,_Newfoundland.jpg",
-      "sha256": "70fe2b2f3e52d3a8d41a020e5eea2c1f6da7bade79244a7555a9f2a8873d6ca5",
-      "selected_at": "2026-12-09T02:01:39.202180+00:00",
-      "generation_id": "93c4defc-ee15-40b9-b0e2-0036b26e63ae"
-    },
-    {
-      "key": "pixabay:247675",
-      "source_url": "https://pixabay.com/videos/search/history%20america/",
-      "sha256": "d23869f714cebca8940ae798b3f8a647a56b78134bd54abe614fcbe0f2374306",
-      "selected_at": "2026-12-09T02:02:56.861676+00:00",
-      "generation_id": "93c4defc-ee15-40b9-b0e2-0036b26e63ae"
-    },
-    {
       "key": "pixabay:184370",
       "source_url": "https://pixabay.com/videos/search/science%20five/",
       "sha256": "eed92825d0ca60885090e095501942aba2cffab54d39b4525e8565cbc79fab95",
@@ -1400,6 +1372,34 @@
       "sha256": "d23869f714cebca8940ae798b3f8a647a56b78134bd54abe614fcbe0f2374306",
       "selected_at": "2026-12-19T12:01:17.564179+00:00",
       "generation_id": "aec90bf9-66f3-43ae-a4fa-158202ad4a99"
+    },
+    {
+      "key": "pixabay:167614",
+      "source_url": "https://pixabay.com/videos/search/ancient%20greek%20harbor/",
+      "sha256": "82ed5b8ade76dae03ba132009458738fa50e9dcbac80b3b6c9a9ece106adcc9d",
+      "selected_at": "2026-12-19T17:01:40.707378+00:00",
+      "generation_id": "34389576-0934-4328-bdf6-200d890a5318"
+    },
+    {
+      "key": "wikimedia:69187586",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_Mars_four_billion_years_ago_(eso1509a).webm",
+      "sha256": "ebf547dbdbaec9240983938d5c56e739edd2dc786956ed93bbfc052db0d0e797",
+      "selected_at": "2026-12-19T17:02:54.765937+00:00",
+      "generation_id": "34389576-0934-4328-bdf6-200d890a5318"
+    },
+    {
+      "key": "wikimedia:151154399",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Deep_time_and_cosmic_history_as_one_year_%E2%80%93_the_cosmic_calendar.webm",
+      "sha256": "359248605825a50d057edb4b60bb00c0b86cb11175b8f113a55555a7db53c61d",
+      "selected_at": "2026-12-19T17:04:17.455175+00:00",
+      "generation_id": "34389576-0934-4328-bdf6-200d890a5318"
+    },
+    {
+      "key": "pixabay:172455",
+      "source_url": "https://pixabay.com/videos/search/ancient%20columns%20ruins/",
+      "sha256": "1cac79bf0a16bc4f9429d240b039e3faaab81b3ffd2b400dc612c21b2957d8dd",
+      "selected_at": "2026-12-19T17:05:32.638329+00:00",
+      "generation_id": "34389576-0934-4328-bdf6-200d890a5318"
     }
   ]
 }
