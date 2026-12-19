@@ -72,7 +72,8 @@
     "Jüpiter'in Kırmızı Leke Fırtınası Dünya'dan Daha Büyük! #Shorts",
     "Balarıları Çiçekleri Elektrik Alanıyla Buluyor! #Shorts",
     "Ay'daki Astronot Ayak İzleri Milyonlarca Yıl Silinmeyecek! #Shorts",
-    "Roma Betonları 2 Bin Yıldır Deniz Suyunda Neden Çökmüyor? #Shorts"
+    "Roma Betonları 2 Bin Yıldır Deniz Suyunda Neden Çökmüyor? #Shorts",
+    "Vikingler Kolomb'dan 500 Yıl Önce Amerika'ya Gitti! #Shorts"
   ],
   "used_records": [
     {
@@ -3869,9 +3870,7 @@
         "zayiflamak"
       ],
       "created_at": "2026-12-19T05:02:47.781878+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "Vikingler Kolomb'dan 500 Yıl Önce Amerika'ya Gitti! #Shorts",
       "topic": "Tarih",
@@ -3930,9 +3929,8 @@
         "year",
         "yerlesim"
       ],
-      "created_at": "2026-12-19T11:57:39.091327+00:00",
-      "reservation_id": "53bf6537-be8f-4b9f-902f-bd14e6bedc9a",
-      "run_id": "50484200300:1"
+      "created_at": "2026-12-19T11:57:39.091327+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
