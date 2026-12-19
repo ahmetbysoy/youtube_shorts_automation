@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-12-09T21:48:09.818580+00:00",
-    "status": "error",
-    "channel_id": "1",
-    "stage": "upload"
-  },
-  {
     "timestamp": "2026-12-10T05:56:29.326586+00:00",
     "status": "error",
     "channel_id": "1",
@@ -379,5 +373,11 @@
     "url": "https://youtube.com/shorts/F3mivJYg_Sw",
     "title": "224 Metre Boyunda Dev Heykel: Rodos Heykeli Nasıldı? #Shorts",
     "visibility": "PUBLIC"
+  },
+  {
+    "timestamp": "2026-12-19T21:15:06.516263+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
   }
 ]
