@@ -3871,5 +3871,68 @@
       "created_at": "2026-12-19T05:02:47.781878+00:00"
     }
   ],
-  "pending": []
+  "pending": [
+    {
+      "title": "Vikingler Kolomb'dan 500 Yıl Önce Amerika'ya Gitti! #Shorts",
+      "topic": "Tarih",
+      "topic_subject": "Vikingler Kolomb'dan 500 Yıl Önce Amerika'ya Gitti! #Shorts",
+      "topic_key": "",
+      "category": "tarih",
+      "entities": [
+        "amerika",
+        "gitti",
+        "kolomb",
+        "once",
+        "tarih",
+        "vikingler",
+        "yil"
+      ],
+      "claims": [],
+      "scenario_tokens": [
+        "adas",
+        "adim",
+        "adin",
+        "amerik",
+        "anse",
+        "artefakt",
+        "atma",
+        "aux",
+        "bask",
+        "bulunan",
+        "bunu",
+        "civar",
+        "daki",
+        "dan",
+        "eriksson",
+        "gitt",
+        "insan",
+        "kanad",
+        "kanitlad",
+        "kasif",
+        "kazilar",
+        "kesin",
+        "kitas",
+        "kiyilardayd",
+        "kolomb",
+        "kristof",
+        "kurd",
+        "leif",
+        "meadows",
+        "milat",
+        "newfoundland",
+        "tarih",
+        "ulasabild",
+        "ulasarak",
+        "verdig",
+        "viking",
+        "vinland",
+        "ya",
+        "year",
+        "yerlesim"
+      ],
+      "created_at": "2026-12-19T11:57:39.091327+00:00",
+      "reservation_id": "53bf6537-be8f-4b9f-902f-bd14e6bedc9a",
+      "run_id": "50484200300:1"
+    }
+  ]
 }
