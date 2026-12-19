@@ -70,7 +70,8 @@
     "Pompeii'yi Saniyeler İçinde Donduran Yanardağ Felaketi! #Shorts",
     "Bukalemunlar Kamuflaj İçin Değil, Duygularını Anlatmak İçin Renk Değiştirir! #Shorts",
     "Jüpiter'in Kırmızı Leke Fırtınası Dünya'dan Daha Büyük! #Shorts",
-    "Balarıları Çiçekleri Elektrik Alanıyla Buluyor! #Shorts"
+    "Balarıları Çiçekleri Elektrik Alanıyla Buluyor! #Shorts",
+    "Ay'daki Astronot Ayak İzleri Milyonlarca Yıl Silinmeyecek! #Shorts"
   ],
   "used_records": [
     {
@@ -3725,9 +3726,7 @@
         "ziyaret"
       ],
       "created_at": "2026-12-18T23:41:00.309051+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "Ay'daki Astronot Ayak İzleri Milyonlarca Yıl Silinmeyecek! #Shorts",
       "topic": "Bilim",
@@ -3793,9 +3792,8 @@
         "yillar",
         "yoktur"
       ],
-      "created_at": "2026-12-19T02:37:14.293700+00:00",
-      "reservation_id": "6893d906-db28-4382-a485-7e121d85773b",
-      "run_id": "50432385788:1"
+      "created_at": "2026-12-19T02:37:14.293700+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
