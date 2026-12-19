@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:16353",
-      "source_url": "https://pixabay.com/videos/search/amsterdam%20canal%20houses/",
-      "sha256": "cb9e1e1c8e5fa943d960dcdb5fbe73b4c5fdf5761b49fb39274d956e19e9d0ea",
-      "selected_at": "2026-12-08T20:53:15.676977+00:00",
-      "generation_id": "853e592d-15f0-4938-86f1-7d790344b4a7"
-    },
-    {
-      "key": "pixabay:122542",
-      "source_url": "https://pixabay.com/videos/search/history%20ottoman/",
-      "sha256": "de9a851272a0f265cf6a2fc7950516115f66813729596581ed02cd1fd8e965ea",
-      "selected_at": "2026-12-08T20:54:40.976689+00:00",
-      "generation_id": "853e592d-15f0-4938-86f1-7d790344b4a7"
-    },
-    {
-      "key": "pexels:18089664",
-      "source_url": "https://www.pexels.com/search/videos/history%20onto/",
-      "sha256": "132e030a6bad240d8ea28efdd193195cc0c6113ecc168bdffe8a82e3dd461919",
-      "selected_at": "2026-12-08T20:55:33.762382+00:00",
-      "generation_id": "853e592d-15f0-4938-86f1-7d790344b4a7"
-    },
-    {
-      "key": "pixabay:114984",
-      "source_url": "https://pixabay.com/videos/search/history%20amsterdam/",
-      "sha256": "e66df4f43e371574694aa8ebd5c426e73f133a044758feaf534d799e89fef35d",
-      "selected_at": "2026-12-08T20:56:29.744047+00:00",
-      "generation_id": "853e592d-15f0-4938-86f1-7d790344b4a7"
-    },
-    {
       "key": "wikimedia:122457574",
       "source_url": "https://commons.wikimedia.org/wiki/File:Five_Things_to_Know_Before_Flying_the_Stars_and_Stripes_This_Fourth_of_July.webm",
       "sha256": "1f9485ad79767e2b134f7a38754bc3c1af50c1e0964e60a581472254c8462eeb",
@@ -1400,6 +1372,34 @@
       "sha256": "f66c6899272e23deb12cec3aa7c5246e2ff7fcf51eb3e99daba697e822d24859",
       "selected_at": "2026-12-19T05:13:39.705249+00:00",
       "generation_id": "174fa1c7-e296-47a8-822e-eab407fce0a5"
+    },
+    {
+      "key": "wikimedia:194049345",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_New_and_Exact_Map_of_France._(IA_dr_a-new-and-exact-map-of-france-9729027).jpg",
+      "sha256": "9036ca4442aeb283c5e9318165f7023d12df1d5ab91369e3b7ed01b7d389dd77",
+      "selected_at": "2026-12-19T11:58:36.810866+00:00",
+      "generation_id": "aec90bf9-66f3-43ae-a4fa-158202ad4a99"
+    },
+    {
+      "key": "wikimedia:43581076",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Children%27s_stories_of_American_progress_(1886)_(14781023574).jpg",
+      "sha256": "c4c5b46ae8bae7e2f105649e8d1ff10d5daea51e12783a4536e09cba306190ef",
+      "selected_at": "2026-12-19T11:59:20.808326+00:00",
+      "generation_id": "aec90bf9-66f3-43ae-a4fa-158202ad4a99"
+    },
+    {
+      "key": "pixabay:112957",
+      "source_url": "https://pixabay.com/videos/search/newfoundland%20coast%20canada/",
+      "sha256": "fc1800828217e9635f76274ffb9adc597cd478b37dd3a923e56dd0ddee279625",
+      "selected_at": "2026-12-19T12:00:26.246152+00:00",
+      "generation_id": "aec90bf9-66f3-43ae-a4fa-158202ad4a99"
+    },
+    {
+      "key": "pixabay:247675",
+      "source_url": "https://pixabay.com/videos/search/history%20america/",
+      "sha256": "d23869f714cebca8940ae798b3f8a647a56b78134bd54abe614fcbe0f2374306",
+      "selected_at": "2026-12-19T12:01:17.564179+00:00",
+      "generation_id": "aec90bf9-66f3-43ae-a4fa-158202ad4a99"
     }
   ]
 }
