@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-12-09T02:06:47.394618+00:00",
-    "status": "error",
-    "channel_id": "1",
-    "stage": "upload"
-  },
-  {
     "timestamp": "2026-12-09T15:20:33.274553+00:00",
     "status": "error",
     "channel_id": "1",
@@ -373,5 +367,14 @@
     "status": "error",
     "channel_id": "1",
     "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-19T12:04:09.729755+00:00",
+    "status": "published",
+    "channel_id": "1",
+    "video_id": "YOlR1OVZJDM",
+    "url": "https://youtube.com/shorts/YOlR1OVZJDM",
+    "title": "Vikingler Kolomb'dan 500 Yıl Önce Amerika'ya Gitti! #Shorts",
+    "visibility": "PUBLIC"
   }
 ]
