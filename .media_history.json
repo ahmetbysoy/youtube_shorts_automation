@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:179233208",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Beauty_exist_in_dark.jpg",
-      "sha256": "0e8725820e2a2cbcd226f899ea60baa710f119057596e110722913ed23d37389",
-      "selected_at": "2026-12-08T18:16:07.265408+00:00",
-      "generation_id": "6b0ecc68-d545-4c2f-a7d4-c813f7ec31e9"
-    },
-    {
-      "key": "wikimedia:196540664",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Bumblebee_looking_for_nectar,_5_times_slower.webm",
-      "sha256": "6c0c88b866b957f5f9ac51cd24741a6d884027befd0c50678a5d72bc4825562d",
-      "selected_at": "2026-12-08T18:17:02.601824+00:00",
-      "generation_id": "6b0ecc68-d545-4c2f-a7d4-c813f7ec31e9"
-    },
-    {
-      "key": "wikimedia:184596322",
-      "source_url": "https://commons.wikimedia.org/wiki/File:20250629-USDA-OC-CDP-1006_(54624094898).jpg",
-      "sha256": "5c1e523f6eb44fd741bb4f72deff6823c39a32b9ff9497d386bf83eb89ad3467",
-      "selected_at": "2026-12-08T18:17:55.350866+00:00",
-      "generation_id": "6b0ecc68-d545-4c2f-a7d4-c813f7ec31e9"
-    },
-    {
-      "key": "wikimedia:110536096",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Antares_Hybrid_Echinopsis_Flower_Opening_Time_Lapse_..._Six_Flowers_at_Once.webm",
-      "sha256": "a54bb13363f114ee29b359a373233a945ab759c2587c4c8b68eb6876875bfc2b",
-      "selected_at": "2026-12-08T18:18:54.570042+00:00",
-      "generation_id": "6b0ecc68-d545-4c2f-a7d4-c813f7ec31e9"
-    },
-    {
       "key": "pixabay:16353",
       "source_url": "https://pixabay.com/videos/search/amsterdam%20canal%20houses/",
       "sha256": "cb9e1e1c8e5fa943d960dcdb5fbe73b4c5fdf5761b49fb39274d956e19e9d0ea",
@@ -1400,6 +1372,34 @@
       "sha256": "21940e8c3e543f5f35b36ce042472d3aedeff99b796d523900c8766c6f16dd53",
       "selected_at": "2026-12-19T02:42:50.376054+00:00",
       "generation_id": "e13c8fcb-d556-4b1f-8cc2-e24abda75688"
+    },
+    {
+      "key": "pixabay:130446",
+      "source_url": "https://pixabay.com/videos/search/ancient%20harbor%20ruins/",
+      "sha256": "a73c1018bd5101a190c203569d7a9cb34ccd9cc9a053813329e4e0ba463d4b0b",
+      "selected_at": "2026-12-19T05:04:33.635495+00:00",
+      "generation_id": "174fa1c7-e296-47a8-822e-eab407fce0a5"
+    },
+    {
+      "key": "pixabay:140111",
+      "source_url": "https://pixabay.com/videos/search/roma%20betonlari%20yildir%20sea/",
+      "sha256": "b29e3d3e4a093b2366e4979a9d7debf14ccf513b5d5b1ff26476c146520e3eb6",
+      "selected_at": "2026-12-19T05:11:34.809691+00:00",
+      "generation_id": "174fa1c7-e296-47a8-822e-eab407fce0a5"
+    },
+    {
+      "key": "pixabay:134202",
+      "source_url": "https://pixabay.com/videos/search/mediterranean%20sea%20waves/",
+      "sha256": "8fc9dc26c587c2dff808fe84678d7d10c4f5a0e8b89d05b77ef09573e3475755",
+      "selected_at": "2026-12-19T05:12:19.532615+00:00",
+      "generation_id": "174fa1c7-e296-47a8-822e-eab407fce0a5"
+    },
+    {
+      "key": "wikimedia:18145296",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anton_Raphael_Mengs,_The_Triumph_of_History_over_Time_(Allegory_of_the_Museum_Clementinum),_ceiling_fresco_in_the_Camera_dei_Papiri,_Vatican_Library,_1772_-_M0tty.jpg",
+      "sha256": "f66c6899272e23deb12cec3aa7c5246e2ff7fcf51eb3e99daba697e822d24859",
+      "selected_at": "2026-12-19T05:13:39.705249+00:00",
+      "generation_id": "174fa1c7-e296-47a8-822e-eab407fce0a5"
     }
   ]
 }
