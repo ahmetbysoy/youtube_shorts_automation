@@ -73,7 +73,8 @@
     "Balarıları Çiçekleri Elektrik Alanıyla Buluyor! #Shorts",
     "Ay'daki Astronot Ayak İzleri Milyonlarca Yıl Silinmeyecek! #Shorts",
     "Roma Betonları 2 Bin Yıldır Deniz Suyunda Neden Çökmüyor? #Shorts",
-    "Vikingler Kolomb'dan 500 Yıl Önce Amerika'ya Gitti! #Shorts"
+    "Vikingler Kolomb'dan 500 Yıl Önce Amerika'ya Gitti! #Shorts",
+    "224 Metre Boyunda Dev Heykel: Rodos Heykeli Nasıldı? #Shorts"
   ],
   "used_records": [
     {
@@ -3930,9 +3931,7 @@
         "yerlesim"
       ],
       "created_at": "2026-12-19T11:57:39.091327+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "224 Metre Boyunda Dev Heykel: Rodos Heykeli Nasıldı? #Shorts",
       "topic": "Tarih",
@@ -3998,9 +3997,8 @@
         "yild",
         "yukselen"
       ],
-      "created_at": "2026-12-19T16:59:58.803199+00:00",
-      "reservation_id": "2fb7459d-4410-4b18-82b2-6bcbe679b637",
-      "run_id": "50514074180:1"
+      "created_at": "2026-12-19T16:59:58.803199+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
