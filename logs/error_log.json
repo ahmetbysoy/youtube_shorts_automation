@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10T23:16:07.022309+00:00",
-    "status": "error",
-    "channel_id": "1",
-    "stage": "upload"
-  },
-  {
     "timestamp": "2026-12-11T01:40:07.451577+00:00",
     "status": "error",
     "channel_id": "1",
@@ -379,5 +373,14 @@
     "status": "error",
     "channel_id": "1",
     "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-20T06:17:46.738842+00:00",
+    "status": "published",
+    "channel_id": "1",
+    "video_id": "wzWp_NNPzj0",
+    "url": "https://youtube.com/shorts/wzWp_NNPzj0",
+    "title": "Nötron Yıldızlarının Çekirdeğinde 'Nükleer Makarna' Var! #Shorts",
+    "visibility": "PUBLIC"
   }
 ]
