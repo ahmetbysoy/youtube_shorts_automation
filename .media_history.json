@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pixabay:184370",
-      "source_url": "https://pixabay.com/videos/search/science%20five/",
-      "sha256": "eed92825d0ca60885090e095501942aba2cffab54d39b4525e8565cbc79fab95",
-      "selected_at": "2026-12-09T15:04:45.657398+00:00",
-      "generation_id": "68d606bd-4da1-4092-8386-e81a43985035"
-    },
-    {
-      "key": "wikimedia:96296955",
-      "source_url": "https://commons.wikimedia.org/wiki/File:EPIC_Observations_of_Ice_in_Earth%27s_Atmosphere_YN4aSHc0n0w.webm",
-      "sha256": "7a3b77b2fdf858a866189044daf01907060230dfd2e593edc6a6a70e68269555",
-      "selected_at": "2026-12-09T15:06:07.526312+00:00",
-      "generation_id": "68d606bd-4da1-4092-8386-e81a43985035"
-    },
-    {
-      "key": "wikimedia:166203178",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Multiwavelength_Vertical_Video_(SVS14798_-_reel_crab_v4).webm",
-      "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
-      "selected_at": "2026-12-09T15:12:30.414678+00:00",
-      "generation_id": "68d606bd-4da1-4092-8386-e81a43985035"
-    },
-    {
-      "key": "wikimedia:199584773",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Collage_of_cutouts_of_star-forming_region_IC_348_(Webb_NIRCam_image)_(weic2619b).webm",
-      "sha256": "21940e8c3e543f5f35b36ce042472d3aedeff99b796d523900c8766c6f16dd53",
-      "selected_at": "2026-12-09T15:16:35.879262+00:00",
-      "generation_id": "68d606bd-4da1-4092-8386-e81a43985035"
-    },
-    {
       "key": "pexels:15130070",
       "source_url": "https://www.pexels.com/search/videos/history%20five/",
       "sha256": "c782377f67c5ae3f3acb8c436f77947e1254fac7dfe16ab877dcafba52359a25",
@@ -1400,6 +1372,34 @@
       "sha256": "1cac79bf0a16bc4f9429d240b039e3faaab81b3ffd2b400dc612c21b2957d8dd",
       "selected_at": "2026-12-19T17:05:32.638329+00:00",
       "generation_id": "34389576-0934-4328-bdf6-200d890a5318"
+    },
+    {
+      "key": "pixabay:103434",
+      "source_url": "https://pixabay.com/videos/search/science%20strong/",
+      "sha256": "9c2043b3ca7acc1a12506efb9f1c335dbfedb053b7f425085ff272274f85fd6a",
+      "selected_at": "2026-12-20T06:13:02.041733+00:00",
+      "generation_id": "338de6b7-ea1a-43d2-9beb-36ea0d1eef62"
+    },
+    {
+      "key": "pixabay:192906",
+      "source_url": "https://pixabay.com/videos/search/neutron%20star%20cosmos/",
+      "sha256": "e11f55f603cd0281524533c79aad58f916440920cab5efabf564720259272b13",
+      "selected_at": "2026-12-20T06:13:49.226887+00:00",
+      "generation_id": "338de6b7-ea1a-43d2-9beb-36ea0d1eef62"
+    },
+    {
+      "key": "wikimedia:177174256",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Birmingham_proton_synchrotron_01.jpg",
+      "sha256": "62c6d7a7a452b6ccae175c9887da4e73f6cb13e07583a885fea6c17b697a950d",
+      "selected_at": "2026-12-20T06:14:10.840478+00:00",
+      "generation_id": "338de6b7-ea1a-43d2-9beb-36ea0d1eef62"
+    },
+    {
+      "key": "pixabay:174453",
+      "source_url": "https://pixabay.com/videos/search/supernova%20explosion%20space/",
+      "sha256": "0db3ce241d20ac798ee4fce408a84ac65f157a257468658ebf014af169a31c81",
+      "selected_at": "2026-12-20T06:15:04.202534+00:00",
+      "generation_id": "338de6b7-ea1a-43d2-9beb-36ea0d1eef62"
     }
   ]
 }
