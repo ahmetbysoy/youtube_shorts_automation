@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "pexels:11805191",
-      "source_url": "https://www.pexels.com/search/videos/gas%20giant%20clouds/",
-      "sha256": "c7908e6c7f156eec2dd655f9e9fe37801ad767398cbcb67f30bf58e82e75e3b1",
-      "selected_at": "2026-12-09T21:41:19.954138+00:00",
-      "generation_id": "fbf20404-55c5-4eb0-be81-2b6a65e64028"
-    },
-    {
-      "key": "pexels:8512873",
-      "source_url": "https://www.pexels.com/search/videos/science%20three/",
-      "sha256": "dc7c93db34adfba8f03570a787b9d536a4b70770855e318cf99b45d112fe1167",
-      "selected_at": "2026-12-09T21:42:47.577250+00:00",
-      "generation_id": "fbf20404-55c5-4eb0-be81-2b6a65e64028"
-    },
-    {
-      "key": "wikimedia:97334900",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Hubble_Probes_Storm_Systems_on_Jupiter_(49887088206).jpg",
-      "sha256": "9b7535bb9919fc79f00ba6518ca6bffaf2605aa17c386ba9dc3d5b7791c2aeb1",
-      "selected_at": "2026-12-09T21:43:29.898162+00:00",
-      "generation_id": "fbf20404-55c5-4eb0-be81-2b6a65e64028"
-    },
-    {
-      "key": "wikimedia:66962320",
-      "source_url": "https://commons.wikimedia.org/wiki/File:An_extrasolar_planet_orbiting_a_star.webm",
-      "sha256": "999b4b4c4553cbe4b1e917b1ca8c00552737966a30554613c56de642fd312367",
-      "selected_at": "2026-12-09T21:44:26.392867+00:00",
-      "generation_id": "fbf20404-55c5-4eb0-be81-2b6a65e64028"
-    },
-    {
       "key": "wikimedia:151568999",
       "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_16_Lands_in_the_Lunar_Highlands_(SVS4989_-_apollo16_youtubehd).webm",
       "sha256": "8bc501b19ecc4998eb851626168a1d17b4e47618ade2b9c6f1a0e14e165d7f90",
@@ -1400,6 +1372,34 @@
       "sha256": "c3c9939a56aeb7937a04193384a398a65757aaa63ee04584339263dcec4843e3",
       "selected_at": "2026-12-20T08:04:34.903814+00:00",
       "generation_id": "efc269d8-a7bd-4841-9ad6-bde5603893f0"
+    },
+    {
+      "key": "wikimedia:168193969",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_banana_tree!.jpg",
+      "sha256": "67e9a267346e640e51914c69cb06e91173436936282040d6627c25846e918b6a",
+      "selected_at": "2026-12-20T20:03:33.222065+00:00",
+      "generation_id": "b91bbe83-7451-4a2b-9049-0b4b472d1894"
+    },
+    {
+      "key": "pixabay:208899",
+      "source_url": "https://pixabay.com/videos/search/atomic%20physics%20visualization/",
+      "sha256": "c3c23ac460eb9ff4c7c2b9afd52dba87f55c34a1e83b8048f8cbe5ee6594c6e8",
+      "selected_at": "2026-12-20T20:04:48.269895+00:00",
+      "generation_id": "b91bbe83-7451-4a2b-9049-0b4b472d1894"
+    },
+    {
+      "key": "pixabay:1019",
+      "source_url": "https://pixabay.com/videos/search/science%20banana/",
+      "sha256": "654a0c6d07f1a5906ebe9f738fd936b36e7e2762ac9ac014ee597a9c93bd48cb",
+      "selected_at": "2026-12-20T20:05:46.576607+00:00",
+      "generation_id": "b91bbe83-7451-4a2b-9049-0b4b472d1894"
+    },
+    {
+      "key": "wikimedia:112970545",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Banana_vascular_bundles.jpg",
+      "sha256": "72785994e335fbc133df6c26e785b5cdba4b6071d504ca19e2e9419be09c776c",
+      "selected_at": "2026-12-20T20:06:02.327228+00:00",
+      "generation_id": "b91bbe83-7451-4a2b-9049-0b4b472d1894"
     }
   ]
 }
