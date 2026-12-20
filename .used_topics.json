@@ -75,7 +75,8 @@
     "Roma Betonları 2 Bin Yıldır Deniz Suyunda Neden Çökmüyor? #Shorts",
     "Vikingler Kolomb'dan 500 Yıl Önce Amerika'ya Gitti! #Shorts",
     "224 Metre Boyunda Dev Heykel: Rodos Heykeli Nasıldı? #Shorts",
-    "Nötron Yıldızlarının Çekirdeğinde 'Nükleer Makarna' Var! #Shorts"
+    "Nötron Yıldızlarının Çekirdeğinde 'Nükleer Makarna' Var! #Shorts",
+    "Her Yıl 40.000 Ton Uzay Tozu Dünya'ya Yağıyor! #Shorts"
   ],
   "used_records": [
     {
@@ -4060,9 +4061,7 @@
         "yildiz"
       ],
       "created_at": "2026-12-20T06:12:03.476587+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "Her Yıl 40.000 Ton Uzay Tozu Dünya'ya Yağıyor! #Shorts",
       "topic": "Bilim",
@@ -4126,9 +4125,8 @@
         "yaniyor",
         "year"
       ],
-      "created_at": "2026-12-20T08:01:21.819018+00:00",
-      "reservation_id": "c4f3e5c2-b400-4753-bfed-8afc637f35a2",
-      "run_id": "50599159358:1"
+      "created_at": "2026-12-20T08:01:21.819018+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
