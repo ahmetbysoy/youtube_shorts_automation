@@ -1,15 +1,15 @@
 {
-  "scraped_at": "2026-12-19T11:27:20.598Z",
+  "scraped_at": "2026-12-20T11:35:12.703Z",
   "channel_id": "UCBZVbwc7s7TeUCcOaN58oHQ",
   "videos_analyzed": 15,
   "duplicates_removed": 0,
   "status": "ok",
-  "winning_topic": "Bilim",
+  "winning_topic": "Tarih",
   "boost_active": false,
-  "boost_reason": "insufficient_sample(top=11,second=1)",
+  "boost_reason": "insufficient_sample(top=1,second=11)",
   "outperformance_ratio": 1.04,
   "discarded_topics": [],
-  "optimization_directive": "En yüksek skor 'Bilim' görünse de örneklem küçük (n=11); agresif kategori kayması YAPILMIYOR, dengeli dağılım korunuyor.",
+  "optimization_directive": "En yüksek skor 'Tarih' görünse de örneklem küçük (n=1); agresif kategori kayması YAPILMIYOR, dengeli dağılım korunuyor.",
   "data_quality": {
     "avg_view_duration_available_count": 0,
     "avg_view_duration_total": 15,
@@ -18,51 +18,60 @@
   },
   "topic_scores": [
     {
-      "niche": "Bilim",
-      "video_count": 11,
-      "avg_views": 942.09,
-      "avg_view_duration_sec": null,
-      "avg_view_duration_sample_size": 0,
-      "avg_score": 942.09,
-      "statistically_reliable": true
-    },
-    {
       "niche": "Tarih",
       "video_count": 1,
-      "avg_views": 908,
+      "avg_views": 1011,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 908,
+      "avg_score": 1011,
       "statistically_reliable": false
+    },
+    {
+      "niche": "Bilim",
+      "video_count": 11,
+      "avg_views": 972.73,
+      "avg_view_duration_sec": null,
+      "avg_view_duration_sample_size": 0,
+      "avg_score": 972.73,
+      "statistically_reliable": true
     },
     {
       "niche": "Uzay",
       "video_count": 3,
-      "avg_views": 841.67,
+      "avg_views": 875,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 841.67,
+      "avg_score": 875,
       "statistically_reliable": false
     }
   ],
   "recent_videos": [
     {
+      "videoId": "fd958pn0r6g",
+      "title": "Dünyanın En Derin Noktasında Plastik Torba Bulundu! #Shorts",
+      "niche": "Bilim",
+      "views": 1224,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 1224
+    },
+    {
       "videoId": "Eha-Yl2P5wM",
       "title": "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts",
       "niche": "Bilim",
-      "views": 1209,
+      "views": 1213,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1209
+      "compositeScore": 1213
     },
     {
       "videoId": "EaCRDx7skVg",
       "title": "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts",
       "niche": "Uzay",
-      "views": 1202,
+      "views": 1204,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1202
+      "compositeScore": 1204
     },
     {
       "videoId": "c-lIH0d51y0",
@@ -83,67 +92,58 @@
       "compositeScore": 1131
     },
     {
-      "videoId": "fd958pn0r6g",
-      "title": "Dünyanın En Derin Noktasında Plastik Torba Bulundu! #Shorts",
-      "niche": "Bilim",
-      "views": 1125,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 1125
-    },
-    {
-      "videoId": "QVgM4EQLB1Q",
-      "title": "Osmanlı Padişahı Hüküm Sürdüğü Ülkelerin Hiçbirini Görmedi! #Shorts",
-      "niche": "Bilim",
-      "views": 990,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 990
-    },
-    {
-      "videoId": "MD6zXa43Msc",
-      "title": "Jüpiter'in Kırmızı Leke Fırtınası Dünya'dan Daha Büyük! #Shorts",
-      "niche": "Bilim",
-      "views": 932,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 932
-    },
-    {
-      "videoId": "7dH9h065zv0",
-      "title": "Yazısız İmparatorluk İnkalar Düğümlerle Nasıl Hesap Yaptı? #Shorts",
-      "niche": "Bilim",
-      "views": 921,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 921
-    },
-    {
       "videoId": "mHw7esPaBWM",
       "title": "Bukalemunlar Kamuflaj İçin Değil, Duygularını Anlatmak İçin Renk Değiştirir! #Shorts",
       "niche": "Tarih",
-      "views": 908,
+      "views": 1011,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 908
-    },
-    {
-      "videoId": "Sul-6pPa0Dg",
-      "title": "Kıtalar Tırnaklarımızın Uzama Hızıyla Hareket Ediyor! #Shorts",
-      "niche": "Bilim",
-      "views": 904,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 904
+      "compositeScore": 1011
     },
     {
       "videoId": "XYiA1vC44OA",
       "title": "Uzayda Ağlarsanız Gözyaşlarınız Düşmez! #Shorts",
       "niche": "Uzay",
-      "views": 901,
+      "views": 999,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 901
+      "compositeScore": 999
+    },
+    {
+      "videoId": "QVgM4EQLB1Q",
+      "title": "Osmanlı Padişahı Hüküm Sürdüğü Ülkelerin Hiçbirini Görmedi! #Shorts",
+      "niche": "Bilim",
+      "views": 991,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 991
+    },
+    {
+      "videoId": "7dH9h065zv0",
+      "title": "Yazısız İmparatorluk İnkalar Düğümlerle Nasıl Hesap Yaptı? #Shorts",
+      "niche": "Bilim",
+      "views": 975,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 975
+    },
+    {
+      "videoId": "MD6zXa43Msc",
+      "title": "Jüpiter'in Kırmızı Leke Fırtınası Dünya'dan Daha Büyük! #Shorts",
+      "niche": "Bilim",
+      "views": 961,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 961
+    },
+    {
+      "videoId": "Sul-6pPa0Dg",
+      "title": "Kıtalar Tırnaklarımızın Uzama Hızıyla Hareket Ediyor! #Shorts",
+      "niche": "Bilim",
+      "views": 909,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 909
     },
     {
       "videoId": "yKvNJW7p32g",
@@ -158,10 +158,19 @@
       "videoId": "8J0kcW7QR9M",
       "title": "Sıfırın Altında 271 Derecede Kavanozdan Tırmanıp Kaçan Sıvı Helyum! #Shorts",
       "niche": "Bilim",
-      "views": 684,
+      "views": 686,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 684
+      "compositeScore": 686
+    },
+    {
+      "videoId": "kXCUCWP-bAw",
+      "title": "Balarıları Çiçekleri Elektrik Alanıyla Buluyor! #Shorts",
+      "niche": "Bilim",
+      "views": 514,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 514
     },
     {
       "videoId": "PRG8Z_DDrug",
@@ -171,15 +180,6 @@
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
       "compositeScore": 422
-    },
-    {
-      "videoId": "ySxdvDtGBpo",
-      "title": "Ağaçlar Yer Altındaki Mantar Ağıyla Birbirine Haber Gönderir! #Shorts",
-      "niche": "Bilim",
-      "views": 371,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 371
     }
   ]
 }
