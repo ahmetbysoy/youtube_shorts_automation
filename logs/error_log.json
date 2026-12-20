@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-12-11T12:16:46.108987+00:00",
-    "status": "error",
-    "channel_id": "1",
-    "stage": "upload"
-  },
-  {
     "timestamp": "2026-12-11T15:12:49.741958+00:00",
     "status": "error",
     "channel_id": "1",
@@ -385,5 +379,11 @@
     "url": "https://youtube.com/shorts/Am0OJ4EIohM",
     "title": "Her Yıl 40.000 Ton Uzay Tozu Dünya'ya Yağıyor! #Shorts",
     "visibility": "PUBLIC"
+  },
+  {
+    "timestamp": "2026-12-20T12:06:31.190093+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
   }
 ]
