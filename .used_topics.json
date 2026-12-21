@@ -76,7 +76,8 @@
     "Vikingler Kolomb'dan 500 Yıl Önce Amerika'ya Gitti! #Shorts",
     "224 Metre Boyunda Dev Heykel: Rodos Heykeli Nasıldı? #Shorts",
     "Nötron Yıldızlarının Çekirdeğinde 'Nükleer Makarna' Var! #Shorts",
-    "Her Yıl 40.000 Ton Uzay Tozu Dünya'ya Yağıyor! #Shorts"
+    "Her Yıl 40.000 Ton Uzay Tozu Dünya'ya Yağıyor! #Shorts",
+    "Çin İmparatorunu Korumak İçin Yapılan 8 Bin Toprak Asker! #Shorts"
   ],
   "used_records": [
     {
@@ -4126,9 +4127,7 @@
         "year"
       ],
       "created_at": "2026-12-20T08:01:21.819018+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "Çin İmparatorunu Korumak İçin Yapılan 8 Bin Toprak Asker! #Shorts",
       "topic": "Tarih",
@@ -4197,9 +4196,8 @@
         "yerin",
         "yuzyild"
       ],
-      "created_at": "2026-12-21T23:01:19.769803+00:00",
-      "reservation_id": "e674dcd8-d78c-4a86-a80f-780278a3e072",
-      "run_id": "50920035593:1"
+      "created_at": "2026-12-21T23:01:19.769803+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
