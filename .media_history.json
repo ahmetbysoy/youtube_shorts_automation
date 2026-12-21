@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:151568999",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_16_Lands_in_the_Lunar_Highlands_(SVS4989_-_apollo16_youtubehd).webm",
-      "sha256": "8bc501b19ecc4998eb851626168a1d17b4e47618ade2b9c6f1a0e14e165d7f90",
-      "selected_at": "2026-12-10T05:49:30.360790+00:00",
-      "generation_id": "69f2da0d-ca79-44fb-a61d-d4d965fd63f0"
-    },
-    {
-      "key": "wikimedia:151331093",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Mons_Mouton,_a_Newly_Named_Lunar_Mountain_(SVS5074_-_mouton_earthrise_2160p30).webm",
-      "sha256": "34ad31b50c5abdbcc8ff81eca3d49644ad3a7ba8258d519675cccda97928d479",
-      "selected_at": "2026-12-10T05:50:23.236664+00:00",
-      "generation_id": "69f2da0d-ca79-44fb-a61d-d4d965fd63f0"
-    },
-    {
-      "key": "wikimedia:83468271",
-      "source_url": "https://commons.wikimedia.org/wiki/File:HPV_Vaccine-_A_Pediatrician%27s_Recommendation.webm",
-      "sha256": "652e40328971fae3dbc945ffaf6437fd25568d52f7c37e2594112cc7f79d57dd",
-      "selected_at": "2026-12-10T05:51:18.987706+00:00",
-      "generation_id": "69f2da0d-ca79-44fb-a61d-d4d965fd63f0"
-    },
-    {
-      "key": "wikimedia:3847764",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg",
-      "sha256": "24df7374a24fce00ee56cafc543d6c3f4407940f4976e8486673898e39e60cc3",
-      "selected_at": "2026-12-10T05:52:37.845048+00:00",
-      "generation_id": "69f2da0d-ca79-44fb-a61d-d4d965fd63f0"
-    },
-    {
       "key": "wikimedia:187787778",
       "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_II_(Artemis_II_Science_-_AVATAR_Horizontal_Video).webm",
       "sha256": "f8f3592f4aff82927bcf45a77f0c1c79c9a2b68458b2dcc2ae1bea5566c2b97b",
@@ -1400,6 +1372,34 @@
       "sha256": "72785994e335fbc133df6c26e785b5cdba4b6071d504ca19e2e9419be09c776c",
       "selected_at": "2026-12-20T20:06:02.327228+00:00",
       "generation_id": "b91bbe83-7451-4a2b-9049-0b4b472d1894"
+    },
+    {
+      "key": "pixabay:154625",
+      "source_url": "https://pixabay.com/videos/search/terracotta%20warriors%20china/",
+      "sha256": "d81fde1c04c69bc9a0138d4757f0cfe9348333ea3d6e7f8ab4bb4bcbd8886b5b",
+      "selected_at": "2026-12-21T23:02:42.674357+00:00",
+      "generation_id": "ac343bfc-6cf6-459a-9803-3f4eec94ec28"
+    },
+    {
+      "key": "pixabay:17737",
+      "source_url": "https://pixabay.com/videos/search/history%20china/",
+      "sha256": "58aed67f261b6e1eae1d7fdde13f4bc530c57fba597b668d99548c5cef6fa7d7",
+      "selected_at": "2026-12-21T23:03:31.893242+00:00",
+      "generation_id": "ac343bfc-6cf6-459a-9803-3f4eec94ec28"
+    },
+    {
+      "key": "wikimedia:195837036",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Army_engineer_history_in_concrete_(956607).webm",
+      "sha256": "c46115c91526511c2649e8d8cefb6084a176b8bc6cea21f999da2f7bac22878d",
+      "selected_at": "2026-12-21T23:04:24.544385+00:00",
+      "generation_id": "ac343bfc-6cf6-459a-9803-3f4eec94ec28"
+    },
+    {
+      "key": "pixabay:126815",
+      "source_url": "https://pixabay.com/videos/search/imperial%20tomb%20museum/",
+      "sha256": "a73c1018bd5101a190c203569d7a9cb34ccd9cc9a053813329e4e0ba463d4b0b",
+      "selected_at": "2026-12-21T23:05:19.804182+00:00",
+      "generation_id": "ac343bfc-6cf6-459a-9803-3f4eec94ec28"
     }
   ]
 }
