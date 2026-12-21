@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-20T11:35:12.703Z",
+  "scraped_at": "2026-12-21T14:07:43.327Z",
   "channel_id": "UCBZVbwc7s7TeUCcOaN58oHQ",
   "videos_analyzed": 15,
   "duplicates_removed": 0,
@@ -7,7 +7,7 @@
   "winning_topic": "Tarih",
   "boost_active": false,
   "boost_reason": "insufficient_sample(top=1,second=11)",
-  "outperformance_ratio": 1.04,
+  "outperformance_ratio": 1.02,
   "discarded_topics": [],
   "optimization_directive": "En yüksek skor 'Tarih' görünse de örneklem küçük (n=1); agresif kategori kayması YAPILMIYOR, dengeli dağılım korunuyor.",
   "data_quality": {
@@ -20,28 +20,28 @@
     {
       "niche": "Tarih",
       "video_count": 1,
-      "avg_views": 1011,
+      "avg_views": 1005,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 1011,
+      "avg_score": 1005,
       "statistically_reliable": false
     },
     {
       "niche": "Bilim",
       "video_count": 11,
-      "avg_views": 972.73,
+      "avg_views": 981.82,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 972.73,
+      "avg_score": 981.82,
       "statistically_reliable": true
     },
     {
       "niche": "Uzay",
       "video_count": 3,
-      "avg_views": 875,
+      "avg_views": 874.33,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 875,
+      "avg_score": 874.33,
       "statistically_reliable": false
     }
   ],
@@ -95,19 +95,19 @@
       "videoId": "mHw7esPaBWM",
       "title": "Bukalemunlar Kamuflaj İçin Değil, Duygularını Anlatmak İçin Renk Değiştirir! #Shorts",
       "niche": "Tarih",
-      "views": 1011,
+      "views": 1005,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1011
+      "compositeScore": 1005
     },
     {
       "videoId": "XYiA1vC44OA",
       "title": "Uzayda Ağlarsanız Gözyaşlarınız Düşmez! #Shorts",
       "niche": "Uzay",
-      "views": 999,
+      "views": 997,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 999
+      "compositeScore": 997
     },
     {
       "videoId": "QVgM4EQLB1Q",
@@ -119,6 +119,15 @@
       "compositeScore": 991
     },
     {
+      "videoId": "MD6zXa43Msc",
+      "title": "Jüpiter'in Kırmızı Leke Fırtınası Dünya'dan Daha Büyük! #Shorts",
+      "niche": "Bilim",
+      "views": 987,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 987
+    },
+    {
       "videoId": "7dH9h065zv0",
       "title": "Yazısız İmparatorluk İnkalar Düğümlerle Nasıl Hesap Yaptı? #Shorts",
       "niche": "Bilim",
@@ -126,15 +135,6 @@
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
       "compositeScore": 975
-    },
-    {
-      "videoId": "MD6zXa43Msc",
-      "title": "Jüpiter'in Kırmızı Leke Fırtınası Dünya'dan Daha Büyük! #Shorts",
-      "niche": "Bilim",
-      "views": 961,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 961
     },
     {
       "videoId": "Sul-6pPa0Dg",
@@ -149,28 +149,28 @@
       "videoId": "yKvNJW7p32g",
       "title": "Kalbi ve Beyni Olmadan Labirent Çözen Canlı: Cıvık Mantar! #Shorts",
       "niche": "Bilim",
-      "views": 898,
+      "views": 900,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 898
+      "compositeScore": 900
     },
     {
       "videoId": "8J0kcW7QR9M",
       "title": "Sıfırın Altında 271 Derecede Kavanozdan Tırmanıp Kaçan Sıvı Helyum! #Shorts",
       "niche": "Bilim",
-      "views": 686,
+      "views": 688,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 686
+      "compositeScore": 688
     },
     {
       "videoId": "kXCUCWP-bAw",
       "title": "Balarıları Çiçekleri Elektrik Alanıyla Buluyor! #Shorts",
       "niche": "Bilim",
-      "views": 514,
+      "views": 584,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 514
+      "compositeScore": 584
     },
     {
       "videoId": "PRG8Z_DDrug",
