@@ -2,34 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "key": "wikimedia:187787778",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_II_(Artemis_II_Science_-_AVATAR_Horizontal_Video).webm",
-      "sha256": "f8f3592f4aff82927bcf45a77f0c1c79c9a2b68458b2dcc2ae1bea5566c2b97b",
-      "selected_at": "2026-12-10T23:02:17.722197+00:00",
-      "generation_id": "1db5061c-4c55-4e69-98e3-db7d602d5d2c"
-    },
-    {
-      "key": "wikimedia:96296955",
-      "source_url": "https://commons.wikimedia.org/wiki/File:EPIC_Observations_of_Ice_in_Earth%27s_Atmosphere_YN4aSHc0n0w.webm",
-      "sha256": "7a3b77b2fdf858a866189044daf01907060230dfd2e593edc6a6a70e68269555",
-      "selected_at": "2026-12-10T23:03:06.446301+00:00",
-      "generation_id": "1db5061c-4c55-4e69-98e3-db7d602d5d2c"
-    },
-    {
-      "key": "wikimedia:166203178",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Astrophysics_Multiwavelength_Vertical_Video_(SVS14798_-_reel_crab_v4).webm",
-      "sha256": "955359d826d92580bf43f7c4fa6aabc69aec015c60959d2f550da8ebb98dea52",
-      "selected_at": "2026-12-10T23:07:43.336111+00:00",
-      "generation_id": "1db5061c-4c55-4e69-98e3-db7d602d5d2c"
-    },
-    {
-      "key": "wikimedia:199584773",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Collage_of_cutouts_of_star-forming_region_IC_348_(Webb_NIRCam_image)_(weic2619b).webm",
-      "sha256": "21940e8c3e543f5f35b36ce042472d3aedeff99b796d523900c8766c6f16dd53",
-      "selected_at": "2026-12-10T23:12:18.955546+00:00",
-      "generation_id": "1db5061c-4c55-4e69-98e3-db7d602d5d2c"
-    },
-    {
       "key": "wikimedia:151993747",
       "source_url": "https://commons.wikimedia.org/wiki/File:Discovering_Earth%E2%80%99s_Third_Global_Energy_Field_(SVS14628_-_Endurance_SEQ3C_4K).webm",
       "sha256": "f3622c00b61135aff2095c8635d3d3da4eeb72ffc1b77fffbf344fcbd5c8266e",
@@ -1400,6 +1372,34 @@
       "sha256": "a73c1018bd5101a190c203569d7a9cb34ccd9cc9a053813329e4e0ba463d4b0b",
       "selected_at": "2026-12-21T23:05:19.804182+00:00",
       "generation_id": "ac343bfc-6cf6-459a-9803-3f4eec94ec28"
+    },
+    {
+      "key": "pixabay:121737",
+      "source_url": "https://pixabay.com/videos/search/cosmos%20galaxy%20stars/",
+      "sha256": "f4935d31b9494832d987bf6964cfa226dae06493823317d923c4c2ea32ffd4c0",
+      "selected_at": "2026-12-22T15:54:06.564481+00:00",
+      "generation_id": "bb464813-9783-4940-a8d6-dadc9f2183f2"
+    },
+    {
+      "key": "pixabay:191253",
+      "source_url": "https://pixabay.com/videos/search/supernova%20explosion%20nebula/",
+      "sha256": "08ae6bf4f56d35473efe04c8a2d82eccc9cab86595011bd2e5b35a042fc096f5",
+      "selected_at": "2026-12-22T15:54:57.715376+00:00",
+      "generation_id": "bb464813-9783-4940-a8d6-dadc9f2183f2"
+    },
+    {
+      "key": "wikimedia:182691735",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NASA_Supercomputer_Probes_Tangled_Magnetospheres_of_Merging_Neutron_Stars_(SVS14884_-_Poynting_Equatorial_Still).jpg",
+      "sha256": "06269804af9de73cd0a435f7d34fd1b3991ee19fdaf42d0c4c4f9419f0b6a23f",
+      "selected_at": "2026-12-22T15:55:34.019024+00:00",
+      "generation_id": "bb464813-9783-4940-a8d6-dadc9f2183f2"
+    },
+    {
+      "key": "pixabay:131327",
+      "source_url": "https://pixabay.com/videos/search/neutron%20star%20pulsar%20space/",
+      "sha256": "e11f55f603cd0281524533c79aad58f916440920cab5efabf564720259272b13",
+      "selected_at": "2026-12-22T15:56:16.212602+00:00",
+      "generation_id": "bb464813-9783-4940-a8d6-dadc9f2183f2"
     }
   ]
 }
