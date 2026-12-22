@@ -77,7 +77,8 @@
     "224 Metre Boyunda Dev Heykel: Rodos Heykeli Nasıldı? #Shorts",
     "Nötron Yıldızlarının Çekirdeğinde 'Nükleer Makarna' Var! #Shorts",
     "Her Yıl 40.000 Ton Uzay Tozu Dünya'ya Yağıyor! #Shorts",
-    "Çin İmparatorunu Korumak İçin Yapılan 8 Bin Toprak Asker! #Shorts"
+    "Çin İmparatorunu Korumak İçin Yapılan 8 Bin Toprak Asker! #Shorts",
+    "Bir Çay Kaşığı Nötron Yıldızı 1 Milyar Ton Çeker! #Shorts"
   ],
   "used_records": [
     {
@@ -4197,9 +4198,7 @@
         "yuzyild"
       ],
       "created_at": "2026-12-21T23:01:19.769803+00:00"
-    }
-  ],
-  "pending": [
+    },
     {
       "title": "Bir Çay Kaşığı Nötron Yıldızı 1 Milyar Ton Çeker! #Shorts",
       "topic": "Bilim",
@@ -4265,9 +4264,8 @@
         "yildiz",
         "yok"
       ],
-      "created_at": "2026-12-22T15:52:40.770714+00:00",
-      "reservation_id": "bb73c968-c92f-41a4-8fb1-eaea57196843",
-      "run_id": "51100859950:1"
+      "created_at": "2026-12-22T15:52:40.770714+00:00"
     }
-  ]
+  ],
+  "pending": []
 }
