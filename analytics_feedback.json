@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-21T14:07:43.327Z",
+  "scraped_at": "2026-12-22T13:26:02.353Z",
   "channel_id": "UCBZVbwc7s7TeUCcOaN58oHQ",
   "videos_analyzed": 15,
   "duplicates_removed": 0,
@@ -20,19 +20,19 @@
     {
       "niche": "Tarih",
       "video_count": 1,
-      "avg_views": 1005,
+      "avg_views": 1004,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 1005,
+      "avg_score": 1004,
       "statistically_reliable": false
     },
     {
       "niche": "Bilim",
       "video_count": 11,
-      "avg_views": 981.82,
+      "avg_views": 982.09,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 981.82,
+      "avg_score": 982.09,
       "statistically_reliable": true
     },
     {
@@ -59,10 +59,10 @@
       "videoId": "Eha-Yl2P5wM",
       "title": "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts",
       "niche": "Bilim",
-      "views": 1213,
+      "views": 1216,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1213
+      "compositeScore": 1216
     },
     {
       "videoId": "EaCRDx7skVg",
@@ -95,10 +95,10 @@
       "videoId": "mHw7esPaBWM",
       "title": "Bukalemunlar Kamuflaj İçin Değil, Duygularını Anlatmak İçin Renk Değiştirir! #Shorts",
       "niche": "Tarih",
-      "views": 1005,
+      "views": 1004,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1005
+      "compositeScore": 1004
     },
     {
       "videoId": "XYiA1vC44OA",
@@ -113,19 +113,19 @@
       "videoId": "QVgM4EQLB1Q",
       "title": "Osmanlı Padişahı Hüküm Sürdüğü Ülkelerin Hiçbirini Görmedi! #Shorts",
       "niche": "Bilim",
-      "views": 991,
+      "views": 992,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 991
+      "compositeScore": 992
     },
     {
       "videoId": "MD6zXa43Msc",
       "title": "Jüpiter'in Kırmızı Leke Fırtınası Dünya'dan Daha Büyük! #Shorts",
       "niche": "Bilim",
-      "views": 987,
+      "views": 988,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 987
+      "compositeScore": 988
     },
     {
       "videoId": "7dH9h065zv0",
@@ -158,19 +158,19 @@
       "videoId": "8J0kcW7QR9M",
       "title": "Sıfırın Altında 271 Derecede Kavanozdan Tırmanıp Kaçan Sıvı Helyum! #Shorts",
       "niche": "Bilim",
-      "views": 688,
+      "views": 689,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 688
+      "compositeScore": 689
     },
     {
       "videoId": "kXCUCWP-bAw",
       "title": "Balarıları Çiçekleri Elektrik Alanıyla Buluyor! #Shorts",
       "niche": "Bilim",
-      "views": 584,
+      "views": 581,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 584
+      "compositeScore": 581
     },
     {
       "videoId": "PRG8Z_DDrug",
