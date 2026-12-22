@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-12-14T22:33:51.722491+00:00",
-    "status": "error",
-    "channel_id": "1",
-    "stage": "upload"
-  },
-  {
     "timestamp": "2026-12-15T05:15:11.404619+00:00",
     "status": "error",
     "channel_id": "1",
@@ -388,5 +382,14 @@
     "status": "error",
     "channel_id": "1",
     "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-22T15:59:04.956302+00:00",
+    "status": "published",
+    "channel_id": "1",
+    "video_id": "LB5-G9OpEPc",
+    "url": "https://youtube.com/shorts/LB5-G9OpEPc",
+    "title": "Bir Çay Kaşığı Nötron Yıldızı 1 Milyar Ton Çeker! #Shorts",
+    "visibility": "PUBLIC"
   }
 ]
