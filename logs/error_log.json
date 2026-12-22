@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-12-14T02:08:35.828130+00:00",
-    "status": "error",
-    "channel_id": "1",
-    "stage": "upload"
-  },
-  {
     "timestamp": "2026-12-14T05:12:46.804192+00:00",
     "status": "error",
     "channel_id": "1",
@@ -388,5 +382,11 @@
     "url": "https://youtube.com/shorts/wmJxK-fJE9o",
     "title": "Çin İmparatorunu Korumak İçin Yapılan 8 Bin Toprak Asker! #Shorts",
     "visibility": "PUBLIC"
+  },
+  {
+    "timestamp": "2026-12-22T01:35:25.160131+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
   }
 ]
