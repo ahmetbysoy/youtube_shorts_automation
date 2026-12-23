@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-15T16:59:22.679475+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "P-zuZX7DzLU",
-    "url": "https://youtube.com/shorts/P-zuZX7DzLU",
-    "title": "Uzaylılara Gönderilen Altın Mektup: Voyager Plağı! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-16T01:52:04.371029+00:00",
     "status": "published",
     "channel_id": "1",
@@ -388,6 +379,12 @@
   },
   {
     "timestamp": "2026-12-23T02:17:10.763382+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-23T10:13:33.090177+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
