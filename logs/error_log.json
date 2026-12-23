@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16T01:52:04.371029+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "c-lIH0d51y0",
-    "url": "https://youtube.com/shorts/c-lIH0d51y0",
-    "title": "Örümcek İpeği Çelikten Daha Güçlüdür! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-16T07:11:44.039939+00:00",
     "status": "published",
     "channel_id": "1",
@@ -385,6 +376,12 @@
   },
   {
     "timestamp": "2026-12-23T10:13:33.090177+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-23T17:16:49.142520+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
