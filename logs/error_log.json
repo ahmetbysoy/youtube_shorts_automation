@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16T07:11:44.039939+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "SOE2ndTpP7c",
-    "url": "https://youtube.com/shorts/SOE2ndTpP7c",
-    "title": "Çölün Ortasında 2 Bin Yıllık Kaya Şehri: Petra! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-16T13:10:31.274185+00:00",
     "status": "published",
     "channel_id": "1",
@@ -382,6 +373,12 @@
   },
   {
     "timestamp": "2026-12-23T17:16:49.142520+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-23T22:54:33.120094+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
