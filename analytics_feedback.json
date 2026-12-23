@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22T13:26:02.353Z",
+  "scraped_at": "2026-12-23T13:02:36.920Z",
   "channel_id": "UCBZVbwc7s7TeUCcOaN58oHQ",
   "videos_analyzed": 15,
   "duplicates_removed": 0,
@@ -7,7 +7,7 @@
   "winning_topic": "Tarih",
   "boost_active": false,
   "boost_reason": "insufficient_sample(top=1,second=11)",
-  "outperformance_ratio": 1.02,
+  "outperformance_ratio": 1.11,
   "discarded_topics": [],
   "optimization_directive": "En yüksek skor 'Tarih' görünse de örneklem küçük (n=1); agresif kategori kayması YAPILMIYOR, dengeli dağılım korunuyor.",
   "data_quality": {
@@ -20,19 +20,19 @@
     {
       "niche": "Tarih",
       "video_count": 1,
-      "avg_views": 1004,
+      "avg_views": 1003,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 1004,
+      "avg_score": 1003,
       "statistically_reliable": false
     },
     {
       "niche": "Bilim",
       "video_count": 11,
-      "avg_views": 982.09,
+      "avg_views": 907.27,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 982.09,
+      "avg_score": 907.27,
       "statistically_reliable": true
     },
     {
@@ -59,10 +59,10 @@
       "videoId": "Eha-Yl2P5wM",
       "title": "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts",
       "niche": "Bilim",
-      "views": 1216,
+      "views": 1219,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1216
+      "compositeScore": 1219
     },
     {
       "videoId": "EaCRDx7skVg",
@@ -72,15 +72,6 @@
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
       "compositeScore": 1204
-    },
-    {
-      "videoId": "c-lIH0d51y0",
-      "title": "Örümcek İpeği Çelikten Daha Güçlüdür! #Shorts",
-      "niche": "Bilim",
-      "views": 1198,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 1198
     },
     {
       "videoId": "SOE2ndTpP7c",
@@ -95,10 +86,10 @@
       "videoId": "mHw7esPaBWM",
       "title": "Bukalemunlar Kamuflaj İçin Değil, Duygularını Anlatmak İçin Renk Değiştirir! #Shorts",
       "niche": "Tarih",
-      "views": 1004,
+      "views": 1003,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1004
+      "compositeScore": 1003
     },
     {
       "videoId": "XYiA1vC44OA",
@@ -140,10 +131,10 @@
       "videoId": "Sul-6pPa0Dg",
       "title": "Kıtalar Tırnaklarımızın Uzama Hızıyla Hareket Ediyor! #Shorts",
       "niche": "Bilim",
-      "views": 909,
+      "views": 910,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 909
+      "compositeScore": 910
     },
     {
       "videoId": "yKvNJW7p32g",
@@ -180,6 +171,15 @@
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
       "compositeScore": 422
+    },
+    {
+      "videoId": "ySxdvDtGBpo",
+      "title": "Ağaçlar Yer Altındaki Mantar Ağıyla Birbirine Haber Gönderir! #Shorts",
+      "niche": "Bilim",
+      "views": 371,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 371
     }
   ]
 }
