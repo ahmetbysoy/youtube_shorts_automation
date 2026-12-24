@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16T22:06:46.573518+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "QVgM4EQLB1Q",
-    "url": "https://youtube.com/shorts/QVgM4EQLB1Q",
-    "title": "Osmanlı Padişahı Hüküm Sürdüğü Ülkelerin Hiçbirini Görmedi! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-17T03:02:29.745701+00:00",
     "status": "published",
     "channel_id": "1",
@@ -370,6 +361,12 @@
   },
   {
     "timestamp": "2026-12-24T11:27:17.377408+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-24T17:16:29.749153+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
