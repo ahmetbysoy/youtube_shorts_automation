@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17T03:02:29.745701+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "yKvNJW7p32g",
-    "url": "https://youtube.com/shorts/yKvNJW7p32g",
-    "title": "Kalbi ve Beyni Olmadan Labirent Çözen Canlı: Cıvık Mantar! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-17T05:59:12.739599+00:00",
     "status": "published",
     "channel_id": "1",
@@ -367,6 +358,12 @@
   },
   {
     "timestamp": "2026-12-24T17:16:29.749153+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-24T22:50:25.149919+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
