@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T13:02:36.920Z",
+  "scraped_at": "2026-12-24T13:11:18.948Z",
   "channel_id": "UCBZVbwc7s7TeUCcOaN58oHQ",
   "videos_analyzed": 15,
   "duplicates_removed": 0,
@@ -29,19 +29,19 @@
     {
       "niche": "Bilim",
       "video_count": 11,
-      "avg_views": 907.27,
+      "avg_views": 907.36,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 907.27,
+      "avg_score": 907.36,
       "statistically_reliable": true
     },
     {
       "niche": "Uzay",
       "video_count": 3,
-      "avg_views": 874.33,
+      "avg_views": 875,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 874.33,
+      "avg_score": 875,
       "statistically_reliable": false
     }
   ],
@@ -59,19 +59,19 @@
       "videoId": "Eha-Yl2P5wM",
       "title": "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts",
       "niche": "Bilim",
-      "views": 1219,
+      "views": 1220,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1219
+      "compositeScore": 1220
     },
     {
       "videoId": "EaCRDx7skVg",
       "title": "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts",
       "niche": "Uzay",
-      "views": 1204,
+      "views": 1206,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1204
+      "compositeScore": 1206
     },
     {
       "videoId": "SOE2ndTpP7c",
