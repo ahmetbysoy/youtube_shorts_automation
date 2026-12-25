@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17T10:36:50.711201+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "8J0kcW7QR9M",
-    "url": "https://youtube.com/shorts/8J0kcW7QR9M",
-    "title": "Sıfırın Altında 271 Derecede Kavanozdan Tırmanıp Kaçan Sıvı Helyum! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-17T13:04:55.214593+00:00",
     "status": "published",
     "channel_id": "1",
@@ -361,6 +352,12 @@
   },
   {
     "timestamp": "2026-12-25T05:50:15.994370+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-25T13:38:34.769364+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
