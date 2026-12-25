@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17T13:04:55.214593+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "fd958pn0r6g",
-    "url": "https://youtube.com/shorts/fd958pn0r6g",
-    "title": "Dünyanın En Derin Noktasında Plastik Torba Bulundu! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-17T17:08:30.674780+00:00",
     "status": "published",
     "channel_id": "1",
@@ -358,6 +349,12 @@
   },
   {
     "timestamp": "2026-12-25T13:38:34.769364+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-25T19:49:44.031285+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
