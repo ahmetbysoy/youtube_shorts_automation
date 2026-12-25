@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-24T13:11:18.948Z",
+  "scraped_at": "2026-12-25T13:00:15.205Z",
   "channel_id": "UCBZVbwc7s7TeUCcOaN58oHQ",
   "videos_analyzed": 15,
   "duplicates_removed": 0,
@@ -7,7 +7,7 @@
   "winning_topic": "Tarih",
   "boost_active": false,
   "boost_reason": "insufficient_sample(top=1,second=11)",
-  "outperformance_ratio": 1.11,
+  "outperformance_ratio": 1.1,
   "discarded_topics": [],
   "optimization_directive": "En yüksek skor 'Tarih' görünse de örneklem küçük (n=1); agresif kategori kayması YAPILMIYOR, dengeli dağılım korunuyor.",
   "data_quality": {
@@ -29,10 +29,10 @@
     {
       "niche": "Bilim",
       "video_count": 11,
-      "avg_views": 907.36,
+      "avg_views": 908.09,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 907.36,
+      "avg_score": 908.09,
       "statistically_reliable": true
     },
     {
@@ -47,6 +47,15 @@
   ],
   "recent_videos": [
     {
+      "videoId": "Eha-Yl2P5wM",
+      "title": "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts",
+      "niche": "Bilim",
+      "views": 1227,
+      "avgViewDurationSec": null,
+      "avgViewDurationAvailable": false,
+      "compositeScore": 1227
+    },
+    {
       "videoId": "fd958pn0r6g",
       "title": "Dünyanın En Derin Noktasında Plastik Torba Bulundu! #Shorts",
       "niche": "Bilim",
@@ -54,15 +63,6 @@
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
       "compositeScore": 1224
-    },
-    {
-      "videoId": "Eha-Yl2P5wM",
-      "title": "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts",
-      "niche": "Bilim",
-      "views": 1220,
-      "avgViewDurationSec": null,
-      "avgViewDurationAvailable": false,
-      "compositeScore": 1220
     },
     {
       "videoId": "EaCRDx7skVg",
@@ -149,10 +149,10 @@
       "videoId": "8J0kcW7QR9M",
       "title": "Sıfırın Altında 271 Derecede Kavanozdan Tırmanıp Kaçan Sıvı Helyum! #Shorts",
       "niche": "Bilim",
-      "views": 689,
+      "views": 690,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 689
+      "compositeScore": 690
     },
     {
       "videoId": "kXCUCWP-bAw",
