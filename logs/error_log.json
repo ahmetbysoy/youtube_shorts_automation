@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17T17:08:30.674780+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "KJd2CigtmPk",
-    "url": "https://youtube.com/shorts/KJd2CigtmPk",
-    "title": "İskenderiye Kütüphanesi Tek Bir Gecede Yanmadı! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-17T19:11:58.365840+00:00",
     "status": "published",
     "channel_id": "1",
@@ -355,6 +346,12 @@
   },
   {
     "timestamp": "2026-12-25T19:49:44.031285+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-25T23:57:48.614129+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
