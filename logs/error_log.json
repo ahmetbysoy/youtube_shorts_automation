@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17T05:59:12.739599+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "ySxdvDtGBpo",
-    "url": "https://youtube.com/shorts/ySxdvDtGBpo",
-    "title": "Ağaçlar Yer Altındaki Mantar Ağıyla Birbirine Haber Gönderir! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-17T10:36:50.711201+00:00",
     "status": "published",
     "channel_id": "1",
@@ -364,6 +355,12 @@
   },
   {
     "timestamp": "2026-12-24T22:50:25.149919+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-25T05:50:15.994370+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
