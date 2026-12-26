@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18T02:36:16.430894+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "wY-TvkIfMKM",
-    "url": "https://youtube.com/shorts/wY-TvkIfMKM",
-    "title": "1816 Yazsız Yıl: Haziran Ayında Neden Kar Yağdı? #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-18T05:39:01.547737+00:00",
     "status": "published",
     "channel_id": "1",
@@ -343,6 +334,12 @@
   },
   {
     "timestamp": "2026-12-26T15:36:44.626431+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-26T18:51:12.424375+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
