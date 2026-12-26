@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17T19:11:58.365840+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "XYiA1vC44OA",
-    "url": "https://youtube.com/shorts/XYiA1vC44OA",
-    "title": "Uzayda Ağlarsanız Gözyaşlarınız Düşmez! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-17T21:40:20.331830+00:00",
     "status": "published",
     "channel_id": "1",
@@ -352,6 +343,12 @@
   },
   {
     "timestamp": "2026-12-25T23:57:48.614129+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-26T05:46:50.500929+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
