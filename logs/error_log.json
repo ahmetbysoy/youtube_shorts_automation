@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18T05:39:01.547737+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "JLy0xftBSW0",
-    "url": "https://youtube.com/shorts/JLy0xftBSW0",
-    "title": "Işık Hızında Giderseniz Zaman Durur! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-18T09:55:15.789491+00:00",
     "status": "published",
     "channel_id": "1",
@@ -340,6 +331,12 @@
   },
   {
     "timestamp": "2026-12-26T18:51:12.424375+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-26T22:06:06.972938+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
