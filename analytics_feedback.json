@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-26T12:22:49.490Z",
+  "scraped_at": "2026-12-27T12:37:15.601Z",
   "channel_id": "UCBZVbwc7s7TeUCcOaN58oHQ",
   "videos_analyzed": 15,
   "duplicates_removed": 0,
@@ -29,19 +29,19 @@
     {
       "niche": "Bilim",
       "video_count": 11,
-      "avg_views": 908.45,
+      "avg_views": 908.64,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 908.45,
+      "avg_score": 908.64,
       "statistically_reliable": true
     },
     {
       "niche": "Uzay",
       "video_count": 3,
-      "avg_views": 875.33,
+      "avg_views": 876,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 875.33,
+      "avg_score": 876,
       "statistically_reliable": false
     }
   ],
@@ -50,10 +50,10 @@
       "videoId": "Eha-Yl2P5wM",
       "title": "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts",
       "niche": "Bilim",
-      "views": 1228,
+      "views": 1229,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1228
+      "compositeScore": 1229
     },
     {
       "videoId": "fd958pn0r6g",
@@ -68,10 +68,10 @@
       "videoId": "EaCRDx7skVg",
       "title": "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts",
       "niche": "Uzay",
-      "views": 1207,
+      "views": 1209,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1207
+      "compositeScore": 1209
     },
     {
       "videoId": "SOE2ndTpP7c",
@@ -149,10 +149,10 @@
       "videoId": "8J0kcW7QR9M",
       "title": "Sıfırın Altında 271 Derecede Kavanozdan Tırmanıp Kaçan Sıvı Helyum! #Shorts",
       "niche": "Bilim",
-      "views": 690,
+      "views": 691,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 690
+      "compositeScore": 691
     },
     {
       "videoId": "kXCUCWP-bAw",
