@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18T18:01:29.406848+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "mHw7esPaBWM",
-    "url": "https://youtube.com/shorts/mHw7esPaBWM",
-    "title": "Bukalemunlar Kamuflaj İçin Değil, Duygularını Anlatmak İçin Renk Değiştirir! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-18T22:05:14.643198+00:00",
     "status": "published",
     "channel_id": "1",
@@ -328,6 +319,12 @@
   },
   {
     "timestamp": "2026-12-27T13:06:12.074619+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-27T16:06:15.169074+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
