@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18T12:45:19.587951+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "zRFsykELf48",
-    "url": "https://youtube.com/shorts/zRFsykELf48",
-    "title": "Beyin Ağrıyı Hissedemez, Ağrıyı Siz Hissedersiniz! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-18T13:56:32.403344+00:00",
     "status": "published",
     "channel_id": "1",
@@ -334,6 +325,12 @@
   },
   {
     "timestamp": "2026-12-27T05:37:14.089084+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-27T08:45:31.259045+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
