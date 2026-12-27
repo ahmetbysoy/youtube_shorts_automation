@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18T23:47:46.262506+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "kXCUCWP-bAw",
-    "url": "https://youtube.com/shorts/kXCUCWP-bAw",
-    "title": "Balarıları Çiçekleri Elektrik Alanıyla Buluyor! #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-19T02:45:41.578276+00:00",
     "status": "published",
     "channel_id": "1",
@@ -322,6 +313,12 @@
   },
   {
     "timestamp": "2026-12-27T18:53:09.950652+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-27T22:58:34.405913+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
