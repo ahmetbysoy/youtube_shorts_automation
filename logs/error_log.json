@@ -1,14 +1,5 @@
 [
   {
-    "timestamp": "2026-12-19T05:16:48.209714+00:00",
-    "status": "published",
-    "channel_id": "1",
-    "video_id": "RsY5rLkYbAY",
-    "url": "https://youtube.com/shorts/RsY5rLkYbAY",
-    "title": "Roma Betonları 2 Bin Yıldır Deniz Suyunda Neden Çökmüyor? #Shorts",
-    "visibility": "PUBLIC"
-  },
-  {
     "timestamp": "2026-12-19T07:50:16.365679+00:00",
     "status": "error",
     "channel_id": "1",
@@ -316,6 +307,12 @@
   },
   {
     "timestamp": "2026-12-28T02:56:39.537831+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-28T06:12:41.679170+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
