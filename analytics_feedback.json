@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-28T15:29:47.425Z",
+  "scraped_at": "2026-12-29T14:29:38.740Z",
   "channel_id": "UCBZVbwc7s7TeUCcOaN58oHQ",
   "videos_analyzed": 15,
   "duplicates_removed": 0,
@@ -29,10 +29,10 @@
     {
       "niche": "Bilim",
       "video_count": 11,
-      "avg_views": 908.64,
+      "avg_views": 909,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 908.64,
+      "avg_score": 909,
       "statistically_reliable": true
     },
     {
@@ -50,19 +50,19 @@
       "videoId": "Eha-Yl2P5wM",
       "title": "Mantis Karidesi Kaynar Su Çıkaran Yumruk Atar! #Shorts",
       "niche": "Bilim",
-      "views": 1229,
+      "views": 1230,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1229
+      "compositeScore": 1230
     },
     {
       "videoId": "fd958pn0r6g",
       "title": "Dünyanın En Derin Noktasında Plastik Torba Bulundu! #Shorts",
       "niche": "Bilim",
-      "views": 1224,
+      "views": 1225,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1224
+      "compositeScore": 1225
     },
     {
       "videoId": "EaCRDx7skVg",
@@ -131,10 +131,10 @@
       "videoId": "Sul-6pPa0Dg",
       "title": "Kıtalar Tırnaklarımızın Uzama Hızıyla Hareket Ediyor! #Shorts",
       "niche": "Bilim",
-      "views": 913,
+      "views": 915,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 913
+      "compositeScore": 915
     },
     {
       "videoId": "yKvNJW7p32g",
