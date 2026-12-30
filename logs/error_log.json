@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-12-20T17:17:27.331515+00:00",
-    "status": "error",
-    "channel_id": "1",
-    "stage": "content"
-  },
-  {
     "timestamp": "2026-12-20T20:27:19.455794+00:00",
     "status": "error",
     "channel_id": "1",
@@ -301,6 +295,12 @@
   },
   {
     "timestamp": "2026-12-29T23:31:22.761142+00:00",
+    "status": "error",
+    "channel_id": "1",
+    "stage": "content"
+  },
+  {
+    "timestamp": "2026-12-30T02:02:26.071505+00:00",
     "status": "error",
     "channel_id": "1",
     "stage": "content"
