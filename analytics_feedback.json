@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-30T13:37:40.783Z",
+  "scraped_at": "2026-12-31T13:51:44.003Z",
   "channel_id": "UCBZVbwc7s7TeUCcOaN58oHQ",
   "videos_analyzed": 15,
   "duplicates_removed": 0,
@@ -29,10 +29,10 @@
     {
       "niche": "Bilim",
       "video_count": 11,
-      "avg_views": 909.18,
+      "avg_views": 909.27,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 909.18,
+      "avg_score": 909.27,
       "statistically_reliable": true
     },
     {
@@ -140,10 +140,10 @@
       "videoId": "yKvNJW7p32g",
       "title": "Kalbi ve Beyni Olmadan Labirent Çözen Canlı: Cıvık Mantar! #Shorts",
       "niche": "Bilim",
-      "views": 901,
+      "views": 902,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 901
+      "compositeScore": 902
     },
     {
       "videoId": "8J0kcW7QR9M",
