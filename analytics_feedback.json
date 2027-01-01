@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-31T13:51:44.003Z",
+  "scraped_at": "2027-01-01T14:27:31.099Z",
   "channel_id": "UCBZVbwc7s7TeUCcOaN58oHQ",
   "videos_analyzed": 15,
   "duplicates_removed": 0,
@@ -38,10 +38,10 @@
     {
       "niche": "Uzay",
       "video_count": 3,
-      "avg_views": 876.67,
+      "avg_views": 877,
       "avg_view_duration_sec": null,
       "avg_view_duration_sample_size": 0,
-      "avg_score": 876.67,
+      "avg_score": 877,
       "statistically_reliable": false
     }
   ],
@@ -68,10 +68,10 @@
       "videoId": "EaCRDx7skVg",
       "title": "Halley Kuyruklu Yıldızı 2061 Yılında Geri Dönecek! #Shorts",
       "niche": "Uzay",
-      "views": 1211,
+      "views": 1212,
       "avgViewDurationSec": null,
       "avgViewDurationAvailable": false,
-      "compositeScore": 1211
+      "compositeScore": 1212
     },
     {
       "videoId": "SOE2ndTpP7c",
